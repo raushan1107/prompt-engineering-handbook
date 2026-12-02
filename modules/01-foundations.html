@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Module 01: generative AI, large language models and AI assistants in plain words, choosing ChatGPT, Claude or Copilot, AI hallucinations and safe use at work.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/modules/01-foundations.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="What Is Generative AI? LLMs, AI Assistants and Safe Use · Prompting at Work">
+<meta property="og:description" content="Module 01: generative AI, large language models and AI assistants in plain words, choosing ChatGPT, Claude or Copilot, AI hallucinations and safe use at work.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/modules/01-foundations.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Generative AI? LLMs, AI Assistants and Safe Use · Prompting at Work">
+<meta name="twitter:description" content="Module 01: generative AI, large language models and AI assistants in plain words, choosing ChatGPT, Claude or Copilot, AI hallucinations and safe use at work.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "name": "What Is Generative AI? LLMs, AI Assistants and Safe Use",
+   "headline": "Foundations of Generative AI and the AI Assistant Landscape",
+   "description": "Module 01: generative AI, large language models and AI assistants in plain words, choosing ChatGPT, Claude or Copilot, AI hallucinations and safe use at work.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/modules/01-foundations.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Chapter",
+   "educationalLevel": "Beginner to intermediate",
+   "position": 1,
+   "teaches": [
+    "Generative AI",
+    "Large language models",
+    "Context window",
+    "AI hallucinations",
+    "Choosing an AI assistant",
+    "Safe use of AI at work"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Module 01 · Foundations",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/modules/01-foundations.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>What Is Generative AI? LLMs, AI Assistants and Safe Use · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="read">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Module 01">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#read">Part I · Read</a> / Module 01</div>
+  <span class="eyebrow">Module 01</span>
+  <h1>Foundations of Generative AI and the AI Assistant Landscape</h1>
+  <p class="lead">Before writing a better prompt, it helps to know what is on the other side of the box: a system that predicts text very well, can see only what it is given, and has no idea whether it is right. This module covers that, which tool to use for what, and what must never be pasted.</p>
+  <div class="hero-meta">
+    <span class="chip accent">Concepts</span><span class="chip">Tools landscape</span><span class="chip">Limitations</span><span class="chip">Safe use</span>
+  </div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<!-- 01.1 -->
+<section id="outcomes">
+  <h2><span class="sec-num">01.1</span>What this module gives you</h2>
+  <p>Most disappointing AI answers come from one of three misunderstandings: expecting the assistant to <em>know</em> things it was never shown, using the wrong tool for the job, or trusting fluent text because it sounds confident. This module removes all three.</p>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="You ask the assistant for an escalation email. The assistant replies that it writes well but joined this morning and does not know the vendor, the dates, what was promised or who will read it.">
+      <g transform="translate(40,124)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <text x="68" y="206" text-anchor="middle" class="t-muted" font-size="12">You</text>
+      <path class="ill-bubble" d="M84 128 l18 -22 l12 0z"/>
+      <rect class="ill-bubble" x="100" y="56" width="230" height="54" rx="12"/>
+      <text x="116" y="80" font-size="13.5">“Write an escalation email</text>
+      <text x="116" y="99" font-size="13.5">to our laptop vendor.”</text>
+      <g transform="translate(392,120)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <text x="424" y="206" text-anchor="middle" class="t-muted" font-size="12">Assistant</text>
+      <path class="ill-bubble-agent" d="M452 132 l20 -20 l10 10z"/>
+      <rect class="ill-bubble-agent" x="470" y="14" width="236" height="132" rx="12"/>
+      <text x="486" y="38" font-size="13">Happy to. I write well and</text>
+      <text x="486" y="56" font-size="13">fast, but I joined this</text>
+      <text x="486" y="74" font-size="13">morning. I don't know:</text>
+      <text x="486" y="96" class="t-accent" font-size="12.5">• which vendor, which dates</text>
+      <text x="486" y="114" class="t-accent" font-size="12.5">• what was already promised</text>
+      <text x="486" y="132" class="t-accent" font-size="12.5">• who reads it, what tone</text>
+      <text x="200" y="176" text-anchor="middle" class="t-muted" font-size="12.5">Whatever you leave out,</text>
+      <text x="200" y="194" text-anchor="middle" class="t-muted" font-size="12.5">it fills with a likely guess.</text>
+    </svg>
+    <figcaption><b>Figure 1.1 · A capable new colleague.</b> This is the mental model for the whole handbook: a fast, well-read colleague on their first morning. Their skill is real; their knowledge of <em>your</em> situation is zero until you supply it.</figcaption>
+  </figure>
+  <div class="grid g2">
+    <div class="card"><h4>By the end you can</h4>
+      <ul>
+        <li>Explain in plain language what generative AI and a large language model are.</li>
+        <li>Say which tool suits which kind of task.</li>
+        <li>Name the main ways these tools go wrong.</li>
+        <li>State what may and may not be pasted into an AI tool at work.</li>
+      </ul>
+    </div>
+    <div class="card"><h4>Practise it in</h4>
+      <p><a href="../labs/lab-01.html">Workbook · Lab 01</a>: run your first prompts, sort data into safe and unsafe, and catch an invented fact.</p>
+      <p class="muted">Bring two or three real, non-confidential tasks you would like to do faster. You will reuse them in every module.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01.2 -->
+<section id="genai">
+  <h2><span class="sec-num">01.2</span>AI, machine learning, generative AI and LLMs</h2>
+  <p>These four terms are often used as if they meant the same thing. They do not. Two pictures make the difference clear: one shows how the <em>fields</em> nest inside each other, the other shows how a <em>field</em>, a <em>model</em> and an <em>application</em> relate.</p>
+
+  <figure class="fig">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Nested fields: artificial intelligence contains machine learning, which contains generative AI; large language models are one kind of generative model">
+      <rect class="b-soft" x="10" y="10" width="700" height="280" rx="16"/>
+      <text x="30" y="38" class="t-head" font-size="17">Artificial intelligence</text>
+      <text x="230" y="38" class="t-muted" font-size="13">the broad field: machines doing tasks that need judgement</text>
+      <rect class="b-blue" x="34" y="54" width="652" height="224" rx="14"/>
+      <text x="54" y="80" class="t-head t-blue" font-size="16">Machine learning</text>
+      <text x="210" y="80" class="t-muted" font-size="13">a branch of AI: systems learn patterns from data instead of rules</text>
+      <rect class="b-teal" x="58" y="98" width="604" height="166" rx="12"/>
+      <text x="78" y="124" class="t-head t-teal" font-size="16">Generative AI</text>
+      <text x="200" y="124" class="t-muted" font-size="13">a branch of ML: building models that create new content</text>
+      <rect class="b-accent" x="82" y="142" width="300" height="108" rx="10"/>
+      <text x="100" y="170" class="t-head t-accent" font-size="16">Large language models</text>
+      <text x="100" y="196" font-size="13">One kind of generative model:</text>
+      <text x="100" y="215" font-size="13">it reads and writes language.</text>
+      <text x="100" y="236" class="t-muted" font-size="12">This handbook is about these.</text>
+      <rect class="b-surface" x="398" y="142" width="240" height="108" rx="10"/>
+      <text x="416" y="170" class="t-head" font-size="15">Image, audio, video models</text>
+      <text x="416" y="196" class="t-muted" font-size="13">Other kinds of generative model.</text>
+      <text x="416" y="215" class="t-muted" font-size="13">Same idea, different output.</text>
+    </svg>
+    <figcaption><b>Figure 1.2 · The fields, nested.</b> Generative AI is a branch of machine learning, which is a branch of AI. A large language model is one <em>kind of model</em> that generative AI produces. Most machine learning in your business (forecasting, fraud alerts) is not generative: it predicts or classifies but creates nothing new.</figcaption>
+  </figure>
+
+  <div class="block def"><div class="bh">Definitions</div>
+    <p><strong>Generative AI</strong> is the branch of artificial intelligence concerned with building systems that <em>create</em> new content (text, images, audio or code) by learning the patterns in very large amounts of existing content. It is a field of study and engineering, not a single product.</p>
+    <p><strong>A large language model (LLM)</strong> is a trained model produced by that field. It has learnt the patterns of language and can read and write text. GPT, Claude and the models behind Copilot are LLMs.</p>
+    <p><strong>An AI assistant</strong> such as ChatGPT, Claude or Microsoft 365 Copilot is an <em>application</em> built on top of an LLM. It adds a chat window, file upload, web search, connections to your work data and safety controls.</p>
+  </div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 270" role="img" aria-label="Three layers: the generative AI field produces models such as LLMs, which power applications such as ChatGPT, Claude and Copilot, which you use">
+      <defs><marker id="f12b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <!-- layer 1: field -->
+      <rect class="b-teal" x="10" y="20" width="190" height="200" rx="14"/>
+      <text x="26" y="46" class="t-mono t-teal" font-size="11.5">1 · THE FIELD</text>
+      <text x="26" y="72" class="t-head" font-size="17">Generative AI</text>
+      <text x="26" y="96" class="t-muted" font-size="12.5">research and engineering</text>
+      <text x="26" y="113" class="t-muted" font-size="12.5">that builds content-</text>
+      <text x="26" y="130" class="t-muted" font-size="12.5">creating models</text>
+      <g transform="translate(64,146)">
+        <rect class="ill-paper" x="0" y="0" width="66" height="56" rx="6"/>
+        <path class="ill-line" d="M10 14h46M10 26h32M10 38h40"/>
+        <circle class="solid-teal" cx="54" cy="44" r="6"/>
+      </g>
+      <path class="ln" d="M204 120 H242" marker-end="url(#f12b)"/>
+      <text x="206" y="110" class="t-muted" font-size="11">trains</text>
+      <!-- layer 2: model -->
+      <rect class="b-accent" x="248" y="20" width="200" height="200" rx="14"/>
+      <text x="264" y="46" class="t-mono t-accent" font-size="11.5">2 · THE MODEL</text>
+      <text x="264" y="72" class="t-head" font-size="17">Large language model</text>
+      <text x="264" y="96" class="t-muted" font-size="12.5">the trained engine that</text>
+      <text x="264" y="113" class="t-muted" font-size="12.5">predicts the next words</text>
+      <text x="264" y="130" class="t-muted" font-size="12.5">e.g. GPT, Claude models</text>
+      <g transform="translate(316,146)">
+        <rect class="ill-agent" x="0" y="4" width="64" height="52" rx="12"/>
+        <circle class="solid-accent" cx="20" cy="26" r="5"/><circle class="solid-accent" cx="44" cy="26" r="5"/>
+        <path class="ill-line-accent" d="M20 40q12 8 24 0"/>
+      </g>
+      <path class="ln" d="M452 120 H490" marker-end="url(#f12b)"/>
+      <text x="454" y="110" class="t-muted" font-size="11">powers</text>
+      <!-- layer 3: application -->
+      <rect class="b-amber" x="496" y="20" width="214" height="200" rx="14"/>
+      <text x="512" y="46" class="t-mono t-amber" font-size="11.5">3 · THE APPLICATION</text>
+      <text x="512" y="72" class="t-head" font-size="17">AI assistant</text>
+      <text x="512" y="96" class="t-muted" font-size="12.5">ChatGPT · Claude ·</text>
+      <text x="512" y="113" class="t-muted" font-size="12.5">Microsoft 365 Copilot</text>
+      <text x="512" y="130" class="t-muted" font-size="12.5">chat, files, web, your data</text>
+      <g transform="translate(540,146)">
+        <rect class="ill-paper" x="0" y="0" width="126" height="60" rx="8"/>
+        <rect class="b-soft" x="0" y="0" width="126" height="14" rx="6"/>
+        <rect class="ill-bubble" x="8" y="20" width="62" height="14" rx="6"/>
+        <rect class="ill-bubble-agent" x="54" y="38" width="64" height="14" rx="6"/>
+      </g>
+      <text x="360" y="252" text-anchor="middle" class="t-muted" font-size="13">You never talk to the field or the raw model. You talk to an application, which passes your prompt to the model.</text>
+    </svg>
+    <figcaption><b>Figure 1.3 · Field, model, application.</b> People say “I used AI” for all three layers. Keeping them apart explains a lot: two applications built on similar models can behave differently, because each adds its own features, limits and data access.</figcaption>
+  </figure>
+
+  <div class="block plain"><div class="bh">In plain words</div>
+    <p>Older software follows rules someone wrote. Generative AI is the area of AI that instead trains models on huge amounts of writing (or images, or audio) until they learn what good output in a given situation tends to look like. An LLM is one of those trained models. ChatGPT, Claude and Copilot are the apps that let you use it. Ask one for a vendor escalation email and the model produces something shaped like thousands of escalation emails it has seen, using whatever details you gave it.</p>
+  </div>
+  <div class="block trap"><div class="bh">Common trap</div>
+    <p>Treating the application's name as a guarantee. “Copilot said so” is not a source. Whatever the app, the words come from a model predicting text, and the same checks apply.</p>
+  </div>
+</section>
+
+<!-- 01.3 -->
+<section id="llm">
+  <h2><span class="sec-num">01.3</span>How a large language model writes</h2>
+  <p>An LLM writes one small piece of text at a time. At each step it works out which next piece is most likely, given everything before it, then adds that piece and repeats. Everything it does, including summarising, drafting and analysing, is built from this one step.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 250" role="img" aria-label="The model reads a sentence and ranks possible next words by probability">
+      <defs><marker id="f13a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-accent"/></marker></defs>
+      <rect class="b-surface" x="10" y="34" width="300" height="140" rx="12"/>
+      <text x="28" y="26" class="t-mono t-muted" font-size="12">WHAT THE MODEL HAS SO FAR</text>
+      <text x="28" y="66" font-size="15">“Our onboarding starts on</text>
+      <text x="28" y="90" font-size="15">Monday, so please confirm</text>
+      <text x="28" y="114" font-size="15">delivery of the laptops by</text>
+      <rect class="b-accent" x="28" y="126" width="62" height="28" rx="6"/>
+      <text x="44" y="146" class="t-accent" font-size="15" font-weight="700">  ?  </text>
+      <path class="ln-accent" d="M318 104 H372" marker-end="url(#f13a)"/>
+      <text x="390" y="26" class="t-mono t-muted" font-size="12">LIKELY NEXT WORDS</text>
+      <text x="390" y="62" font-size="14">Friday</text>
+      <rect class="solid-accent" x="490" y="48" width="170" height="20" rx="4"/>
+      <text x="668" y="63" class="t-mono" font-size="12">46%</text>
+      <text x="390" y="98" font-size="14">12 January</text>
+      <rect class="solid-accent" x="490" y="84" width="78" height="20" rx="4" opacity=".7"/>
+      <text x="576" y="99" class="t-mono" font-size="12">21%</text>
+      <text x="390" y="134" font-size="14">tomorrow</text>
+      <rect class="solid-accent" x="490" y="120" width="52" height="20" rx="4" opacity=".5"/>
+      <text x="550" y="135" class="t-mono" font-size="12">14%</text>
+      <text x="390" y="170" font-size="14">end of day</text>
+      <rect class="solid-accent" x="490" y="156" width="33" height="20" rx="4" opacity=".35"/>
+      <text x="531" y="171" class="t-mono" font-size="12">9%</text>
+      <text x="10" y="214" class="t-muted" font-size="13.5">Pick one, add it, predict again. The model is choosing what is likely, not checking what is true.</text>
+      <text x="10" y="236" class="t-muted" font-size="13.5">If you never told it the real date, “Friday” can still appear, written as confidently as a fact.</text>
+    </svg>
+    <figcaption><b>Figure 1.4 · Prediction, one step at a time.</b> The percentages are illustrative. The point is that the model ranks possible next words. It has no built-in sense of which one is correct for <em>your</em> situation unless you supply it.</figcaption>
+  </figure>
+
+  <div class="block imagine"><div class="bh">Imagine this</div>
+    <p>Think of the predictive text on your phone, but one that has read most of the public internet, thousands of books and a great deal of business writing. It is very good at sounding right. Sounding right and being right are different things, and that difference is the reason for most of this handbook.</p>
+  </div>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 240" role="img" aria-label="A phone suggests next words. An LLM does the same at far larger scale. Sounding right is not the same as being right.">
+      <defs><marker id="m1-f4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="ill-paper" x="30" y="12" width="170" height="214" rx="24"/>
+      <rect class="b-soft" x="42" y="34" width="146" height="146" rx="8"/>
+      <rect class="ill-bubble" x="54" y="50" width="122" height="46" rx="10"/>
+      <text x="64" y="69" font-size="12">Please confirm</text>
+      <text x="64" y="86" font-size="12">delivery by …</text>
+      <rect class="b-accent" x="44" y="190" width="46" height="22" rx="6"/><text x="67" y="205" text-anchor="middle" font-size="11">Friday</text>
+      <rect class="b-surface" x="93" y="190" width="46" height="22" rx="6"/><text x="116" y="205" text-anchor="middle" font-size="11">today</text>
+      <rect class="b-surface" x="142" y="190" width="46" height="22" rx="6"/><text x="165" y="205" text-anchor="middle" font-size="11">12 Jan</text>
+      <text x="115" y="140" text-anchor="middle" class="t-muted" font-size="11.5">your phone suggests</text>
+      <text x="115" y="156" text-anchor="middle" class="t-muted" font-size="11.5">the likely next word</text>
+      <path class="ln" d="M210 120 H246" marker-end="url(#m1-f4a)"/>
+      <text x="228" y="108" text-anchor="middle" class="t-muted" font-size="11">same idea</text>
+      <rect class="b-teal" x="256" y="120" width="30" height="80" rx="3"/><rect class="b-amber" x="290" y="132" width="26" height="68" rx="3"/><rect class="b-blue" x="320" y="112" width="30" height="88" rx="3"/><rect class="b-violet" x="354" y="126" width="24" height="74" rx="3"/>
+      <g transform="translate(286,40)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <text x="318" y="216" text-anchor="middle" class="t-muted" font-size="11.5">has read far more:</text><text x="318" y="231" text-anchor="middle" class="t-muted" font-size="11.5">web, books, business writing</text>
+      <rect class="b-green" x="420" y="30" width="286" height="84" rx="12"/>
+      <path d="M440 64l7 7 14-15" fill="none" stroke-width="3.5" stroke-linecap="round" style="stroke:var(--green)"/>
+      <text x="474" y="62" class="t-head" font-size="16">Sounds right</text>
+      <text x="474" y="86" class="t-muted" font-size="12.5">fluent, well formed, confident:</text>
+      <text x="474" y="103" class="t-muted" font-size="12.5">the model is built for this</text>
+      <rect class="b-amber" x="420" y="128" width="286" height="84" rx="12"/>
+      <text x="440" y="172" class="t-head t-amber" font-size="26">?</text>
+      <text x="474" y="160" class="t-head" font-size="16">Is right</text>
+      <text x="474" y="184" class="t-muted" font-size="12.5">only if you supplied the facts,</text>
+      <text x="474" y="201" class="t-muted" font-size="12.5">and only once you have checked</text>
+    </svg>
+    <figcaption><b>Figure 1.5 · Fluent is not the same as true.</b> Predictive text on a phone and an LLM do the same job at very different scales. The model is excellent at the green box. The amber box is always your job.</figcaption>
+  </figure>
+
+  <h3>Three consequences you will meet every day</h3>
+  <div class="grid g3">
+    <div class="card t-accent"><h4>It fills gaps</h4><p>If a fact is missing, the most likely-sounding fact is written in. That is useful for a draft and dangerous in a commitment.</p></div>
+    <div class="card t-teal"><h4>It mirrors the brief</h4><p>A vague request gets a generic, average answer. A specific brief changes what is likely, and that is why the answer improves.</p></div>
+    <div class="card t-amber"><h4>It varies</h4><p>The same prompt can give different wording each time. Expect a draft, not a fixed output, and check every version.</p></div>
+  </div>
+</section>
+
+<!-- 01.4 -->
+<section id="context">
+  <h2><span class="sec-num">01.4</span>Prompts, tokens and the context window</h2>
+  <p>Three words come up in every conversation about AI assistants. You do not need the technical detail, only enough to explain why some answers miss things.</p>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Term</th><th>What it means</th><th>Why it matters to you</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Prompt</strong></td><td>Everything you give the assistant for this request: the instruction, the background and any material.</td><td>The prompt is the only briefing it gets. What is not in it, the assistant does not know.</td></tr>
+      <tr><td><strong>Token</strong></td><td>A small chunk of text, roughly three-quarters of a word. Models read and write in tokens.</td><td>Long documents and long chats use many tokens. Tools set limits on how many can be handled at once.</td></tr>
+      <tr><td><strong>Context window</strong></td><td>How much text, counted in tokens, the model can consider at one time: your prompt, files, earlier chat and its own answer.</td><td>In a very long chat or document, early details can be dropped or given little weight. Start a fresh chat when answers drift.</td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 180" role="img" aria-label="The sentence 'Please confirm delivery of 18 laptops by 12 January.' split into eleven tokens">
+      <text x="50" y="34" font-size="15">“Please confirm delivery of 18 laptops by 12 January.”</text>
+      <text x="50" y="52" class="t-muted" font-size="12">9 words, as you see them</text>
+      <g font-size="13" class="t-mono">
+        <rect class="b-accent" x="50" y="70" width="61" height="30" rx="6"/><text x="57" y="91">Please</text>
+        <rect class="b-teal" x="117" y="70" width="76" height="30" rx="6"/><text x="124" y="91">·confirm</text>
+        <rect class="b-accent" x="199" y="70" width="84" height="30" rx="6"/><text x="206" y="91">·delivery</text>
+        <rect class="b-teal" x="289" y="70" width="37" height="30" rx="6"/><text x="296" y="91">·of</text>
+        <rect class="b-accent" x="332" y="70" width="37" height="30" rx="6"/><text x="339" y="91">·18</text>
+        <rect class="b-teal" x="375" y="70" width="53" height="30" rx="6"/><text x="382" y="91">·lapt</text>
+        <rect class="b-accent" x="434" y="70" width="37" height="30" rx="6"/><text x="441" y="91">ops</text>
+        <rect class="b-teal" x="477" y="70" width="37" height="30" rx="6"/><text x="484" y="91">·by</text>
+        <rect class="b-accent" x="520" y="70" width="37" height="30" rx="6"/><text x="527" y="91">·12</text>
+        <rect class="b-teal" x="563" y="70" width="76" height="30" rx="6"/><text x="570" y="91">·January</text>
+        <rect class="b-accent" x="645" y="70" width="22" height="30" rx="6"/><text x="652" y="91">.</text>
+      </g>
+      <text x="50" y="126" class="t-muted" font-size="12.5">11 tokens, as the model reads them (an illustrative split; · marks a space).</text><text x="50" y="146" class="t-muted" font-size="12.5">A 30-page contract runs to tens of thousands of tokens.</text>
+      <text x="50" y="166" class="t-muted" font-size="12.5">That is why very long chats and documents can push early detail out of the context window.</text>
+    </svg>
+    <figcaption><b>Figure 1.6 · Words become tokens.</b> Models do not see words, they see chunks. Common words are one token; rarer words are split. You never count tokens yourself, but knowing they exist explains why tools have size limits.</figcaption>
+  </figure>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 240" role="img" aria-label="The context window holds instructions, your prompt, documents, chat history and the answer. Older turns fall out.">
+      <defs><marker id="f14a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="b-accent" x="10" y="30" width="500" height="196" rx="14" stroke-dasharray="6 4"/>
+      <text x="26" y="22" class="t-mono t-accent" font-size="12">CONTEXT WINDOW · WHAT THE MODEL CAN SEE RIGHT NOW</text>
+      <rect class="b-soft" x="28" y="46" width="464" height="28" rx="6"/><text x="42" y="65" font-size="13.5">Tool instructions (set by the product, not visible to you)</text>
+      <rect class="b-amber" x="28" y="80" width="464" height="28" rx="6"/><text x="42" y="99" font-size="13.5">Earlier turns of this chat</text>
+      <rect class="b-teal" x="28" y="114" width="464" height="36" rx="6"/><text x="42" y="137" font-size="13.5">Pasted text or uploaded file: the source material</text>
+      <rect class="b-violet" x="28" y="156" width="464" height="28" rx="6"/><text x="42" y="175" font-size="13.5">Your prompt for this request</text>
+      <rect class="b-green" x="28" y="190" width="464" height="28" rx="6"/><text x="42" y="209" font-size="13.5">The answer being written now</text>
+      <path class="ln" d="M500 94 H560" marker-end="url(#f14a)"/>
+      <rect class="b-rose" x="566" y="64" width="146" height="70" rx="10" opacity=".85"/>
+      <text x="580" y="90" class="t-rose" font-size="13" font-weight="600">Oldest turns</text>
+      <text x="580" y="108" class="t-muted" font-size="12.5">pushed out or given</text>
+      <text x="580" y="124" class="t-muted" font-size="12.5">less attention</text>
+      <text x="530" y="170" class="t-muted" font-size="12.5">Long chat getting worse?</text>
+      <text x="530" y="188" class="t-muted" font-size="12.5">Ask for a summary, then</text>
+      <text x="530" y="206" class="t-muted" font-size="12.5">start a new chat with it.</text>
+    </svg>
+    <figcaption><b>Figure 1.7 · The model's desk.</b> Everything the assistant works from has to fit on this desk at once. Your source document sits next to the chat history and the instructions. When the desk is full, the oldest items fall off.</figcaption>
+  </figure>
+</section>
+
+<!-- 01.5 -->
+<section id="tools">
+  <h2><span class="sec-num">01.5</span>Meet the tools: ChatGPT, Claude and Microsoft 365 Copilot</h2>
+  <p>The frameworks in this handbook work in every assistant. The most useful difference between the tools is not which is “smarter” but <strong>what each one can see</strong>.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 310" role="img" aria-label="Three rings: what you paste or upload, the web, and your Microsoft 365 work data">
+      <circle class="b-accent" cx="170" cy="155" r="145"/>
+      <circle class="b-teal" cx="170" cy="155" r="98"/>
+      <circle class="b-amber" cx="170" cy="155" r="52"/>
+      <text x="170" y="144" text-anchor="middle" font-size="12.5" font-weight="600">What you</text>
+      <text x="170" y="159" text-anchor="middle" font-size="12.5" font-weight="600">paste or</text>
+      <text x="170" y="174" text-anchor="middle" font-size="12.5" font-weight="600">upload</text>
+      <text x="170" y="86" text-anchor="middle" class="t-teal" font-size="13" font-weight="600">The public web</text>
+      <text x="170" y="38" text-anchor="middle" class="t-accent" font-size="12.5" font-weight="600">Your Microsoft 365</text><text x="170" y="53" text-anchor="middle" class="t-accent" font-size="12.5" font-weight="600">work data</text>
+      <text x="170" y="270" text-anchor="middle" class="t-muted" font-size="11">mail · meetings · chats</text><text x="170" y="284" text-anchor="middle" class="t-muted" font-size="11">files you can open</text>
+      <rect class="b-surface" x="350" y="18" width="360" height="82" rx="10"/>
+      <circle class="solid-amber" cx="372" cy="44" r="7"/>
+      <text x="388" y="49" class="t-head" font-size="15.5">ChatGPT and Claude (approved account)</text>
+      <text x="370" y="74" class="t-muted" font-size="13">Sees what you paste or upload. Some plans can</text>
+      <text x="370" y="91" class="t-muted" font-size="13">also search the web when that is switched on.</text>
+      <rect class="b-surface" x="350" y="114" width="360" height="82" rx="10"/>
+      <circle class="solid-teal" cx="372" cy="140" r="7"/>
+      <text x="388" y="145" class="t-head" font-size="15.5">Microsoft 365 Copilot Chat</text>
+      <text x="370" y="170" class="t-muted" font-size="13">Free with Microsoft 365 work accounts. Sees what</text>
+      <text x="370" y="187" class="t-muted" font-size="13">you give it plus the web, not your wider mailbox.</text>
+      <rect class="b-surface" x="350" y="210" width="360" height="82" rx="10"/>
+      <circle class="solid-accent" cx="372" cy="236" r="7"/>
+      <text x="388" y="241" class="t-head" font-size="15.5">Microsoft 365 Copilot (paid licence)</text>
+      <text x="370" y="266" class="t-muted" font-size="13">Also works over your own mail, meetings, chats</text>
+      <text x="370" y="283" class="t-muted" font-size="13">and files, only those you already have access to.</text>
+    </svg>
+    <figcaption><b>Figure 1.8 · What each tool can see.</b> Every tool sees the inner ring. Copilot Chat adds the web. Only the licensed Microsoft 365 Copilot reaches the outer ring, which is why it can summarise “the thread with the facilities vendor” without you pasting it.</figcaption>
+  </figure>
+
+  <h3 id="choose-tool">Choosing the right tool</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Tool</th><th>Use it for</th><th>Keep in mind</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Microsoft 365 Copilot</strong><br><span class="muted">with the paid licence</span></td><td>Work that lives in Microsoft 365: summarising email threads and meetings, drafting in Word, analysing a sheet in Excel, building a deck from a document.</td><td>It draws on the mail, meetings, chats and files you already have permission to see. It needs the paid licence.</td></tr>
+      <tr><td><strong>Microsoft 365 Copilot Chat</strong></td><td>General drafting, summarising what you paste or upload, questions answered from the web.</td><td>Available to Microsoft 365 users without the paid licence. Works with the web and what you give it, not your wider mailbox and files.</td></tr>
+      <tr><td><strong>ChatGPT and Claude</strong></td><td>Reviewing and comparing long documents such as contracts, policies and SLAs; checklists, process flows and training content; brainstorming.</td><td>Use only the account your company has approved. They see only what you paste or upload.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="block tip"><div class="bh">Before you rely on this table</div>
+    <p>Product features and licence names change often. Check what your own organisation's accounts can actually do. In a group, the trainer confirms this beforehand.</p>
+  </div>
+
+  <div class="block trainer"><div class="bh">Trainer note · demonstration</div>
+    <p>Run one task in two tools side by side, for example “turn these notes into minutes” with the <a href="../practice-files/meeting-notes.txt">Project Orbit notes</a>. Ask the group which answer invented more, not which one reads better.</p>
+  </div>
+</section>
+
+<!-- 01.6 -->
+<section id="limits">
+  <h2><span class="sec-num">01.6</span>What AI can and cannot do</h2>
+  <p>An assistant is a fast, capable junior colleague with broad writing ability and no accountability. It needs a clear brief, and its work needs review.</p>
+
+  <div class="grid g2">
+    <div class="card t-green"><h4>Strong at</h4>
+      <ul>
+        <li>Drafting emails, procedures, reports and announcements</li>
+        <li>Summarising text you supply</li>
+        <li>Restructuring notes into minutes, tables, checklists</li>
+        <li>Classifying items when shown examples</li>
+        <li>Offering options, questions and counter-arguments</li>
+        <li>Explaining a formula, a clause or a concept</li>
+      </ul>
+    </div>
+    <div class="card t-rose"><h4>Weak at, or not allowed to</h4>
+      <ul>
+        <li>Knowing facts it was not given (your dates, prices, policies)</li>
+        <li>Knowing what happened after its training data ends</li>
+        <li>Exact arithmetic over many numbers without checking</li>
+        <li>Judging fairly where its training data was skewed</li>
+        <li>Making a final decision about people, money or contracts</li>
+        <li>Being accountable for what is sent</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>The ways it goes wrong</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Failure</th><th>What it looks like</th><th>Your defence</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Invented facts</strong> (“hallucination”)</td><td>A plausible date, figure, name, quote or source that appears from nowhere.</td><td>Give it the source. Tell it to write “not stated” instead of guessing. Check every fact.</td></tr>
+      <tr><td><strong>Out-of-date knowledge</strong></td><td>Old prices, old product names, last year's policy.</td><td>Supply current material, or use a tool with web or work-data access and check its sources.</td></tr>
+      <tr><td><strong>Bias</strong></td><td>Stereotyped wording in a job ad, uneven treatment of candidates or customers.</td><td>Ask for inclusive language. Never let it rank or judge people. Review as the affected person would.</td></tr>
+      <tr><td><strong>Silent assumptions</strong></td><td>It fills a policy or process gap and does not tell you.</td><td>Ask: “List the assumptions you made and mark the ones I should verify.”</td></tr>
+      <tr><td><strong>Automation bias</strong></td><td>People trust the answer because it is polished and formatted.</td><td>Treat every answer as a draft. Ask “would I put my name to this?”</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block imagine"><div class="bh">Imagine this</div>
+    <p>You ask for minutes from notes that say <em>“next review: maybe 13 Feb, check calendars.”</em> The minutes come back with <em>“Next review: 13 February.”</em> Nothing in that line is obviously wrong, and it reads well. But a maybe has become a fixed date, and four people may now plan around it. You will try this exact trap in Lab 01.</p>
+  </div>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 220" role="img" aria-label="The notes say the next review is maybe 13 February. The assistant's minutes say the next review is 13 February. Four people plan around a guess.">
+      <defs><marker id="m1-f7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="ill-paper" x="16" y="30" width="200" height="120" rx="10"/>
+      <text x="32" y="54" class="t-mono t-muted" font-size="11.5">THE NOTES</text>
+      <text x="32" y="82" font-size="13">next review:</text>
+      <rect class="b-amber" x="114" y="68" width="50" height="20" rx="4"/>
+      <text x="120" y="82" font-size="13" font-weight="600">maybe</text>
+      <text x="32" y="102" font-size="13">13 Feb, check calendars</text>
+      <path class="ln" d="M222 90 H252" marker-end="url(#m1-f7a)"/>
+      <g transform="translate(256,58)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <path class="ln" d="M326 90 H356" marker-end="url(#m1-f7a)"/>
+      <rect class="ill-paper" x="362" y="30" width="200" height="120" rx="10"/>
+      <text x="378" y="54" class="t-mono t-muted" font-size="11.5">THE MINUTES</text>
+      <text x="378" y="82" font-size="13">Next review:</text>
+      <text x="378" y="104" class="t-head" font-size="17">13 February</text>
+      <rect class="b-rose" x="370" y="162" width="184" height="28" rx="14"/>
+      <text x="462" y="181" text-anchor="middle" class="t-rose" font-size="12.5" font-weight="600">“maybe” silently dropped</text>
+      <path class="ln-dash" d="M566 90 H596" marker-end="url(#m1-f7a)"/>
+      <g transform="translate(604,40) scale(.6)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(648,40) scale(.6)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(604,90) scale(.6)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(648,90) scale(.6)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <text x="652" y="158" text-anchor="middle" class="t-muted" font-size="12">4 people plan</text>
+      <text x="652" y="174" text-anchor="middle" class="t-muted" font-size="12">around a guess</text>
+    </svg>
+    <figcaption><b>Figure 1.9 · How an invented fact is born.</b> Nothing here is a wild error. The model simply wrote the most likely version of a meeting summary, and “likely” has no room for “maybe”. Your defence is in the prompt (“write ‘not stated’; keep uncertain wording”) and in the check.</figcaption>
+  </figure>
+</section>
+
+<!-- 01.7 -->
+<section id="loop">
+  <h2><span class="sec-num">01.7</span>The human-in-the-loop principle</h2>
+  <p>The rule that makes all of this safe to use at work is short: <strong>AI drafts, you decide.</strong> The person who sends the output is accountable for it, whatever tool produced the first version.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 190" role="img" aria-label="A loop: you brief, AI drafts, you check, you decide and send; if not right, refine the brief">
+      <defs><marker id="f17a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="b-accent" x="10" y="30" width="150" height="70" rx="12"/>
+      <text x="85" y="60" text-anchor="middle" class="t-head" font-size="17">1 · Brief</text>
+      <text x="85" y="82" text-anchor="middle" class="t-muted" font-size="12.5">You: the brief</text>
+      <rect class="b-violet" x="196" y="30" width="150" height="70" rx="12"/>
+      <text x="271" y="60" text-anchor="middle" class="t-head" font-size="17">2 · Draft</text>
+      <text x="271" y="82" text-anchor="middle" class="t-muted" font-size="12.5">AI: first version</text>
+      <rect class="b-accent" x="382" y="30" width="150" height="70" rx="12"/>
+      <text x="457" y="60" text-anchor="middle" class="t-head" font-size="17">3 · Check</text>
+      <text x="457" y="82" text-anchor="middle" class="t-muted" font-size="12.5">You: facts, tone</text>
+      <rect class="b-green" x="568" y="30" width="142" height="70" rx="12"/>
+      <text x="639" y="60" text-anchor="middle" class="t-head" font-size="17">4 · Decide</text>
+      <text x="639" y="82" text-anchor="middle" class="t-muted" font-size="12.5">You: use or drop</text>
+      <path class="ln" d="M160 65 H192" marker-end="url(#f17a)"/>
+      <path class="ln" d="M346 65 H378" marker-end="url(#f17a)"/>
+      <path class="ln" d="M532 65 H564" marker-end="url(#f17a)"/>
+      <path class="ln-dash" d="M457 100 V150 H85 V104" marker-end="url(#f17a)"/>
+      <text x="271" y="170" text-anchor="middle" class="t-muted" font-size="13">Not right? Improve the brief and run it again; do not just patch the wording</text>
+    </svg>
+    <figcaption><b>Figure 1.10 · Who does what.</b> Three of the four steps belong to you. The assistant speeds up step 2. It does not take over steps 3 and 4.</figcaption>
+  </figure>
+</section>
+
+<!-- 01.8 -->
+<section id="safety">
+  <h2><span class="sec-num">01.8</span>Responsible and safe use</h2>
+  <p>This handbook follows your organisation's own AI and data policy. Where there is no written policy yet, use the rules below. Decide <em>before</em> you paste, because once text is in a tool you cannot take it back.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 250" role="img" aria-label="Before you paste: first check the tool is approved and you are on your work account; if not, stop and ask. Then check the data: green go ahead, amber remove names and check policy, red do not paste.">
+      <defs><marker id="m1-f9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g transform="translate(8,78)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(64,82) scale(.8)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g>
+      <path class="ln" d="M112 112 H146" marker-end="url(#m1-f9a)"/>
+      <rect class="b-soft" x="150" y="78" width="152" height="70" rx="12"/>
+      <text x="226" y="98" text-anchor="middle" class="t-mono t-muted" font-size="11">GATE 1</text>
+      <text x="226" y="118" text-anchor="middle" font-size="13">Approved tool,</text>
+      <text x="226" y="136" text-anchor="middle" font-size="13">work account?</text>
+      <path class="ln" d="M226 148 V184" marker-end="url(#m1-f9a)"/>
+      <text x="234" y="170" class="t-muted" font-size="11.5">no</text>
+      <rect class="b-rose" x="158" y="188" width="136" height="32" rx="16"/>
+      <text x="226" y="209" text-anchor="middle" class="t-rose" font-size="12.5" font-weight="600">Stop · ask first</text>
+      <path class="ln" d="M302 113 H330" marker-end="url(#m1-f9a)"/>
+      <text x="306" y="104" class="t-muted" font-size="11.5">yes</text>
+      <rect class="b-surface" x="334" y="26" width="70" height="196" rx="16"/>
+      <text x="369" y="18" text-anchor="middle" class="t-mono t-muted" font-size="11">GATE 2</text>
+      <circle class="solid-green" cx="369" cy="66" r="20"/>
+      <circle class="solid-amber" cx="369" cy="124" r="20"/>
+      <circle class="solid-rose" cx="369" cy="182" r="20"/>
+      <text x="416" y="62" font-size="13" font-weight="600">Public or fictional</text>
+      <text x="416" y="80" class="t-muted" font-size="12">go ahead</text>
+      <text x="416" y="120" font-size="13" font-weight="600">Internal or customer</text>
+      <text x="416" y="138" class="t-muted" font-size="12">strip names, check policy</text>
+      <text x="416" y="178" font-size="13" font-weight="600">Restricted</text>
+      <text x="416" y="196" class="t-muted" font-size="12">never paste</text>
+      <path class="ln" d="M566 70 H620" marker-end="url(#m1-f9a)"/>
+      <path class="ln" d="M590 130 H604 V104 H620" marker-end="url(#m1-f9a)"/>
+      <path d="M490 186 l12 12 M502 186 l-12 12" stroke-width="3" stroke-linecap="round" style="stroke:var(--rose)"/>
+      <rect class="ill-paper" x="626" y="44" width="86" height="92" rx="10"/>
+      <rect class="b-soft" x="626" y="44" width="86" height="18" rx="8"/>
+      <text x="669" y="57" text-anchor="middle" font-size="10.5" class="t-muted">AI tool</text>
+      <rect class="ill-bubble" x="634" y="70" width="50" height="14" rx="6"/>
+      <rect class="ill-bubble-agent" x="656" y="92" width="48" height="14" rx="6"/>
+      <rect class="ill-bubble" x="634" y="114" width="40" height="14" rx="6"/>
+    </svg>
+    <figcaption><b>Figure 1.11 · Two gates before the chat box.</b> First the tool, then the data. The same document can be fine in your approved Copilot and off-limits in a personal account, so both gates matter every time.</figcaption>
+  </figure>
+
+  <div class="grid g3">
+    <div class="card t-green"><div class="ic tone-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l4 4 10-10"/></svg></div><h4>Green: go ahead</h4><p>Public information, fictional practice data, your own non-sensitive drafts, approved templates.</p></div>
+    <div class="card t-amber"><div class="ic tone-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg></div><h4>Amber: check first</h4><p>Internal plans, customer material, operational data. Use only an approved tool, check policy, remove names and identifiers the task does not need.</p></div>
+    <div class="card t-rose"><div class="ic tone-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div><h4>Red: do not paste</h4><p>Passwords and access keys, employee records, customer personal data beyond the task, bank details, unpublished financial results, terms under a confidentiality agreement, unless policy allows that exact tool.</p></div>
+  </div>
+
+  <h3>The same rules, by function</h3>
+  <p>The modules are the same for every team. What changes is the work people bring and the data they must keep out.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Function</th><th>Typical tasks to bring</th><th>Keep out of the tools unless policy allows</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Operations</strong></td><td>Vendor emails, SOPs, status reports, process delays, ticket classification</td><td>Contract terms under a confidentiality agreement</td></tr>
+      <tr><td><strong>HR</strong></td><td>Job descriptions, policy Q&amp;A, interview question sets, onboarding plans</td><td>Employee records, appraisal details, anything about a named individual</td></tr>
+      <tr><td><strong>Finance</strong></td><td>Variance commentary, invoice query replies, policy summaries, Excel formulas</td><td>Unpublished financial figures and bank details</td></tr>
+      <tr><td><strong>Sales support</strong></td><td>Account briefs, first drafts of proposals, meeting follow-ups, objection replies</td><td>Customer confidential information, pricing not yet agreed</td></tr>
+      <tr><td><strong>Customer service</strong></td><td>Reply drafts, escalation summaries, knowledge-base articles, ticket classification</td><td>Customer personal data beyond what the task needs</td></tr>
+      <tr><td><strong>Marketing</strong></td><td>Campaign emails, social posts, event briefs, research summaries</td><td>Customer lists and unpublished launch plans</td></tr>
+      <tr><td><strong>Project and delivery</strong></td><td>Status reports, risk registers, minutes, plans, stakeholder updates</td><td>Client confidential documents and commercial terms</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block safe" id="safe-checklist"><div class="bh">Safe-use checklist</div>
+    <ul class="checklist">
+      <li><label><input type="checkbox" class="persist-check"><span>Use only the tools your company has approved, signed in with your work account.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>Never paste passwords or access keys.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>Do not paste customer personal data, employee records, unpublished financial figures or confidential contract terms, unless policy says that tool may hold them.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>Remove names and identifiers when the task does not need them.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>Treat every output as a draft. The person who sends it is accountable for it.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>Say that AI was used where your policy or your customer requires it.</span></label></li>
+      <li><label><input type="checkbox" class="persist-check"><span>If you are unsure whether something may be pasted, ask before you paste it.</span></label></li>
+    </ul>
+  </div>
+  <p class="muted">A printable version is on the <a href="../checklists/safety-card.html">Safe use and verification card</a>.</p>
+</section>
+
+<!-- 01.9 -->
+<section id="from-the-trainer">
+  <h2>From the trainer</h2>
+  <div class="block voice"><div class="voice-head"><span class="avatar" aria-hidden="true">RR</span><div><b>From the trainer · Raushan Ranjan (MCT)</b><span>How I test an assistant before I recommend it</span></div></div>
+    <p>Before I recommend any assistant to a group, I give it a task where I already know the right answer, and I count what it invents. My favourite test is the Project Orbit meeting notes from <a href="../labs/lab-01.html#ex-1-1">Lab 01</a>, because they contain three traps: a “maybe” date, a guessed cause and a claim with no date.</p>
+    <ol class="steps">
+      <li>I run the one-line request “Summarise this meeting.” in each tool.</li>
+      <li>I mark every detail that is not in the notes.</li>
+      <li>I run the same notes with one extra sentence: <em>“Use only the notes; where a detail is missing, write ‘not stated’.”</em></li>
+    </ol>
+    <p>The tool that invents least on the first run is not always the one that writes best. What matters more is that the extra sentence fixes almost every invented detail in every tool. That is the whole of Module 01 in one experiment: the assistant knows language, not your situation.</p>
+  </div>
+</section>
+
+<section id="selfcheck">
+  <h2><span class="sec-num">01.9</span>Self-check</h2>
+  <div class="quiz">
+    <p class="q">Which task is the safest place to start using an assistant?</p>
+    <button class="quiz-option" data-correct="false" data-why="Decisions about people need agreed criteria, safeguards and human judgement. AI must not rank people.">Rank employees for redundancy from performance notes.</button>
+    <button class="quiz-option" data-correct="true" data-why="The source is supplied, the task is bounded, and you can check every line of the minutes against the notes.">Turn fictional meeting notes into decisions and actions.</button>
+    <button class="quiz-option" data-correct="false" data-why="Approval needs authority and controls. AI can help analyse, not approve.">Approve a supplier payment.</button>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </div>
+  <div class="selfcheck">
+    <details><summary>Why does an assistant sometimes state a date or number that is not in your document?</summary><p>It predicts the most likely next words. Where a fact is missing, a likely-sounding fact fills the gap. Tell it to write “not stated” instead of guessing, then check.</p></details>
+    <details><summary>You need a summary of last week's email thread with a vendor. Which tool can do it without you pasting anything?</summary><p>Microsoft 365 Copilot with the paid licence, because it can reach your mailbox. Copilot Chat, ChatGPT and Claude only see what you paste or upload.</p></details>
+    <details><summary>A long chat is giving worse answers than at the start. What do you do?</summary><p>Ask for a short summary of what has been agreed, then start a new chat with that summary. The early detail has been pushed out of the context window or is getting less attention.</p></details>
+    <details><summary>Is an internal policy “green” because it is not secret?</summary><p>Not automatically. It is usually amber: check that the tool is approved and that policy allows it. Approved Copilot in your own tenant is a different case from a personal account on a public tool.</p></details>
+    <details><summary>Who is accountable for an AI-drafted email that goes to a customer?</summary><p>The person who sends it. AI drafts; you decide.</p></details>
+  </div>
+
+  <div class="block takeaway"><div class="bh">Mindset takeaway</div>
+    <p>The assistant knows language, not your situation. Give it your situation, keep restricted data out, and check what comes back.</p>
+  </div>
+
+  <div class="block next">
+    <div><strong>Now practise it.</strong> Lab 01 has three short exercises with ready-made files and expected answers.</div>
+    <a class="btn primary" href="../labs/lab-01.html">Open Lab 01 →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="00-before-you-begin.html"><small>Previous</small>← Before you begin</a>
+  <a class="next" href="02-prompt-anatomy.html"><small>Next</small>Module 02 · Anatomy of an Effective Prompt →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

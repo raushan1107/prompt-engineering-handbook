@@ -1,0 +1,9 @@
+ACCOUNT NOTES (fictional)
+Customer: Meridian Foods
+Meeting: Operations Director, 18 April
+Current work: 60-site inventory rollout; phase 1 is 3 weeks late
+What we know: regional managers like the mobile workflow; finance wants a clearer ROI view; two integrations remain untested
+Open issue: customer requested weekend support during cutover; not in current scope
+Our position: can offer two weekend engineers if change request is signed by 10 April
+Goal: agree a recovery plan and protect phase 2
+Do not invent: customer strategy, budget, decision process, competitors

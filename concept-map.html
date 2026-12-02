@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="An expandable concept map of prompt engineering for business users: 63 concepts from LLM basics to CRIT, premortems and verification, each linked to its lesson.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/concept-map.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Prompt Engineering Concept Map: Every Idea on One Tree · Prompting at Work">
+<meta property="og:description" content="An expandable concept map of prompt engineering for business users: 63 concepts from LLM basics to CRIT, premortems and verification, each linked to its lesson.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/concept-map.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prompt Engineering Concept Map: Every Idea on One Tree · Prompting at Work">
+<meta name="twitter:description" content="An expandable concept map of prompt engineering for business users: 63 concepts from LLM basics to CRIT, premortems and verification, each linked to its lesson.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Prompt Engineering Concept Map: Every Idea on One Tree",
+   "headline": "Concept Map",
+   "description": "An expandable concept map of prompt engineering for business users: 63 concepts from LLM basics to CRIT, premortems and verification, each linked to its lesson.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/concept-map.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Concept map",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/concept-map.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Prompt Engineering Concept Map: Every Idea on One Tree · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-base="." data-page="map">
+<!-- Generated by a build script from one concept list. Edit the data, then regenerate. -->
+<div id="site-header"></div>
+<main id="main" class="map-page">
+
+<header class="chapter-head" style="padding-top:8px">
+  <div class="crumbs"><a href="index.html">Handbook</a> / <a href="index.html#keep">Part III · Keep</a> / Concept map</div>
+  <span class="eyebrow">Keep · Companion</span>
+  <h1>Concept Map</h1>
+  <p class="lead">Every idea in the handbook on one page, and how they connect. Read the family tree for the shape of the whole subject, open the decomposition tree to drill from a family down to a single concept, and follow the learning sequence to see what builds on what.</p>
+  <div class="hero-meta"><span class="chip accent">63 concepts</span><span class="chip">6 families</span><span class="chip">Click + to expand</span><span class="chip">Linked to every module, lab and glossary entry</span></div>
+  <hr class="rule">
+</header>
+
+<div class="how-grid">
+  <div class="how-item"><b>Map 1 · Family tree</b><span>The whole subject at a glance: one root, six families, every concept by name. Click a name to jump to its card.</span></div>
+  <div class="how-item"><b>Map 2 · Decomposition tree</b><span>Family → group → concept. Each concept opens to what it is, when to use it, what to watch out for and how to ask.</span></div>
+  <div class="how-item"><b>Map 3 · Learning sequence</b><span>What builds on what, so a trainer covering part of the path knows what learners need first.</span></div>
+  <div class="how-item"><b>Deep links</b><span>Every concept has an address, e.g. <a href="#c-crit">concept-map.html#c-crit</a>, which opens that card directly.</span></div>
+</div>
+
+<section id="family">
+  <span class="sec-num">Map 1</span>
+  <h2 style="margin-top:.2em">The family tree: every concept at a glance</h2>
+  <p>Read it top to bottom. The six families follow the order of the modules: first how assistants work and how to use them safely, then how to brief them, which techniques to apply, how to check the result, and finally how to make it a daily habit.</p>
+  <figure class="big-figure" style="overflow-x:auto">
+    <svg viewBox="0 0 1000 519" role="img" aria-label="Family tree: one root, six families of concepts, and every concept by name" style="min-width:820px;width:100%;height:auto;display:block">
+<rect class="b-accent" x="390" y="10" width="220" height="48" rx="12"/>
+<text x="500" y="40" text-anchor="middle" class="t-head" font-size="18">Prompting for work</text>
+<path class="ln" d="M500 58 V78 H89 M500 78 H909"/><path class="ln" d="M89 78 V96"/>
+<rect class="b-blue" x="12" y="96" width="154" height="64" rx="10"/>
+<text x="89" y="120" text-anchor="middle" class="t-head" font-size="14.5">How AI</text>
+<text x="89" y="138" text-anchor="middle" class="t-head" font-size="14.5">assistants work</text>
+<text x="89" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 01</text>
+<path class="ln-dash" d="M26 160 V436"/><path class="ln-dash" d="M26 182 H34"/><a href="#c-ai"><text x="38" y="186" font-size="11.5">AI (the field)</text></a><path class="ln-dash" d="M26 201 H34"/><a href="#c-ml"><text x="38" y="205" font-size="11.5">Machine learning</text></a><path class="ln-dash" d="M26 220 H34"/><a href="#c-genai"><text x="38" y="224" font-size="11.5">Generative AI</text></a><path class="ln-dash" d="M26 239 H34"/><a href="#c-llm"><text x="38" y="243" font-size="11.5">LLM</text></a><path class="ln-dash" d="M26 258 H34"/><a href="#c-assistant"><text x="38" y="262" font-size="11.5">AI assistant</text></a><path class="ln-dash" d="M26 277 H34"/><a href="#c-prediction"><text x="38" y="281" font-size="11.5">Prediction</text></a><path class="ln-dash" d="M26 296 H34"/><a href="#c-prompt"><text x="38" y="300" font-size="11.5">Prompt</text></a><path class="ln-dash" d="M26 315 H34"/><a href="#c-token"><text x="38" y="319" font-size="11.5">Token</text></a><path class="ln-dash" d="M26 334 H34"/><a href="#c-context-window"><text x="38" y="338" font-size="11.5">Context window</text></a><path class="ln-dash" d="M26 353 H34"/><a href="#c-hallucination"><text x="38" y="357" font-size="11.5">Invented facts</text></a><path class="ln-dash" d="M26 372 H34"/><a href="#c-outdated"><text x="38" y="376" font-size="11.5">Out of date</text></a><path class="ln-dash" d="M26 391 H34"/><a href="#c-bias"><text x="38" y="395" font-size="11.5">Bias</text></a><path class="ln-dash" d="M26 410 H34"/><a href="#c-silent"><text x="38" y="414" font-size="11.5">Silent gaps</text></a><path class="ln-dash" d="M26 429 H34"/><a href="#c-automation-bias"><text x="38" y="433" font-size="11.5">Automation bias</text></a><path class="ln" d="M253 78 V96"/>
+<rect class="b-green" x="176" y="96" width="154" height="64" rx="10"/>
+<text x="253" y="120" text-anchor="middle" class="t-head" font-size="14.5">Safe use and</text>
+<text x="253" y="138" text-anchor="middle" class="t-head" font-size="14.5">choosing a tool</text>
+<text x="253" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 01</text>
+<path class="ln-dash" d="M190 160 V284"/><path class="ln-dash" d="M190 182 H198"/><a href="#c-copilot"><text x="202" y="186" font-size="11.5">Copilot</text></a><path class="ln-dash" d="M190 201 H198"/><a href="#c-copilot-chat"><text x="202" y="205" font-size="11.5">Copilot Chat</text></a><path class="ln-dash" d="M190 220 H198"/><a href="#c-chatgpt-claude"><text x="202" y="224" font-size="11.5">ChatGPT and Claude</text></a><path class="ln-dash" d="M190 239 H198"/><a href="#c-traffic"><text x="202" y="243" font-size="11.5">Green/amber/red</text></a><path class="ln-dash" d="M190 258 H198"/><a href="#c-safe-checklist"><text x="202" y="262" font-size="11.5">Safe-use checklist</text></a><path class="ln-dash" d="M190 277 H198"/><a href="#c-hitl"><text x="202" y="281" font-size="11.5">Human in the loop</text></a><path class="ln" d="M417 78 V96"/>
+<rect class="b-violet" x="340" y="96" width="154" height="64" rx="10"/>
+<text x="417" y="120" text-anchor="middle" class="t-head" font-size="14.5">Briefing and</text>
+<text x="417" y="138" text-anchor="middle" class="t-head" font-size="14.5">frameworks</text>
+<text x="417" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 02</text>
+<path class="ln-dash" d="M354 160 V493"/><path class="ln-dash" d="M354 182 H362"/><a href="#c-work-brief"><text x="366" y="186" font-size="11.5">Work brief</text></a><path class="ln-dash" d="M354 201 H362"/><a href="#c-six"><text x="366" y="205" font-size="11.5">Six ingredients</text></a><path class="ln-dash" d="M354 220 H362"/><a href="#c-role"><text x="366" y="224" font-size="11.5">Role</text></a><path class="ln-dash" d="M354 239 H362"/><a href="#c-source"><text x="366" y="243" font-size="11.5">Source</text></a><path class="ln-dash" d="M354 258 H362"/><a href="#c-format"><text x="366" y="262" font-size="11.5">Format</text></a><path class="ln-dash" d="M354 277 H362"/><a href="#c-choose"><text x="366" y="281" font-size="11.5">Choosing one</text></a><path class="ln-dash" d="M354 296 H362"/><a href="#c-rtf"><text x="366" y="300" font-size="11.5">RTF</text></a><path class="ln-dash" d="M354 315 H362"/><a href="#c-costar"><text x="366" y="319" font-size="11.5">CO-STAR</text></a><path class="ln-dash" d="M354 334 H362"/><a href="#c-microsoft"><text x="366" y="338" font-size="11.5">Microsoft 4 parts</text></a><path class="ln-dash" d="M354 353 H362"/><a href="#c-crit"><text x="366" y="357" font-size="11.5">CRIT</text></a><path class="ln-dash" d="M354 372 H362"/><a href="#c-interview"><text x="366" y="376" font-size="11.5">Interview step</text></a><path class="ln-dash" d="M354 391 H362"/><a href="#c-grounding"><text x="366" y="395" font-size="11.5">Grounding</text></a><path class="ln-dash" d="M354 410 H362"/><a href="#c-paste-upload"><text x="366" y="414" font-size="11.5">Paste or upload</text></a><path class="ln-dash" d="M354 429 H362"/><a href="#c-not-stated"><text x="366" y="433" font-size="11.5">“Not stated”</text></a><path class="ln-dash" d="M354 448 H362"/><a href="#c-iterate"><text x="366" y="452" font-size="11.5">Follow-ups</text></a><path class="ln-dash" d="M354 467 H362"/><a href="#c-done"><text x="366" y="471" font-size="11.5">Define “done”</text></a><path class="ln-dash" d="M354 486 H362"/><a href="#c-fresh"><text x="366" y="490" font-size="11.5">Start fresh</text></a><path class="ln" d="M581 78 V96"/>
+<rect class="b-teal" x="504" y="96" width="154" height="64" rx="10"/>
+<text x="581" y="120" text-anchor="middle" class="t-head" font-size="14.5">Techniques and</text>
+<text x="581" y="138" text-anchor="middle" class="t-head" font-size="14.5">thinking tools</text>
+<text x="581" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 03</text>
+<path class="ln-dash" d="M518 160 V398"/><path class="ln-dash" d="M518 182 H526"/><a href="#c-zero-shot"><text x="530" y="186" font-size="11.5">Zero-shot</text></a><path class="ln-dash" d="M518 201 H526"/><a href="#c-few-shot"><text x="530" y="205" font-size="11.5">Few-shot</text></a><path class="ln-dash" d="M518 220 H526"/><a href="#c-step"><text x="530" y="224" font-size="11.5">Step-by-step</text></a><path class="ln-dash" d="M518 239 H526"/><a href="#c-chaining"><text x="530" y="243" font-size="11.5">Prompt chaining</text></a><path class="ln-dash" d="M518 258 H526"/><a href="#c-template"><text x="530" y="262" font-size="11.5">Template pattern</text></a><path class="ln-dash" d="M518 277 H526"/><a href="#c-critique"><text x="530" y="281" font-size="11.5">Critique pattern</text></a><path class="ln-dash" d="M518 296 H526"/><a href="#c-premortem"><text x="530" y="300" font-size="11.5">Premortem</text></a><path class="ln-dash" d="M518 315 H526"/><a href="#c-options"><text x="530" y="319" font-size="11.5">Options first</text></a><path class="ln-dash" d="M518 334 H526"/><a href="#c-argue"><text x="530" y="338" font-size="11.5">Argue against me</text></a><path class="ln-dash" d="M518 353 H526"/><a href="#c-assumptions"><text x="530" y="357" font-size="11.5">Ask assumptions</text></a><path class="ln-dash" d="M518 372 H526"/><a href="#c-show-good"><text x="530" y="376" font-size="11.5">Show what good is</text></a><path class="ln-dash" d="M518 391 H526"/><a href="#c-mistakes"><text x="530" y="395" font-size="11.5">Common mistakes</text></a><path class="ln" d="M745 78 V96"/>
+<rect class="b-rose" x="668" y="96" width="154" height="64" rx="10"/>
+<text x="745" y="120" text-anchor="middle" class="t-head" font-size="14.5">Checking the</text>
+<text x="745" y="138" text-anchor="middle" class="t-head" font-size="14.5">output</text>
+<text x="745" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 01+03</text>
+<path class="ln-dash" d="M682 160 V246"/><path class="ln-dash" d="M682 182 H690"/><a href="#c-invented"><text x="694" y="186" font-size="11.5">Made-up figures</text></a><path class="ln-dash" d="M682 201 H690"/><a href="#c-verification"><text x="694" y="205" font-size="11.5">Verification</text></a><path class="ln-dash" d="M682 220 H690"/><a href="#c-audit"><text x="694" y="224" font-size="11.5">Source audit</text></a><path class="ln-dash" d="M682 239 H690"/><a href="#c-name"><text x="694" y="243" font-size="11.5">Name to this?</text></a><path class="ln" d="M909 78 V96"/>
+<rect class="b-amber" x="832" y="96" width="154" height="64" rx="10"/>
+<text x="909" y="120" text-anchor="middle" class="t-head" font-size="14.5">Putting it</text>
+<text x="909" y="138" text-anchor="middle" class="t-head" font-size="14.5">to work</text>
+<text x="909" y="153" text-anchor="middle" class="t-mono t-muted" font-size="10.5">M 04</text>
+<path class="ln-dash" d="M846 160 V360"/><path class="ln-dash" d="M846 182 H854"/><a href="#c-apps"><text x="858" y="186" font-size="11.5">Copilot in your apps</text></a><path class="ln-dash" d="M846 201 H854"/><a href="#c-long-docs"><text x="858" y="205" font-size="11.5">Long documents</text></a><path class="ln-dash" d="M846 220 H854"/><a href="#c-by-function"><text x="858" y="224" font-size="11.5">By function</text></a><path class="ln-dash" d="M846 239 H854"/><a href="#c-workflow"><text x="858" y="243" font-size="11.5">The 5-step workflow</text></a><path class="ln-dash" d="M846 258 H854"/><a href="#c-library"><text x="858" y="262" font-size="11.5">Prompt library</text></a><path class="ln-dash" d="M846 277 H854"/><a href="#c-placeholder"><text x="858" y="281" font-size="11.5">Placeholders</text></a><path class="ln-dash" d="M846 296 H854"/><a href="#c-capstone"><text x="858" y="300" font-size="11.5">Capstone</text></a><path class="ln-dash" d="M846 315 H854"/><a href="#c-assessment"><text x="858" y="319" font-size="11.5">Four-point check</text></a><path class="ln-dash" d="M846 334 H854"/><a href="#c-thirty"><text x="858" y="338" font-size="11.5">30 days of practice</text></a><path class="ln-dash" d="M846 353 H854"/><a href="#c-next"><text x="858" y="357" font-size="11.5">Next steps</text></a></svg>
+    <figcaption><b>Figure C.1 · The family tree.</b> Each family has a colour that is used again in the tree below. Names are shortened to fit; the full names are on the cards.</figcaption>
+  </figure>
+</section>
+
+<section id="tree">
+  <span class="sec-num">Map 2</span>
+  <h2 style="margin-top:.2em">The decomposition tree: open any branch</h2>
+  <p>Press <strong>+</strong> on a family to see its groups, and on a group to see its concepts. Open a concept for its card. Filter by a word you remember, such as <em>source</em>, <em>interview</em>, <em>Excel</em> or <em>not stated</em>.</p>
+
+  <div class="tree-tools" data-tree-tools>
+    <label class="tree-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" data-tree-filter placeholder="Filter by keyword: source, interview, premortem, Copilot…" aria-label="Filter the tree by keyword">
+    </label>
+    <div class="tree-btns">
+      <button type="button" data-tree-expand="branches">Show all concepts</button>
+      <button type="button" data-tree-expand="all">Expand everything</button>
+      <button type="button" data-tree-expand="none">Collapse</button>
+    </div>
+    <p class="tree-status" data-tree-status aria-live="polite"></p>
+  </div>
+
+  <div class="tn-legends">
+    <a class="tn-legend" href="#t-how" style="--tone:var(--blue);--tone-soft:var(--blue-soft)"><span class="tn-dot"></span>How AI assistants work</a>
+    <a class="tn-legend" href="#t-safe" style="--tone:var(--green);--tone-soft:var(--green-soft)"><span class="tn-dot"></span>Using AI safely and choosing the tool</a>
+    <a class="tn-legend" href="#t-brief" style="--tone:var(--violet);--tone-soft:var(--violet-soft)"><span class="tn-dot"></span>Briefing: ingredients and frameworks</a>
+    <a class="tn-legend" href="#t-tech" style="--tone:var(--teal);--tone-soft:var(--teal-soft)"><span class="tn-dot"></span>Techniques and thinking tools</a>
+    <a class="tn-legend" href="#t-check" style="--tone:var(--rose);--tone-soft:var(--rose-soft)"><span class="tn-dot"></span>Checking the output</a>
+    <a class="tn-legend" href="#t-work" style="--tone:var(--amber);--tone-soft:var(--amber-soft)"><span class="tn-dot"></span>Putting it to work</a>
+  </div>
+
+  <div class="dtree" data-tree>
+    <div class="tn-root"><i class="tn-root-mark" style="font-style:normal">PB</i><div><b>Prompting for work</b><span>Getting reliable, work-ready output from ChatGPT, Claude and Microsoft 365 Copilot</span></div></div>
+    <ul class="tree">
+<li class="tn-branch lvl1" id="t-how" style="--tone:var(--blue);--tone-soft:var(--blue-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><span class="tn-name">How AI assistants work</span><span class="tn-hint">What is on the other side of the chat box? · Module 01</span><span class="tn-count" title="14 concepts">14</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">The family of terms</span><span class="tn-hint">field → model → application</span><span class="tn-count">5</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-ai"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Artificial intelligence</span><span class="tn-hint">the broad field</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The broad field of building machines that do tasks which usually need human judgement. Everything else on this map sits inside it.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You need the umbrella term, e.g. explaining to a colleague where generative AI fits.</div><div class="tn-row avoid"><b>Watch out</b>Calling every spreadsheet rule or automation "AI".</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Explain the difference between AI, machine learning and generative AI in three lines.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#genai">Module 01.2 The family of terms →</a><a class="tn-link" href="glossary.html#g-artificial-intelligence-ai">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-ml"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Machine learning</span><span class="tn-hint">a branch of AI</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The branch of AI in which systems learn patterns from data instead of following hand-written rules: forecasting, fraud alerts, spam filters.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Separating predictive tools (forecast, classify) from generative ones (create).</div><div class="tn-row avoid"><b>Watch out</b>Assuming every ML system in your business creates content. Most only predict or classify.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#genai">Module 01.2 The fields, nested →</a><a class="tn-link" href="glossary.html#g-machine-learning-ml">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-genai"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Generative AI</span><span class="tn-hint">a branch of ML that creates</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The branch of machine learning that builds models which create new content (text, images, audio, code) by learning patterns in very large amounts of existing content. A field of study and engineering, not a single product.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Talking about the whole area, its models and the kinds of output they make.</div><div class="tn-row avoid"><b>Watch out</b>Saying “generative AI said…”. A specific application said it, using a specific model.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#genai">Module 01.2 Field, model, application →</a><a class="tn-link" href="glossary.html#g-generative-ai">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-llm"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Large language model (LLM)</span><span class="tn-hint">the trained engine</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A trained generative AI model that reads and writes language by predicting the next piece of text. GPT, Claude and the models inside Copilot are LLMs.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Explaining why answers are fluent, why they vary, and why they can be wrong.</div><div class="tn-row avoid"><b>Watch out</b>Treating the model as a database of facts. It stores patterns, not your records.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#llm">Module 01.3 How an LLM writes →</a><a class="tn-link" href="glossary.html#g-large-language-model-llm">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-assistant"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">AI assistant (application)</span><span class="tn-hint">the app you actually use</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">An application built on an LLM, such as ChatGPT, Claude or Microsoft 365 Copilot. It adds the chat window, file upload, web search, access to work data and safety controls.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Choosing a tool: the application decides what the model can see.</div><div class="tn-row avoid"><b>Watch out</b>Assuming two apps behave the same because their models are similar.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#genai">Module 01.2 Field, model, application →</a><a class="tn-link" href="labs/lab-01.html#ex-1-4">Practise: Lab 01 · Exercise 1.4 →</a><a class="tn-link" href="glossary.html#g-ai-assistant-application">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">How the model writes</span><span class="tn-hint">prediction, tokens and memory</span><span class="tn-count">4</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-prediction"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Next-word prediction</span><span class="tn-hint">likely, not checked</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The single step behind every answer: the model ranks possible next words, picks a likely one, adds it and repeats.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Explaining why a missing fact gets filled with a plausible one.</div><div class="tn-row avoid"><b>Watch out</b>Reading confidence as accuracy. Likely is not the same as true.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#llm">Module 01.3 Prediction, one step at a time →</a><a class="tn-link" href="labs/lab-01.html#ex-1-3">Practise: Lab 01 · Exercise 1.3 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-prompt"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Prompt</span><span class="tn-hint">the only briefing it gets</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Everything you give the assistant for a request: the instruction, the background and any material.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Every time. What is not in the prompt (or the tool’s data), the assistant does not know.</div><div class="tn-row avoid"><b>Watch out</b>One-line prompts for work that matters.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Before you start, tell me what information you are missing.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#context">Module 01.4 Prompts, tokens, context window →</a><a class="tn-link" href="labs/lab-01.html#ex-1-1">Practise: Lab 01 · Exercise 1.1 →</a><a class="tn-link" href="glossary.html#g-prompt">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-token"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Token</span><span class="tn-hint">about ¾ of a word</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The small chunks of text a model reads and writes. Limits on length and cost are counted in tokens.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Working with long documents or long chats.</div><div class="tn-row avoid"><b>Watch out</b>Pasting far more than the task needs.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#context">Module 01.4 Tokens →</a><a class="tn-link" href="glossary.html#g-token">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-context-window"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Context window</span><span class="tn-hint">what fits on the desk</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">How much text the model can consider at once: instructions, your prompt, files, earlier chat and its own answer.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>A long chat starts getting worse, or a long file seems half-read.</div><div class="tn-row avoid"><b>Watch out</b>Expecting it to remember the start of a very long chat.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Summarise what we have agreed so far in ten lines.” Then start a new chat with it.</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#context">Module 01.4 The model’s desk →</a><a class="tn-link" href="glossary.html#g-context-window">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Where it goes wrong</span><span class="tn-hint">the five failure modes</span><span class="tn-count">5</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-hallucination"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Invented facts (hallucination)</span><span class="tn-hint">plausible, baseless</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A date, number, name, quote or source the assistant produced with no basis in what it was given.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Checking any output with facts in it.</div><div class="tn-row avoid"><b>Watch out</b>Asking the same assistant whether it was right, and trusting that answer.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“If the source does not say, write ‘not stated’. Do not guess.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#limits">Module 01.6 What AI cannot do →</a><a class="tn-link" href="labs/lab-01.html#ex-1-3">Practise: Lab 01 · Exercise 1.3 →</a><a class="tn-link" href="glossary.html#g-hallucination-invented-fact">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-outdated"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Out-of-date knowledge</span><span class="tn-hint">training stops at a date</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The model’s general knowledge ends where its training data ends: old prices, old product names, last year’s policy.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Anything time-sensitive.</div><div class="tn-row avoid"><b>Watch out</b>Asking from memory instead of supplying the current document.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Use only the attached current version.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#limits">Module 01.6 Failure modes →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-bias"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Bias</span><span class="tn-hint">skew from training data</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Stereotyped or uneven output inherited from training data, for example in job adverts or descriptions of people.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any content about people: hiring, performance, customers.</div><div class="tn-row avoid"><b>Watch out</b>Letting the assistant rank or judge people.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Review this job advert for exclusionary or gendered wording.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#limits">Module 01.6 Failure modes →</a><a class="tn-link" href="labs/lab-04.html#ex-4-1">Practise: Lab 04 · Exercise 4.1 →</a><a class="tn-link" href="glossary.html#g-bias">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-silent"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Silent assumptions</span><span class="tn-hint">gaps filled without telling you</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The assistant fills a policy or process gap and does not say so.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>The answer looks confident but you cannot see what it rests on.</div><div class="tn-row avoid"><b>Watch out</b>Accepting a confident answer without asking what it assumed.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“List the assumptions you made and mark the ones I should verify.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#limits">Module 01.6 Failure modes →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-automation-bias"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Automation bias</span><span class="tn-hint">trusting polish</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Trusting an answer because it is polished, formatted and confident rather than because it has been checked.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Reviewing any AI draft, especially a well-formatted one.</div><div class="tn-row avoid"><b>Watch out</b>Skipping the check because the answer “looks professional”.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#limits">Module 01.6 Failure modes →</a><a class="tn-link" href="glossary.html#g-automation-bias">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+<li class="tn-branch lvl1" id="t-safe" style="--tone:var(--green);--tone-soft:var(--green-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><span class="tn-name">Using AI safely and choosing the tool</span><span class="tn-hint">Which tool, and what may go into it? · Module 01</span><span class="tn-count" title="6 concepts">6</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Choose the tool</span><span class="tn-hint">by what it can see</span><span class="tn-count">3</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-copilot"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Microsoft 365 Copilot</span><span class="tn-hint">paid licence · sees your work data</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The licensed assistant that also works over the mail, meetings, chats and files you already have permission to see.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>The material lives in Microsoft 365: threads, meetings, Word, Excel, PowerPoint.</div><div class="tn-row avoid"><b>Watch out</b>Expecting it to see files you cannot open yourself. It respects your permissions.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Summarise the thread with [vendor] from the last 30 days.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#tools">Module 01.5 What each tool can see →</a><a class="tn-link" href="labs/lab-01.html#ex-1-4">Practise: Lab 01 · Exercise 1.4 →</a><a class="tn-link" href="glossary.html#g-copilot-microsoft-365-copilot">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-copilot-chat"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Microsoft 365 Copilot Chat</span><span class="tn-hint">work account · web + what you give it</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The assistant included with Microsoft 365 work accounts. It sees what you paste or upload and the web, not your wider mailbox and files.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>General drafting and summarising under your work account.</div><div class="tn-row avoid"><b>Watch out</b>Asking it about “yesterday’s meeting” without giving it the content.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#tools">Module 01.5 Meet the tools →</a><a class="tn-link" href="labs/lab-01.html#ex-1-4">Practise: Lab 01 · Exercise 1.4 →</a><a class="tn-link" href="glossary.html#g-copilot-chat">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-chatgpt-claude"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">ChatGPT and Claude</span><span class="tn-hint">approved account · long documents</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">General assistants that see only what you paste or upload (and the web, where enabled). Strong on long documents, comparisons and drafting.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Reviewing and comparing contracts, policies and SLAs; checklists, process flows, training content.</div><div class="tn-row avoid"><b>Watch out</b>Using a personal account for work data.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#choose-tool">Module 01.5 Choosing the right tool →</a><a class="tn-link" href="labs/lab-01.html#ex-1-4">Practise: Lab 01 · Exercise 1.4 →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Safe use</span><span class="tn-hint">decide before you paste</span><span class="tn-count">3</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-traffic"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Green, amber, red data</span><span class="tn-hint">what may be pasted where</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A quick way to classify material before pasting: green (public, fictional, your own drafts), amber (internal, check first), red (passwords, employee records, unpublished results, confidential terms).</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Every time you are about to paste or upload work material.</div><div class="tn-row avoid"><b>Watch out</b>Judging the data alone. The answer depends on the data and the tool together.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#safety">Module 01.8 Responsible and safe use →</a><a class="tn-link" href="labs/lab-01.html#ex-1-2">Practise: Lab 01 · Exercise 1.2 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-safe-checklist"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Safe-use checklist</span><span class="tn-hint">seven rules</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The seven rules used where no written policy exists: approved tools only, no secrets, no restricted data, remove identifiers, treat output as a draft, disclose where required, ask when unsure.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Before any real task, and when teaching others.</div><div class="tn-row avoid"><b>Watch out</b>Assuming “internal” means “safe for any tool”.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#safe-checklist">Module 01.8 Safe-use checklist →</a><a class="tn-link" href="labs/lab-01.html#ex-1-2">Practise: Lab 01 · Exercise 1.2 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-hitl"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Human in the loop</span><span class="tn-hint">AI drafts, you decide</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">You brief, the AI drafts, you check, you decide. The person who sends the output is accountable for it.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Always. It is the principle that makes the rest safe.</div><div class="tn-row avoid"><b>Watch out</b>Letting the assistant make final decisions about people, money or contracts.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/01-foundations.html#loop">Module 01.7 Who does what →</a><a class="tn-link" href="glossary.html#g-human-in-the-loop">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+<li class="tn-branch lvl1" id="t-brief" style="--tone:var(--violet);--tone-soft:var(--violet-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span class="tn-name">Briefing: ingredients and frameworks</span><span class="tn-hint">How do I write a brief it can work from? · Module 02</span><span class="tn-count" title="17 concepts">17</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">The brief</span><span class="tn-hint">six ingredients underneath every framework</span><span class="tn-count">5</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-work-brief"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">A prompt is a work brief</span><span class="tn-hint">brief it like a new colleague</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Write what a capable colleague who joined this morning would need before starting: the job, the background, the material, the shape of the answer.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any request where the first answer disappointed.</div><div class="tn-row avoid"><b>Watch out</b>Hunting for magic words instead of adding missing information.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#brief">Module 02.2 A prompt is a work brief →</a><a class="tn-link" href="labs/lab-02.html#ex-2-2">Practise: Lab 02 · Exercise 2.2 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-six"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">The six ingredients</span><span class="tn-hint">role · task · context · source · format · interview</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Who should answer, what you want, the background, the material to work from, the shape of the answer, and questions before answering. Every framework is a selection of these.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Diagnosing a weak answer: find the missing ingredient.</div><div class="tn-row avoid"><b>Watch out</b>Memorising acronyms instead of the ingredients.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#six">Module 02.3 The six ingredients →</a><a class="tn-link" href="labs/lab-02.html#ex-2-6">Practise: Lab 02 · Exercise 2.6 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-role"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Role</span><span class="tn-hint">the point of view</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The expert you want answering, e.g. a procurement manager. It sets viewpoint and tone.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Tone and perspective matter.</div><div class="tn-row avoid"><b>Watch out</b>Expecting a role to make facts accurate. It does not.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Act as a procurement manager experienced in vendor escalations.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#six">Module 02.3 Role →</a><a class="tn-link" href="glossary.html#g-role">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-source"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Source</span><span class="tn-hint">the material to work from</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The file, thread, notes or data the answer must come from.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any answer with facts, numbers, names or dates.</div><div class="tn-row avoid"><b>Watch out</b>Describing the material from memory instead of supplying it.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Use only the thread below.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#six">Module 02.3 Source →</a><a class="tn-link" href="labs/lab-02.html#ex-2-4">Practise: Lab 02 · Exercise 2.4 →</a><a class="tn-link" href="glossary.html#g-source">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-format"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Format</span><span class="tn-hint">the shape of the answer</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Length, structure, tone, audience and what to avoid; what “done” looks like.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You keep getting something close but not usable.</div><div class="tn-row avoid"><b>Watch out</b>Leaving it out, then reworking the result by hand.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“A table: action | owner | due date. Under 150 words above it.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#six">Module 02.3 Format →</a><a class="tn-link" href="labs/lab-02.html#ex-2-1">Practise: Lab 02 · Exercise 2.1 →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">The four frameworks</span><span class="tn-hint">pick the lightest one that fits</span><span class="tn-count">6</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-choose"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Choosing a framework</span><span class="tn-hint">quick · audience · sources · matters</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Quick and routine: RTF. Written for an audience: CO-STAR. Answer must come from files or mail: Microsoft’s four parts. It matters and the detail is in your head: CRIT.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Starting any new task.</div><div class="tn-row avoid"><b>Watch out</b>Using CRIT for a two-line request, or RTF for a vendor escalation.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#choose">Module 02.4 Choosing a framework →</a><a class="tn-link" href="labs/lab-02.html#ex-2-5">Practise: Lab 02 · Exercise 2.5 →</a><a class="tn-link" href="glossary.html#g-framework-prompt-framework">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-rtf"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">RTF</span><span class="tn-hint">Role · Task · Format</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The lightweight framework for quick, routine requests that take under two minutes to brief.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Minutes, Excel help, tidying text, classification.</div><div class="tn-row avoid"><b>Watch out</b>Work that goes to a customer or a senior person.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Role: … Task: … Format: three sections, one page.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#rtf">Module 02.5 RTF →</a><a class="tn-link" href="labs/lab-02.html#ex-2-1">Practise: Lab 02 · Exercise 2.1 →</a><a class="tn-link" href="glossary.html#g-rtf">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-costar"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">CO-STAR</span><span class="tn-hint">Context · Objective · Style · Tone · Audience · Response</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The framework for anything written for someone: emails, announcements, adverts, replies.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Tone and reader matter as much as content.</div><div class="tn-row avoid"><b>Watch out</b>Leaving out the audience, so the tone is guessed.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#costar">Module 02.6 CO-STAR →</a><a class="tn-link" href="labs/lab-02.html#ex-2-3">Practise: Lab 02 · Exercise 2.3 →</a><a class="tn-link" href="glossary.html#g-co-star">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-microsoft"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Microsoft’s four parts</span><span class="tn-hint">Goal · Context · Source · Expectations</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Microsoft’s framework for Copilot and any work where the answer must come from named files, mail or meetings.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Summaries, action lists and reports grounded in your sources.</div><div class="tn-row avoid"><b>Watch out</b>Naming no source, so Copilot searches broadly.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Source: the thread with the facilities vendor over the last 30 days.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#microsoft">Module 02.7 Microsoft’s four parts →</a><a class="tn-link" href="labs/lab-02.html#ex-2-4">Practise: Lab 02 · Exercise 2.4 →</a><a class="tn-link" href="glossary.html#g-microsoft-four-parts">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-crit"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">CRIT</span><span class="tn-hint">Context · Role · Interview · Task</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The framework for work that matters. The assistant asks you questions before it writes.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Anything going to a customer, vendor or senior person, or used for a decision.</div><div class="tn-row avoid"><b>Watch out</b>Answering the interview in two words. The answers are the quality.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#crit">Module 02.8 CRIT in detail →</a><a class="tn-link" href="labs/lab-02.html#ex-2-2">Practise: Lab 02 · Exercise 2.2 →</a><a class="tn-link" href="glossary.html#g-crit">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-interview"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">The interview step</span><span class="tn-hint">questions before answers</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Telling the assistant to ask you up to four or five questions, one at a time, before producing anything.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>The work matters and the detail is mostly in your head.</div><div class="tn-row avoid"><b>Watch out</b>Using it on quick routine requests, where it only adds time.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Before you write anything, ask me up to four questions, one at a time.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#skip">Module 02.10 When to skip the interview →</a><a class="tn-link" href="labs/lab-02.html#ex-2-2">Practise: Lab 02 · Exercise 2.2 →</a><a class="tn-link" href="glossary.html#g-interview-step">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Input and follow-up</span><span class="tn-hint">what to give it and how to refine</span><span class="tn-count">6</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-grounding"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Grounding</span><span class="tn-hint">work from a named source</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Telling the assistant to work only from material you supply or name, not from general patterns.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Facts must be right.</div><div class="tn-row avoid"><b>Watch out</b>Grounding in a source you have not checked yourself.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Use only the attached policy. Quote the line that supports each answer.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#input">Module 02.11 The right input →</a><a class="tn-link" href="labs/lab-03.html#ex-3-6">Practise: Lab 03 · Exercise 3.6 →</a><a class="tn-link" href="glossary.html#g-grounding">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-paste-upload"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Paste, upload or reference</span><span class="tn-hint">three ways to give material</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Paste text into the chat, upload a file, or in Copilot reference a file with “/”. Same prompt, different route.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Every exercise in the workbook.</div><div class="tn-row avoid"><b>Watch out</b>Pasting more than the task needs, or restricted data.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#input">Module 02.11 Paste, upload, reference →</a><a class="tn-link" href="labs/lab-01.html#ex-1-1">Practise: Lab 01 · Exercise 1.1 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-not-stated"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">“Not stated”</span><span class="tn-hint">give it a way out</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">An instruction to write “not stated” where the source is silent, instead of guessing.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any summary, minutes or action list from a source.</div><div class="tn-row avoid"><b>Watch out</b>Forgetting it, so gaps fill with likely-sounding facts.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“If the document does not say, write ‘not stated’. Do not guess.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#input">Module 02.11 Giving it a way out →</a><a class="tn-link" href="labs/lab-02.html#ex-2-1">Practise: Lab 02 · Exercise 2.1 →</a><a class="tn-link" href="glossary.html#g-not-stated">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-iterate"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Iterating with follow-ups</span><span class="tn-hint">refine, do not restart</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Improving a result with targeted follow-ups in the same chat: fix one part, change the tone, ask what is unsupported.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>The answer is close but not right.</div><div class="tn-row avoid"><b>Watch out</b>Starting over every time, or patching wording instead of improving the brief.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Rewrite only the opening. Keep the rest.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#iterate">Module 02.12 Iterating →</a><a class="tn-link" href="labs/lab-02.html#ex-2-6">Practise: Lab 02 · Exercise 2.6 →</a><a class="tn-link" href="glossary.html#g-iteration-follow-up">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-done"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Say what done looks like</span><span class="tn-hint">a finish line</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Stating the criteria for a finished result: length, owners, no jargon.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You keep getting something close but not usable.</div><div class="tn-row avoid"><b>Watch out</b>Leaving “done” to the assistant’s judgement.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“It is finished when it fits on one page and names an owner for every action.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#iterate">Module 02.12 Iterating →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-fresh"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Start fresh when it drifts</span><span class="tn-hint">summary, then new chat</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">When a long chat gets worse, ask for a short summary and begin a new chat with it.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Answers degrade or keep repeating a wrong assumption.</div><div class="tn-row avoid"><b>Watch out</b>Carrying a wrong assumption through twenty more turns.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Summarise our decisions so far in ten lines so I can start a new chat.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/02-prompt-anatomy.html#iterate">Module 02.12 When to restart →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+<li class="tn-branch lvl1" id="t-tech" style="--tone:var(--teal);--tone-soft:var(--teal-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h5v5H4zM15 13h5v5h-5zM9 8.5h3a2 2 0 0 1 2 2V13"/></svg></span><span class="tn-name">Techniques and thinking tools</span><span class="tn-hint">How should the work be done? · Module 03</span><span class="tn-count" title="12 concepts">12</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Ways to ask</span><span class="tn-hint">techniques shape how the work is done</span><span class="tn-count">6</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-zero-shot"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Zero-shot</span><span class="tn-hint">just ask</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking directly, with no examples. Fine when the task and format are common and clear.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Simple, well-known tasks.</div><div class="tn-row avoid"><b>Watch out</b>Classification with house rules, or a particular style.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#zero-few">Module 03.3 Zero-shot and few-shot →</a><a class="tn-link" href="labs/lab-03.html#ex-3-1">Practise: Lab 03 · Exercise 3.1 →</a><a class="tn-link" href="glossary.html#g-zero-shot-prompting">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-few-shot"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Few-shot</span><span class="tn-hint">show two to five examples</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Giving a few worked examples so the assistant learns the rule, labels or style from them.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Labels, tone, edge cases and house style.</div><div class="tn-row avoid"><b>Watch out</b>Examples that all look the same, so the edge cases stay unclear.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Here are three examples of how I want it done: … Now classify these.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#zero-few">Module 03.3 Few-shot →</a><a class="tn-link" href="labs/lab-03.html#ex-3-1">Practise: Lab 03 · Exercise 3.1 →</a><a class="tn-link" href="glossary.html#g-few-shot-prompting">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-step"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Step-by-step</span><span class="tn-hint">visible method</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking the assistant to work through analysis in steps and show the evidence, assumptions and calculations you can inspect.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Root causes, analysis of data, reasoning tasks.</div><div class="tn-row avoid"><b>Watch out</b>Accepting a conclusion without the evidence behind it.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Work through this step by step. Separate facts, hypotheses and missing evidence.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#step-by-step">Module 03.4 Step-by-step →</a><a class="tn-link" href="labs/lab-03.html#ex-3-2">Practise: Lab 03 · Exercise 3.2 →</a><a class="tn-link" href="glossary.html#g-step-by-step-prompting">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-chaining"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Prompt chaining</span><span class="tn-hint">work in stages</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Breaking a big task into a chain of smaller prompts (extract, analyse, decide, communicate), reviewing each before the next.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Long outputs: reports, procedures, process documents.</div><div class="tn-row avoid"><b>Watch out</b>Asking for everything in one leap.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Agree the outline first. Stop and wait for my review before continuing.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#chaining">Module 03.5 Prompt chaining →</a><a class="tn-link" href="labs/lab-03.html#ex-3-5">Practise: Lab 03 · Exercise 3.5 →</a><a class="tn-link" href="glossary.html#g-prompt-chaining">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-template"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Template pattern</span><span class="tn-hint">reusable prompts</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A prompt with [placeholders] that can be reused for the same kind of task.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any task you repeat weekly.</div><div class="tn-row avoid"><b>Watch out</b>Running a template with the brackets still in.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#template-critique">Module 03.6 Template pattern →</a><a class="tn-link" href="labs/lab-02.html#ex-2-6">Practise: Lab 02 · Exercise 2.6 →</a><a class="tn-link" href="glossary.html#g-template-pattern">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-critique"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Critique pattern</span><span class="tn-hint">review before rewrite</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking the assistant to review a draft against criteria and name the biggest problems before rewriting anything.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Improving your own draft.</div><div class="tn-row avoid"><b>Watch out</b>Asking for a rewrite straight away and losing what was good.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Review this as a sceptical finance head. What would they push back on first?”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#template-critique">Module 03.6 Critique pattern →</a><a class="tn-link" href="labs/lab-03.html#ex-3-4">Practise: Lab 03 · Exercise 3.4 →</a><a class="tn-link" href="glossary.html#g-critique-pattern">Glossary →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Test your thinking</span><span class="tn-hint">use AI to challenge, not just draft</span><span class="tn-count">5</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-premortem"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Premortem</span><span class="tn-hint">assume it failed</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Imagining the plan has already failed and asking why. From Gary Klein’s work on project risk.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Before committing to a rollout, process change, vendor switch or hiring plan.</div><div class="tn-row avoid"><b>Watch out</b>Accepting risks the plan gives no grounds for.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Assume this plan has failed six months from now. List the most likely reasons, most likely first.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#premortem">Module 03.7 Premortem →</a><a class="tn-link" href="labs/lab-03.html#ex-3-3">Practise: Lab 03 · Exercise 3.3 →</a><a class="tn-link" href="glossary.html#g-premortem">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-options"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Options before a recommendation</span><span class="tn-hint">three ways, with trade-offs</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking for several approaches with their trade-offs before choosing one.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You are about to decide and have only one idea.</div><div class="tn-row avoid"><b>Watch out</b>Asking “what should I do?” and getting one answer.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Give me three ways to do this with the effort, benefit and risk of each, then say which you would pick.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#thinking">Module 03.7 Options →</a><a class="tn-link" href="labs/lab-03.html#ex-3-4">Practise: Lab 03 · Exercise 3.4 →</a><a class="tn-link" href="glossary.html#g-options-before-a-recommendation">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-argue"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Make it argue against you</span><span class="tn-hint">find the weak points</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking the assistant to take a sceptical stakeholder’s view of a plan you already favour.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You are already convinced and want the weak points found.</div><div class="tn-row avoid"><b>Watch out</b>Only ever asking it to agree with you.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Argue against the option I prefer. What would make it fail?”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#thinking">Module 03.7 Argue against →</a><a class="tn-link" href="labs/lab-03.html#ex-3-4">Practise: Lab 03 · Exercise 3.4 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-assumptions"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Ask for the assumptions</span><span class="tn-hint">what does it rest on?</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Asking the assistant to list the assumptions behind its answer and mark those to verify.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>The answer is confident but you cannot see what it rests on.</div><div class="tn-row avoid"><b>Watch out</b>Treating an assumption as a confirmed fact.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“List the assumptions you made and mark the ones I should verify.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#working-practices">Module 03.11 Working practices →</a><a class="tn-link" href="glossary.html#g-assumption-check">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-show-good"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Show what good looks like</span><span class="tn-hint">match this example</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Pasting one or two past examples and asking for the same style, structure or level of detail.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You want a particular house style.</div><div class="tn-row avoid"><b>Watch out</b>Pasting examples that contain restricted data.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Match the format of last week’s report, attached.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#working-practices">Module 03.11 Working practices →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Common mistakes</span><span class="tn-hint">why prompts fail</span><span class="tn-count">1</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-mistakes"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Vague, overloaded, shapeless</span><span class="tn-hint">the three usual faults</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Vague asks, too much in one prompt, and no format. Most poor answers trace back to one of the three.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Diagnosing a disappointing answer.</div><div class="tn-row avoid"><b>Watch out</b>Blaming the tool before checking the brief.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#mistakes">Module 03.8 Common mistakes →</a><a class="tn-link" href="labs/lab-02.html#ex-2-6">Practise: Lab 02 · Exercise 2.6 →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+<li class="tn-branch lvl1" id="t-check" style="--tone:var(--rose);--tone-soft:var(--rose-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span class="tn-name">Checking the output</span><span class="tn-hint">Would I put my name to this? · Modules 01 and 03</span><span class="tn-count" title="4 concepts">4</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Spot and verify</span><span class="tn-hint">before anything leaves your hands</span><span class="tn-count">4</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-invented"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Made-up numbers and sources</span><span class="tn-hint">it can invent a source too</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Numbers, citations and links that look real but are not. The assistant can invent a source as easily as a fact.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Any output with figures, references or quotes.</div><div class="tn-row avoid"><b>Watch out</b>Asking for a source and not opening it.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Quote the exact line from the source that supports each figure.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#invented">Module 03.9 Recognising invented facts →</a><a class="tn-link" href="labs/lab-01.html#ex-1-3">Practise: Lab 01 · Exercise 1.3 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-verification"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Verification checklist</span><span class="tn-hint">numbers · names · quotes · sources · promises · tone</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The checks to run before using AI output: recalculate numbers, compare names and dates, find quotes, open sources, remove promises, read as the recipient.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Before any AI output is sent, published or used for a decision.</div><div class="tn-row avoid"><b>Watch out</b>Using the same assistant as the only checker of its own work.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#verification">Module 03.10 Verification checklist →</a><a class="tn-link" href="labs/lab-03.html#ex-3-6">Practise: Lab 03 · Exercise 3.6 →</a><a class="tn-link" href="glossary.html#g-verification">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-audit"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Source audit prompt</span><span class="tn-hint">claim · support · verdict</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A prompt that lists every claim in a draft against the exact supporting words in the source.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Finding what to check quickly in a long draft.</div><div class="tn-row avoid"><b>Watch out</b>Treating the audit as the final check. Open the source yourself.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“For every claim return: claim | exact supporting words | supported / not supported.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#verification">Module 03.10 Audit prompt →</a><a class="tn-link" href="labs/lab-01.html#ex-1-3">Practise: Lab 01 · Exercise 1.3 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-name"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Would I put my name to this?</span><span class="tn-hint">the last question</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The final test before anything leaves your hands. The sender is accountable, whatever drafted it.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Every time.</div><div class="tn-row avoid"><b>Watch out</b>Sending because it “looks finished”.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/03-techniques.html#verification">Module 03.10 The last question →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+<li class="tn-branch lvl1" id="t-work" style="--tone:var(--amber);--tone-soft:var(--amber-soft)"><details open>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/></svg></span><span class="tn-name">Putting it to work</span><span class="tn-hint">How does this become a habit? · Module 04</span><span class="tn-count" title="10 concepts">10</span></summary>
+  <ul class="tree">
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">In your daily tools</span><span class="tn-hint">where the work already is</span><span class="tn-count">3</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-apps"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Copilot in your Microsoft 365 apps</span><span class="tn-hint">Outlook · Teams · Word · Excel · PowerPoint</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Using Copilot where the work lives: summarise threads, recap meetings, draft procedures, analyse a sheet, build a deck from a document.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Your material is already in Microsoft 365.</div><div class="tn-row avoid"><b>Watch out</b>Expecting app features to be identical across licences; check what yours can do.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“Summarise this thread and draft a reply that confirms the three actions.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#copilot-apps">Module 04.2 Copilot in your daily apps →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-long-docs"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Long documents and comparisons</span><span class="tn-hint">contracts, policies, SLAs</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Using ChatGPT or Claude (where approved) to review, compare and turn long documents into checklists, flows and training content.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Two versions of a contract; a policy to turn into FAQs.</div><div class="tn-row avoid"><b>Watch out</b>Uploading confidential terms to an unapproved account.</div></div>
+    <div class="tn-cues"><b>Say it like this</b><span>“List every difference between the two versions in a table: clause | old | new | what it means.”</span></div>
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#long-docs">Module 04.3 Long documents →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-by-function"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Use cases by function</span><span class="tn-hint">HR · finance · sales · service · marketing · projects</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The same frameworks applied to each team’s typical tasks, with the framework to reach for.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Finding your first three tasks to speed up.</div><div class="tn-row avoid"><b>Watch out</b>Bringing tasks that need restricted data.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#by-function">Module 04.4 Use cases by function →</a><a class="tn-link" href="labs/lab-04.html#ex-4-1">Practise: Lab 04 · Exercise 4.1 →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  <li class="tn-branch lvl2"><details>
+    <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-name">Make it a habit</span><span class="tn-hint">from one answer to a working practice</span><span class="tn-count">7</span></summary>
+    <ul class="tree">
+<li class="tn-leaf" id="c-workflow"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Plan → Prompt → Run → Check → Save</span><span class="tn-hint">the end-to-end workflow</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The five-step loop for any real task: plan the deliverable, write the prompt, run and refine, check, save what worked.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Every real task, and the capstone.</div><div class="tn-row avoid"><b>Watch out</b>Skipping Plan or Save, the two steps that make it repeatable.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#workflow">Module 04.5 The workflow →</a><a class="tn-link" href="labs/lab-04.html#ex-4-7">Practise: Lab 04 · Exercise 4.7 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-library"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Prompt library</span><span class="tn-hint">save what works</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A personal or team collection of prompts that worked, each with when to use it, inputs needed and what to verify.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>A prompt gave a result you would use again.</div><div class="tn-row avoid"><b>Watch out</b>Saving prompts without the “when to use” line.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#library">Module 04.6 Building a prompt library →</a><a class="tn-link" href="labs/lab-04.html#ex-4-7">Practise: Lab 04 · Exercise 4.7 →</a><a class="tn-link" href="glossary.html#g-prompt-library">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-placeholder"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Placeholders</span><span class="tn-hint">[SQUARE BRACKETS]</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">The parts of a template you replace with your own detail and material.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Turning a one-off prompt into a reusable one.</div><div class="tn-row avoid"><b>Watch out</b>Leaving brackets in, which produces a generic answer.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#library">Module 04.6 Library entries →</a><a class="tn-link" href="labs/lab-02.html#ex-2-6">Practise: Lab 02 · Exercise 2.6 →</a><a class="tn-link" href="glossary.html#g-placeholder">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-capstone"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Capstone</span><span class="tn-hint">one real task end to end</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">One real task completed with a suitable framework, checked, and saved as a reusable prompt.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Proving the skill on your own work.</div><div class="tn-row avoid"><b>Watch out</b>Choosing a task that needs restricted data.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#capstone">Module 04.7 The capstone →</a><a class="tn-link" href="labs/lab-04.html#ex-4-7">Practise: Lab 04 · Exercise 4.7 →</a><a class="tn-link" href="glossary.html#g-capstone">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-assessment"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">The four-point check</span><span class="tn-hint">three of four, safe use mandatory</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Framework used properly, output checked, safe use, usable result. Meet at least three, and safe use must be one of them.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>Judging the capstone, alone or as a trainer.</div><div class="tn-row avoid"><b>Watch out</b>Passing a result that broke the safe-use rules.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#assessment">Module 04.7 Assessment →</a><a class="tn-link" href="labs/lab-04.html#ex-4-7">Practise: Lab 04 · Exercise 4.7 →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-thirty"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Thirty days of practice</span><span class="tn-hint">one real task a week</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">A weekly practice task on real work, with evidence to keep, closing with a review.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>After the modules, to turn knowledge into habit.</div><div class="tn-row avoid"><b>Watch out</b>Stopping after the capstone.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#thirty-days">Module 04.8 Thirty days of practice →</a><a class="tn-link" href="glossary.html#g-thirty-days-of-practice">Glossary →</a></div>
+  </div>
+</details></li>
+<li class="tn-leaf" id="c-next"><details>
+  <summary><span class="tn-plus" aria-hidden="true"></span><span class="tn-dot"></span><span class="tn-name">Next steps and certification</span><span class="tn-hint">Microsoft Learn · MS-4005 · AB-730</span></summary>
+  <div class="tn-card">
+    <p class="tn-what">Optional follow-on learning paths, Microsoft’s one-day course and the AI Business Professional credential.</p>
+    <div class="tn-rows"><div class="tn-row use"><b>Use it when</b>You want to go further after the path.</div><div class="tn-row avoid"><b>Watch out</b>Treating certification as a substitute for daily practice.</div></div>
+    
+    <div class="tn-links"><a class="tn-link" href="modules/04-ai-in-action.html#next-steps">Module 04.9 Next steps →</a></div>
+  </div>
+</details></li>
+    </ul>
+  </details></li>
+  </ul>
+</details></li>
+    </ul>
+  </div>
+</section>
+
+<section id="sequence">
+  <span class="sec-num">Map 3</span>
+  <h2 style="margin-top:.2em">The learning sequence: what builds on what</h2>
+  <p>Two tracks run through the handbook. The <strong>trust track</strong> explains why an assistant can be fluently wrong and how you catch it. The <strong>briefing track</strong> builds the skill of asking well. They meet at the capstone, where one real task needs both. Safe use sits underneath both from the first page.</p>
+  <figure class="big-figure" style="overflow-x:auto">
+    <svg viewBox="0 0 1000 330" role="img" aria-label="Learning sequence: a trust track from prediction to invented facts, grounding and verification, and a briefing track from the six ingredients to frameworks, the interview, techniques and thinking tools; both meet at the capstone, which leads to the prompt library and thirty days of practice" style="min-width:820px;width:100%;height:auto;display:block">
+<defs><marker id="cm-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<text x="10" y="22" class="t-mono t-rose" font-size="11.5">TRUST TRACK · can I rely on it?</text>
+<text x="10" y="176" class="t-mono t-accent" font-size="11.5">BRIEFING TRACK · how do I ask?</text>
+<a href="#c-prediction"><rect class="b-blue" x="10" y="34" width="150" height="54" rx="10"/><text x="85" y="57" text-anchor="middle" font-size="13" font-weight="600">Prediction</text><text x="85" y="75" text-anchor="middle" class="t-muted" font-size="11.5">01.3 likely, not true</text></a>
+<a href="#c-hallucination"><rect class="b-rose" x="190" y="34" width="150" height="54" rx="10"/><text x="265" y="57" text-anchor="middle" font-size="13" font-weight="600">Invented facts</text><text x="265" y="75" text-anchor="middle" class="t-muted" font-size="11.5">01.6 gaps get filled</text></a>
+<a href="#c-grounding"><rect class="b-violet" x="370" y="34" width="170" height="54" rx="10"/><text x="455" y="57" text-anchor="middle" font-size="13" font-weight="600">Grounding + “not stated”</text><text x="455" y="75" text-anchor="middle" class="t-muted" font-size="11.5">02.11 give it the source</text></a>
+<a href="#c-verification"><rect class="b-rose" x="570" y="34" width="160" height="54" rx="10"/><text x="650" y="57" text-anchor="middle" font-size="13" font-weight="600">Verification</text><text x="650" y="75" text-anchor="middle" class="t-muted" font-size="11.5">03.10 check every fact</text></a>
+<a href="#c-six"><rect class="b-violet" x="10" y="188" width="150" height="54" rx="10"/><text x="85" y="211" text-anchor="middle" font-size="13" font-weight="600">Six ingredients</text><text x="85" y="229" text-anchor="middle" class="t-muted" font-size="11.5">02.3 what a brief needs</text></a>
+<a href="#c-choose"><rect class="b-violet" x="190" y="188" width="150" height="54" rx="10"/><text x="265" y="211" text-anchor="middle" font-size="13" font-weight="600">Four frameworks</text><text x="265" y="229" text-anchor="middle" class="t-muted" font-size="11.5">02.4 choose by task</text></a>
+<a href="#c-interview"><rect class="b-violet" x="370" y="188" width="170" height="54" rx="10"/><text x="455" y="211" text-anchor="middle" font-size="13" font-weight="600">CRIT interview</text><text x="455" y="229" text-anchor="middle" class="t-muted" font-size="11.5">02.8 ask before writing</text></a>
+<a href="#c-few-shot"><rect class="b-teal" x="570" y="188" width="160" height="54" rx="10"/><text x="650" y="211" text-anchor="middle" font-size="13" font-weight="600">Techniques</text><text x="650" y="229" text-anchor="middle" class="t-muted" font-size="11.5">03.3–03.6 examples</text></a>
+<a href="#c-premortem"><rect class="b-teal" x="570" y="262" width="160" height="54" rx="10"/><text x="650" y="285" text-anchor="middle" font-size="13" font-weight="600">Thinking tools</text><text x="650" y="303" text-anchor="middle" class="t-muted" font-size="11.5">03.7 premortem, options</text></a>
+<a href="#c-capstone"><rect class="b-amber" x="770" y="110" width="100" height="54" rx="10"/><text x="820" y="133" text-anchor="middle" font-size="13" font-weight="600">Capstone</text><text x="820" y="151" text-anchor="middle" class="t-muted" font-size="11.5">04.7</text></a>
+<a href="#c-library"><rect class="b-amber" x="890" y="70" width="100" height="54" rx="10"/><text x="940" y="93" text-anchor="middle" font-size="13" font-weight="600">Library</text><text x="940" y="111" text-anchor="middle" class="t-muted" font-size="11.5">04.6</text></a>
+<a href="#c-thirty"><rect class="b-amber" x="890" y="150" width="100" height="54" rx="10"/><text x="940" y="173" text-anchor="middle" font-size="13" font-weight="600">30 days</text><text x="940" y="191" text-anchor="middle" class="t-muted" font-size="11.5">04.8</text></a>
+<path class="ln" d="M160 61 H186" marker-end="url(#cm-a1)"/><path class="ln" d="M340 61 H366" marker-end="url(#cm-a1)"/><path class="ln" d="M540 61 H566" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M160 215 H186" marker-end="url(#cm-a1)"/><path class="ln" d="M340 215 H366" marker-end="url(#cm-a1)"/><path class="ln" d="M540 215 H566" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M650 242 V258" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M730 61 C750 61 750 130 766 134" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M730 215 C750 215 750 145 766 141" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M730 289 C760 289 800 200 818 168" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M870 128 C880 120 880 100 886 98" marker-end="url(#cm-a1)"/>
+<path class="ln" d="M870 146 C880 152 880 172 886 175" marker-end="url(#cm-a1)"/>
+<path class="ln-dash" d="M265 88 V184" marker-end="url(#cm-a1)"/>
+<text x="272" y="140" class="t-muted" font-size="11.5">why the brief needs a source</text>
+<a href="#c-traffic"><rect class="b-green" x="10" y="272" width="530" height="40" rx="8"/>
+<text x="275" y="290" text-anchor="middle" font-size="12.5" font-weight="600">Safe use runs under both tracks</text>
+<text x="275" y="305" text-anchor="middle" class="t-muted" font-size="11">01.8 decide before you paste · approved tools only · AI drafts, you decide</text></a>
+</svg>
+    <figcaption><b>Figure C.2 · The learning sequence.</b> Click any box to open its card. If you are teaching only part of the path, check that learners have met the boxes to the left of where you start.</figcaption>
+  </figure>
+</section>
+
+<nav class="page-nav">
+  <a href="index.html#keep"><small>Back to</small>← Part III · Keep</a>
+  <a class="next" href="glossary.html"><small>Next</small>Glossary →</a>
+</nav>
+
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

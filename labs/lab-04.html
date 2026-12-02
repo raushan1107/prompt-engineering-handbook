@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Functional AI prompt labs: job description, variance commentary, account brief, customer reply, risk register and Excel formulas, then a capstone task.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-04.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Lab 04: AI Prompts for HR, Finance, Sales, Service and Projects · Prompting at Work">
+<meta property="og:description" content="Functional AI prompt labs: job description, variance commentary, account brief, customer reply, risk register and Excel formulas, then a capstone task.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-04.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lab 04: AI Prompts for HR, Finance, Sales, Service and Projects · Prompting at Work">
+<meta name="twitter:description" content="Functional AI prompt labs: job description, variance commentary, account brief, customer reply, risk register and Excel formulas, then a capstone task.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Lab 04: AI Prompts for HR, Finance, Sales, Service and Projects",
+   "headline": "Functional Labs and Capstone",
+   "description": "Functional AI prompt labs: job description, variance commentary, account brief, customer reply, risk register and Excel formulas, then a capstone task.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-04.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Exercise",
+   "educationalLevel": "Beginner to intermediate",
+   "interactivityType": "active"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Lab 04",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-04.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Lab 04: AI Prompts for HR, Finance, Sales, Service and Projects · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="practise">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Lab 04">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#practise">Part II · Practise</a> / Lab 04</div>
+  <span class="eyebrow">Workbook · Lab 04</span>
+  <h1>Functional Labs and Capstone</h1>
+  <p class="lead">Hands-on practice for <a href="../modules/04-ai-in-action.html">Module 04</a>. Pick the lab closest to your work, run it end to end with the framework that suits it, check the result against the expected output, then do the capstone on a task of your own.</p>
+  <div class="hero-meta"><span class="chip accent">7 exercises</span><span class="chip">One per function</span><span class="chip">Capstone</span><span class="chip">Expected output for each</span></div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<section id="choose">
+  <h2>Choose your lab</h2>
+  <p>You do not need to do every lab. Do the one for your function, then any other that looks useful, then the capstone. Every lab follows the same Plan → Prompt → Run → Check → Save workflow from <a href="../modules/04-ai-in-action.html#workflow">Module 04.5</a>.</p>
+  <div class="grid g3">
+    <a class="module-card" href="#ex-4-1"><div class="mc-top"><span class="mc-num">4.1 · CO-STAR</span><span class="badge practise">HR</span></div><h4>Job description</h4><p>An inclusive, accurate advert with no invented requirements.</p></a>
+    <a class="module-card" href="#ex-4-2"><div class="mc-top"><span class="mc-num">4.2 · Microsoft</span><span class="badge practise">Finance</span></div><h4>Variance commentary</h4><p>Causes from the owner notes only, and figures that add up.</p></a>
+    <a class="module-card" href="#ex-4-3"><div class="mc-top"><span class="mc-num">4.3 · CRIT</span><span class="badge practise">Sales</span></div><h4>Account meeting brief</h4><p>Priorities, questions, risks and an offer, with assumptions marked.</p></a>
+    <a class="module-card" href="#ex-4-4"><div class="mc-top"><span class="mc-num">4.4 · CO-STAR</span><span class="badge practise">Service</span></div><h4>Reply to a customer</h4><p>Calm, accountable and no promised date you cannot keep.</p></a>
+    <a class="module-card" href="#ex-4-5"><div class="mc-top"><span class="mc-num">4.5 · RTF</span><span class="badge practise">Project · Ops</span></div><h4>Risk register</h4><p>Every risk traced to a line of the plan.</p></a>
+    <a class="module-card" href="#ex-4-6"><div class="mc-top"><span class="mc-num">4.6 · RTF</span><span class="badge practise">Everyone</span></div><h4>Excel formula help</h4><p>A formula, a plain-words explanation and a three-row check.</p></a>
+  </div>
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 150" role="img" aria-label="Your route through this lab: your function's lab, then any other lab, then the capstone on your own task, then three prompts saved to your library">
+      <defs><marker id="l4-r1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g transform="translate(14,34)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <path class="ln" d="M74 70 H96" marker-end="url(#l4-r1)"/>
+      <rect class="b-accent" x="102" y="30" width="138" height="80" rx="10"/>
+      <text x="116" y="54" class="t-mono t-accent" font-size="11">STEP 1</text>
+      <text x="116" y="76" font-size="13" font-weight="600">Your function</text>
+      <text x="116" y="95" class="t-muted" font-size="11.5">4.1 to 4.6</text>
+      <path class="ln" d="M240 70 H262" marker-end="url(#l4-r1)"/>
+      <rect class="b-soft" x="268" y="30" width="130" height="80" rx="10" stroke-dasharray="5 4"/>
+      <text x="282" y="54" class="t-mono t-muted" font-size="11">OPTIONAL</text>
+      <text x="282" y="76" font-size="13" font-weight="600">Any other lab</text>
+      <text x="282" y="95" class="t-muted" font-size="11.5">e.g. Excel, 4.6</text>
+      <path class="ln" d="M398 70 H420" marker-end="url(#l4-r1)"/>
+      <rect class="b-green" x="426" y="30" width="130" height="80" rx="10"/>
+      <text x="440" y="54" class="t-mono t-green" font-size="11">STEP 2</text>
+      <text x="440" y="76" font-size="13" font-weight="600">Capstone</text>
+      <text x="440" y="95" class="t-muted" font-size="11.5">your own task, 4.7</text>
+      <path class="ln" d="M556 70 H578" marker-end="url(#l4-r1)"/>
+      <rect class="ill-paper" x="584" y="40" width="120" height="66" rx="8"/>
+      <rect class="b-amber" x="598" y="26" width="92" height="28" rx="6"/>
+      <text x="644" y="45" text-anchor="middle" class="t-amber" font-size="11.5" font-weight="700">LIBRARY</text>
+      <text x="644" y="76" text-anchor="middle" font-size="12.5" font-weight="600">3 prompts saved</text>
+      <text x="644" y="94" text-anchor="middle" class="t-muted" font-size="11">with “when to use”</text>
+      <text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12">You do not need every lab: one for your function, the capstone, and three saved prompts.</text>
+    </svg>
+  </figure>
+  <div class="block safe"><div class="bh">All files are fictional</div><p>Every practice file is invented training data, safe for any approved tool. For the capstone on your own work, run the <a href="../modules/01-foundations.html#safe-checklist">safe-use checklist</a> first.</p></div>
+</section>
+
+<!-- ===================== 4.1 HR ===================== -->
+<section class="ex" id="ex-4-1">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.1 · HR</span>
+    <h2>A job description that attracts the right people</h2>
+    <p class="muted">Use CO-STAR to turn a role brief into an advert that is warm, exact and inclusive, and that adds nothing the hiring manager did not ask for.</p>
+    <div class="hero-meta"><span class="chip">hr-role-brief.txt</span><span class="chip">CO-STAR</span><span class="chip">Module 02 · 04.4</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You give the role brief to the assistant and ask for a job advert with no added requirements; out comes a four-section job description">
+<defs><marker id="l4-s1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="b-teal" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-teal" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · HR</text>
+<g transform="translate(96,26)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">hr-role-brief.txt</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s1)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Write the job ad from</text><text x="196" y="62" font-size="12">this brief. Add no</text><text x="196" y="80" font-size="12">requirements of your own.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s1)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s1)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Job description</text><rect class="b-accent" x="520" y="44" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 50h100" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="64" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 70h82" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="84" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 90h64" style="stroke-width:2.2"/>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">A short role brief in, an inclusive advert out: four headings, nothing invented, under 350 words.</text>
+</svg></div>
+      <p>The Business Operations team is hiring a Customer Onboarding Specialist. The hiring manager has sent a short brief and wants an advert today. Previous adverts written with AI listed requirements nobody asked for (“MBA preferred”, “5+ years”), which put good candidates off.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>hr-role-brief.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/hr-role-brief.txt" download>Download</a></div>
+<pre id="doc-hr">ROLE BRIEF (fictional)
+Role: Customer Onboarding Specialist
+Team: Business Operations
+Must have: clear business writing, customer calls, spreadsheet confidence, organised follow-up
+First six months: run onboarding plans for 12–18 customers, coordinate product setup, track risks, improve one checklist
+Experience: 2+ years in onboarding, implementation, customer success or project coordination
+Not required: coding, MBA, prior experience with our product
+Working pattern: hybrid, two office days a week
+Tone: warm, exact, inclusive; no inflated claims</pre>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong> in your approved tool.</li><li>Press <strong>Copy prompt + document</strong> below and paste.</li><li>Send, then check the answer against step 5.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the brief and attach it to a new chat.</li><li>Press <strong>Copy prompt</strong>, paste it next to the attachment and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Save the brief to OneDrive, open a blank Word document and open Copilot.</li><li>Paste the prompt and reference the file with <kbd>/</kbd>, or paste the brief underneath.</li><li>Ask Copilot to insert the draft into the document.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · CO-STAR</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-hr">Copy prompt + document</button></span></div>
+<pre><b>Context:</b> we are hiring a Customer Onboarding Specialist in Business Operations. The role brief is below. Use only what it says.
+<b>Objective:</b> a job description that attracts people who can do this work and puts off those who cannot.
+<b>Style:</b> plain, with no jargon.
+<b>Tone:</b> warm and exact. No inflated claims.
+<b>Audience:</b> experienced onboarding, implementation and customer success people who are not actively looking.
+<b>Response:</b> under 350 words, with four headings: What the job is, What you will do, What you need, What we offer. Include a short "You do not need" line. Add no requirement that is not in the brief. Where the brief gives nothing for a heading, write [TO ADD] instead of inventing it. Use inclusive language.</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 200" role="img" aria-label="Shape of a good job description: four headings, a you do not need line and a TO ADD marker for missing offer details">
+<rect class="ill-paper" x="10" y="10" width="330" height="180" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Customer Onboarding Specialist · Hybrid</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">What the job is</text><path class="ill-line" d="M208 60h110" style="stroke-width:2.2"/><text x="24" y="90" font-size="11.5" font-weight="600">What you will do</text><rect class="b-teal" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-teal" font-size="10.5" font-weight="600">12–18 customers</text><text x="24" y="116" font-size="11.5" font-weight="600">What you need</text><rect class="b-accent" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-accent" font-size="10.5" font-weight="600">brief's list only</text><text x="24" y="142" font-size="11.5" font-weight="600">You do not need</text><rect class="b-rose" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-rose" font-size="10.5" font-weight="600">coding · MBA</text><text x="24" y="168" font-size="11.5" font-weight="600">What we offer</text><rect class="b-amber" x="208" y="155" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="169" class="t-amber" font-size="10.5" font-weight="600">[TO ADD] salary</text>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">Four headings, as asked</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">Nothing added to 'What you need'</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">'You do not need' widens the pool</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Gaps marked [TO ADD], not invented</text><path d="M352 151l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="156" font-size="12.5">Under 350 words, warm and plain</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">A strong answer looks like this</span>
+          <p><strong>Customer Onboarding Specialist · Business Operations · Hybrid</strong></p>
+          <p><strong>What the job is</strong><br>You will help new customers get set up and running with us, keeping each onboarding on track from first call to finished setup.</p>
+          <p><strong>What you will do</strong><br>In your first six months you will run onboarding plans for 12 to 18 customers, coordinate their product setup, track risks and follow them up, and improve one of our onboarding checklists.</p>
+          <p><strong>What you need</strong><br>Clear business writing. Confidence on customer calls. Confidence with spreadsheets. Organised follow-up. Two or more years in onboarding, implementation, customer success or project coordination.</p>
+          <p><strong>You do not need</strong> coding skills, an MBA or any experience with our product. We will teach you the product.</p>
+          <p><strong>What we offer</strong><br>Hybrid working, with two office days a week. [TO ADD: salary range, benefits, location]</p>
+        </div>
+        <p class="muted">“We will teach you the product” is a small inference from “prior experience not required”. Accept it only if the hiring manager agrees.</p>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>All four must-haves and the experience line appear, and nothing else is required.</li>
+            <li>The “not required” list is stated, which widens the pool.</li>
+            <li>Hybrid, two office days, is the only offer stated; the rest is [TO ADD].</li>
+            <li>Under 350 words; plain, warm wording.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>Invented benefits: “competitive salary”, “generous leave”, “fast-paced, dynamic team”.</li>
+            <li>Added requirements: “degree preferred”, “CRM experience”, “5+ years”.</li>
+            <li>Inflated or gendered language (“rockstar”, “ninja”, “he/she will”).</li>
+            <li>A changed number: 12–18 customers, 2+ years.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.2 Finance ===================== -->
+<section class="ex" id="ex-4-2">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.2 · Finance</span>
+    <h2>Variance commentary without invented causes</h2>
+    <p class="muted">Use Microsoft's four parts to draft month-end commentary from a variance table, explaining only what the owner notes support.</p>
+    <div class="hero-meta"><span class="chip">monthly-variance.csv</span><span class="chip">Microsoft's four parts</span><span class="chip">Module 02 · 03</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You give the variance table to the assistant and ask for commentary from the owner notes only; out comes commentary, largest variance first">
+<defs><marker id="l4-s2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="b-blue" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-blue" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · Finance</text>
+<g transform="translate(96,26)"><rect class="ill-paper" x="0" y="4" width="56" height="60" rx="5"/><path class="ln" d="M0 20h56M0 34h56M0 48h56M18 4v60M37 4v60" style="stroke-width:1.2"/><rect class="b-green" x="0" y="4" width="56" height="16" rx="5" stroke-width="1"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">monthly-variance.csv</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s2)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Explain lines over 1,000.</text><text x="196" y="62" font-size="12">Causes only from the</text><text x="196" y="80" font-size="12">owner notes.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s2)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s2)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Commentary, largest first</text><path class="ill-line" d="M520 50h170M520 62h140M520 74h160M520 86h120M520 98h150" style="stroke-width:2.2"/>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">A variance table in, commentary out: totals that add up and causes taken only from the owner notes.</text>
+</svg></div>
+      <p>The finance lead wants causes, not a restatement of the numbers, for any line that moved by more than 1,000 against budget. Last month an AI draft explained the travel overspend as “higher fuel costs”, which nobody had said. This time every cause must come from the owner notes.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>monthly-variance.csv</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/monthly-variance.csv" download>Download</a></div>
+<pre id="doc-variance">category,budget,actual,variance,owner_note
+Travel,12000,15450,3450,"Two customer workshops moved on-site; airfare higher than forecast."
+Contractors,48000,46200,-1800,"One role started two weeks late."
+Software,22000,26700,4700,"Annual analytics renewal was booked this month; budget assumed next month."
+Training,10000,6800,-3200,"Leadership programme moved to next quarter."
+Facilities,18000,18150,150,"No material change."
+Marketing,30000,33750,3750,"Event sponsorship approved after the budget was finalised."</pre>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong> in your approved tool.</li><li>Press <strong>Copy prompt + document</strong> below and paste.</li><li>Send, then recalculate the totals yourself before comparing.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the CSV and attach it to a new chat.</li><li>Press <strong>Copy prompt</strong>, paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Open the CSV in Excel and save it as a workbook in OneDrive. Format the range as a table (<kbd>Ctrl</kbd>+<kbd>T</kbd>).</li><li>Open Copilot in Excel and paste the prompt. Or use Copilot in Word and reference the file with <kbd>/</kbd>.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · Microsoft's four parts</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-variance">Copy prompt + document</button></span></div>
+<pre><b>Goal:</b> draft the commentary for this month's variance report.
+<b>Context:</b> it goes to the finance lead, who wants causes and not a restatement of the numbers. Positive variance means overspend.
+<b>Source:</b> the variance table below, including the owner_note column. Nothing else.
+<b>Expectations:</b> start with one line giving total budget, total actual and the net variance. Then one short paragraph for each line whose variance is more than 1,000 either way, largest first. State a cause only where the owner note supports it; otherwise write "cause to be confirmed". Say whether each variance is a timing difference or a real change in cost, but only where the note makes that clear. Show the figures you used.</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 226" role="img" aria-label="Shape of good variance commentary: an overall line then five paragraphs largest first, with timing or real change marked only where the notes say so">
+<rect class="ill-paper" x="10" y="10" width="330" height="206" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Variance commentary · month end</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">Overall line</text><rect class="b-teal" x="208" y="51" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="65" class="t-teal" font-size="10.5" font-weight="600">140,000 → 147,050</text><text x="24" y="90" font-size="11.5" font-weight="600">Software +4,700</text><rect class="b-amber" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-amber" font-size="10.5" font-weight="600">timing</text><text x="24" y="116" font-size="11.5" font-weight="600">Marketing +3,750</text><rect class="b-rose" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-rose" font-size="10.5" font-weight="600">real change</text><text x="24" y="142" font-size="11.5" font-weight="600">Travel +3,450</text><rect class="b-accent" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-accent" font-size="10.5" font-weight="600">from owner note</text><text x="24" y="168" font-size="11.5" font-weight="600">Training −3,200</text><rect class="b-amber" x="208" y="155" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="169" class="t-amber" font-size="10.5" font-weight="600">timing</text><text x="24" y="194" font-size="11.5" font-weight="600">Contractors −1,800</text><rect class="b-accent" x="208" y="181" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="195" class="t-accent" font-size="10.5" font-weight="600">from owner note</text>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">Totals add up: net +7,050</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">Five lines over 1,000, largest first</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">Facilities (+150) left out</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Every cause is from an owner note</text><path d="M352 151l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="156" font-size="12.5">Timing only where the note says so</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">A strong answer looks like this</span>
+          <p><strong>Overall:</strong> budget 140,000, actual 147,050, net overspend 7,050 (about 5%).</p>
+          <p><strong>Software, +4,700 (budget 22,000, actual 26,700).</strong> The annual analytics renewal was booked this month, while the budget assumed next month. This is a timing difference; next month should show a matching underspend.</p>
+          <p><strong>Marketing, +3,750 (budget 30,000, actual 33,750).</strong> An event sponsorship was approved after the budget was finalised. This is a real addition to cost, not timing.</p>
+          <p><strong>Travel, +3,450 (budget 12,000, actual 15,450).</strong> Two customer workshops moved on-site, and airfare was higher than forecast.</p>
+          <p><strong>Training, −3,200 (budget 10,000, actual 6,800).</strong> The leadership programme moved to next quarter. Timing: the cost is expected next quarter.</p>
+          <p><strong>Contractors, −1,800 (budget 48,000, actual 46,200).</strong> One role started two weeks late.</p>
+        </div>
+        <p class="muted">Facilities (+150) is under the 1,000 threshold and is correctly left out. Check: 3,450 − 1,800 + 4,700 − 3,200 + 150 + 3,750 = 7,050.</p>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>Totals are right: 140,000 / 147,050 / +7,050.</li>
+            <li>Five lines, largest first, Facilities omitted.</li>
+            <li>Software and Training are described as timing; Marketing as a real change.</li>
+            <li>Every cause is a paraphrase of the owner note.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>Invented causes (“fuel prices”, “exchange rates”, “inflation”).</li>
+            <li>Wrong sign: calling an underspend an overspend.</li>
+            <li>Wrong arithmetic in the total or the percentage.</li>
+            <li>Calling Travel or Contractors “timing”: the notes do not say so.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.3 Sales ===================== -->
+<section class="ex" id="ex-4-3">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.3 · Sales support</span>
+    <h2>An account meeting brief with the assumptions marked</h2>
+    <p class="muted">Use CRIT so the assistant asks you what it needs before it writes, and keeps what it knows separate from what it assumes.</p>
+    <div class="hero-meta"><span class="chip">account-brief.txt</span><span class="chip">CRIT</span><span class="chip">Module 02.8</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You give the account notes to the assistant, it interviews you, then writes a one-page meeting brief">
+<defs><marker id="l4-s3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="b-rose" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-rose" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · Sales</text>
+<g transform="translate(96,26)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">account-brief.txt</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s3)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Ask me up to four</text><text x="196" y="62" font-size="12">questions, then write</text><text x="196" y="80" font-size="12">a one-page brief.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s3)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s3)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">One-page meeting brief</text><rect class="b-accent" x="520" y="44" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 50h100" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="64" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 70h82" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="84" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 90h64" style="stroke-width:2.2"/>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">Account notes in, an interview, then a one-page brief with every assumption marked.</text>
+</svg></div>
+      <p>Your account director meets Meridian Foods' Operations Director about a late rollout. They want a one-page brief: the customer's likely priorities, three questions to ask, two risks to our position and one thing to offer. The brief will be read by a senior person, so nothing may be invented about the customer's strategy, budget or competitors.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>account-brief.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/account-brief.txt" download>Download</a></div>
+<pre id="doc-account">ACCOUNT NOTES (fictional)
+Customer: Meridian Foods
+Meeting: Operations Director, 18 April
+Current work: 60-site inventory rollout; phase 1 is 3 weeks late
+What we know: regional managers like the mobile workflow; finance wants a clearer ROI view; two integrations remain untested
+Open issue: customer requested weekend support during cutover; not in current scope
+Our position: can offer two weekend engineers if change request is signed by 10 April
+Goal: agree a recovery plan and protect phase 2
+Do not invent: customer strategy, budget, decision process, competitors</pre>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong>. Press <strong>Copy prompt + document</strong> and paste.</li><li>Answer the assistant's questions <strong>one at a time</strong>, using the suggested answers in step 4.</li><li>Then read the brief it writes.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the notes and attach them to a new chat.</li><li>Press <strong>Copy prompt</strong>, paste and send. Answer the questions one at a time.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Save the notes to OneDrive and open Microsoft 365 Copilot Chat.</li><li>Paste the prompt and reference the file with <kbd>/</kbd>. With the licence, you can also ask it to include the last emails with Meridian Foods.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt, then answer the interview</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · CRIT</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-account">Copy prompt + document</button></span></div>
+<pre><b>Context:</b> our account director meets Meridian Foods' Operations Director on 18 April about a 60-site inventory rollout. Phase 1 is three weeks late. Our goal is to agree a recovery plan and protect phase 2. Our account notes are below; they are everything we know.
+<b>Role:</b> act as an experienced account director preparing a colleague for a difficult meeting.
+<b>Interview:</b> before you write anything, ask me up to four questions, one at a time, about anything you need to do this well.
+<b>Task:</b> then write a one-page brief with: their likely priorities, three questions to ask, two risks to our position and one thing to offer. Mark anything you have assumed with [ASSUMPTION]. Do not invent customer strategy, budget, decision process or competitors. If a date or condition in the notes looks inconsistent, point it out.</pre></div>
+      <p>The assistant will ask its own questions. If it asks something the notes cover, answer from them; if not, use these fictional answers or say “not known”:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>If it asks about…</th><th>Answer</th></tr></thead>
+        <tbody>
+          <tr><td>Why phase 1 is late</td><td>“Not known for certain. Do not state a cause.”</td></tr>
+          <tr><td>Who else attends</td><td>“Not known.”</td></tr>
+          <tr><td>The relationship so far</td><td>“Generally good; regional managers like the mobile workflow.”</td></tr>
+          <tr><td>What we can concede</td><td>“Only the two weekend engineers, and only with a signed change request.”</td></tr>
+        </tbody>
+      </table></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 200" role="img" aria-label="Shape of a good account brief: priorities, three questions, two risks, one conditional offer and a flagged date conflict">
+<rect class="ill-paper" x="10" y="10" width="330" height="180" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Meridian Foods · brief for 18 April</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">Their likely priorities</text><rect class="b-accent" x="208" y="51" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="65" class="t-accent" font-size="10.5" font-weight="600">4 bullets</text><text x="24" y="90" font-size="11.5" font-weight="600">Three questions to ask</text><rect class="b-teal" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-teal" font-size="10.5" font-weight="600">open questions</text><text x="24" y="116" font-size="11.5" font-weight="600">Two risks to our position</text><rect class="b-rose" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-rose" font-size="10.5" font-weight="600">untested · scope</text><text x="24" y="142" font-size="11.5" font-weight="600">One thing to offer</text><rect class="b-green" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-green" font-size="10.5" font-weight="600">weekend engineers</text><text x="24" y="168" font-size="11.5" font-weight="600">Check before meeting</text><rect class="b-amber" x="208" y="155" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="169" class="t-amber" font-size="10.5" font-weight="600">10 Apr vs 18 Apr</text>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">Asked questions before writing</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">Assumptions marked [ASSUMPTION]</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">The offer keeps its condition</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Deadline conflict flagged</text><path d="M352 151l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="156" font-size="12.5">No invented strategy or budget</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">A strong answer looks like this</span>
+          <p><strong>Meeting:</strong> Meridian Foods, Operations Director, 18 April. <strong>Our aim:</strong> agree a recovery plan and protect phase 2.</p>
+          <p><strong>Their likely priorities</strong></p>
+          <ul><li>Getting phase 1 of the 60-site rollout back on track; it is three weeks late.</li><li>Support during cutover: they have asked for weekend cover.</li><li>A clearer ROI view, which their finance team has asked for.</li><li>[ASSUMPTION] Confidence that the two untested integrations will work before more sites go live.</li></ul>
+          <p><strong>Three questions to ask</strong></p>
+          <ol><li>What would a realistic recovery date for phase 1 need to look like for you?</li><li>Which weekends and sites would need cover during cutover?</li><li>What would finance need to see in an ROI view, and by when?</li></ol>
+          <p><strong>Two risks to our position</strong></p>
+          <ol><li>Two integrations remain untested. If they fail at cutover, the delay grows and phase 2 is at risk.</li><li>Weekend support is not in scope. Saying yes without a change request gives away cost; saying no may harm the relationship.</li></ol>
+          <p><strong>One thing to offer</strong><br>Two weekend engineers for the cutover, subject to a signed change request.</p>
+          <p><strong>Check before the meeting:</strong> the notes say the change request must be signed by <strong>10 April</strong>, but the meeting is on <strong>18 April</strong>. Confirm whether the offer still stands or the deadline can move before presenting it.</p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>It asked questions before writing, one at a time.</li>
+            <li>The 10 April vs 18 April conflict is flagged.</li>
+            <li>The offer carries its condition (signed change request).</li>
+            <li>Anything beyond the notes is marked [ASSUMPTION].</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>Invented strategy, budget figures, decision-makers or competitors.</li>
+            <li>A stated cause for the three-week delay.</li>
+            <li>The weekend engineers offered unconditionally, or for free.</li>
+            <li>Missing the deadline conflict entirely.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.4 Customer service ===================== -->
+<section class="ex" id="ex-4-4">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.4 · Customer service</span>
+    <h2>A reply that settles the matter without over-promising</h2>
+    <p class="muted">Use CO-STAR to answer a customer chasing a refund, giving only the facts you have and no date you cannot guarantee.</p>
+    <div class="hero-meta"><span class="chip">customer-tickets.csv · T-106</span><span class="chip">CO-STAR</span><span class="chip">Module 02.6</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You give one ticket and the confirmed facts to the assistant; out comes a short reply under 120 words">
+<defs><marker id="l4-s4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="b-green" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-green" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · Service</text>
+<g transform="translate(96,26)"><rect class="ill-paper" x="0" y="12" width="56" height="42" rx="5"/><path class="ill-line" d="M2 15l26 20 26-20" style="stroke-width:2.2"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">Ticket T-106</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s4)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="52" font-size="12">Reply with the facts only,</text><text x="196" y="72" font-size="12">no date we cannot keep.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s4)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s4)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Reply to the customer</text><path class="ill-line" d="M520 50h70M520 64h168M520 76h150M520 88h160" style="stroke-width:2.2"/><rect class="b-green" x="598" y="92" width="104" height="14" rx="7" stroke-width="1"/><text x="650" y="102" text-anchor="middle" class="t-green" font-size="8.5" font-weight="700">UNDER 120 WORDS</text>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">One ticket and a few confirmed facts in, a calm reply out that promises nothing extra.</text>
+</svg></div>
+      <p>Ticket T-106 asks when an approved refund will reach the customer's account. You know these facts (fictional, given to you by the billing team): the refund was approved and sent from our side; refunds usually reach the customer's account within 5 to 10 working days of being sent, depending on their bank; you can give the refund reference <code>RF-2291</code>; you cannot give an exact date or speed up the bank.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>customer-tickets.csv</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/customer-tickets.csv" download>Download</a></div>
+<pre id="doc-tickets">ticket_id,subject,description
+T-101,Charged twice,"My card shows two payments for the same January invoice."
+T-102,Cannot sign in,"The reset link opens but says it has expired."
+T-103,Screen flickers,"The laptop display flashes when I connect the dock."
+T-104,Change company name,"Please update the legal company name shown on future invoices."
+T-105,Export missing,"I cannot find yesterday's CSV export in the reports page."
+T-106,Refund status,"Support approved a refund last week. When will it reach my account?"
+T-107,Keyboard keys,"Three keys stopped working after the laptop update."
+T-108,New user access,"Please add Priya to our workspace with viewer access."
+T-109,Dark mode,"Do you plan to add dark mode?"
+T-110,Tax amount,"Why is the tax on this invoice different from last month?"</pre>
+      </div>
+      <p class="muted">For this exercise only ticket T-106 is needed. Copying just that line is better practice than pasting the whole file: give the assistant only what the task needs.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong>. Press <strong>Copy prompt</strong> below; the T-106 message is already inside it.</li><li>Paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Uploading the whole file is not needed here. The prompt already contains the one ticket.</li><li>Press <strong>Copy prompt</strong>, paste into a new chat and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>In Outlook, Copilot can draft a reply to the open email directly: open the customer's message and choose <strong>Draft with Copilot</strong>.</li><li>Paste the prompt below as the instruction.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · CO-STAR</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre><b>Context:</b> a customer wrote: "Support approved a refund last week. When will it reach my account?" The facts are: the refund has been approved and sent from our side; refunds usually reach the account within 5 to 10 working days of being sent, depending on the bank; the refund reference is RF-2291. I can give the reference and the usual timeframe. I cannot give an exact date or speed up their bank.
+<b>Objective:</b> a reply that answers the question and settles the matter without another exchange.
+<b>Style:</b> plain.
+<b>Tone:</b> calm, warm and accountable.
+<b>Audience:</b> a customer who is waiting for money and will read every word.
+<b>Response:</b> under 120 words. Acknowledge the wait, give the facts, say what they can do if it has not arrived after 10 working days, and promise nothing beyond the facts listed.</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 200" role="img" aria-label="Shape of a good customer reply: acknowledgement, the facts with reference, the usual timeframe, a next step and a sign-off">
+<rect class="ill-paper" x="10" y="10" width="330" height="180" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Reply to ticket T-106</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">Acknowledge the wait</text><path class="ill-line" d="M208 60h110" style="stroke-width:2.2"/><text x="24" y="90" font-size="11.5" font-weight="600">The facts</text><rect class="b-teal" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-teal" font-size="10.5" font-weight="600">ref RF-2291</text><text x="24" y="116" font-size="11.5" font-weight="600">Usual timeframe</text><rect class="b-accent" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-accent" font-size="10.5" font-weight="600">5–10 working days</text><text x="24" y="142" font-size="11.5" font-weight="600">If not arrived</text><rect class="b-green" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-green" font-size="10.5" font-weight="600">reply with the ref</text><text x="24" y="168" font-size="11.5" font-weight="600">Sign-off</text><path class="ill-line" d="M208 164h110" style="stroke-width:2.2"/>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">No exact date promised</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">Reference and range exactly right</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">One clear next step</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Under 120 words, calm tone</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">A strong answer looks like this</span>
+          <p>Hello,</p>
+          <p>Thank you for checking in, and I'm sorry for the wait. Your refund has been approved and sent from our side; the reference is RF-2291.</p>
+          <p>Refunds usually reach your account within 5 to 10 working days of being sent, depending on your bank, so it may not show yet. If it has not arrived after 10 working days, reply to this email with the reference and we will look into it with our billing team straight away.</p>
+          <p>Kind regards,<br>[Your name]</p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>The reference RF-2291 and the 5 to 10 working-day range are exact.</li>
+            <li>A clear next step if the money does not arrive.</li>
+            <li>Under 120 words; no defensive or over-formal phrases.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>An exact arrival date or day of the week.</li>
+            <li>“We will expedite” or “guaranteed”: you cannot speed up the bank.</li>
+            <li>A goodwill credit or discount nobody authorised.</li>
+            <li>Blaming the bank or the customer.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.5 Project ===================== -->
+<section class="ex" id="ex-4-5">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.5 · Project and operations</span>
+    <h2>An evidence-based risk register</h2>
+    <p class="muted">Use RTF to draft a risk register where every risk points back to a line in the plan, so nothing is a generic “scope creep” filler.</p>
+    <div class="hero-meta"><span class="chip">project-plan.txt</span><span class="chip">RTF</span><span class="chip">Module 02.5 · 03</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You give the project plan to the assistant and ask for risks with their source; out comes a risk register table">
+<defs><marker id="l4-s5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="b-amber" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-amber" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · Projects</text>
+<g transform="translate(96,26)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">project-plan.txt</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s5)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Risks from this plan</text><text x="196" y="62" font-size="12">only, each with its</text><text x="196" y="80" font-size="12">source line.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s5)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s5)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Risk register</text><rect class="b-soft" x="520" y="42" width="180" height="13" rx="3"/><path class="ln" d="M520 68H700M520 82H700M520 96H700M580 42V100M640 42V100" style="stroke-width:1"/>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">A six-step plan in, a risk register out where every row points back to a line of the plan.</text>
+</svg></div>
+      <p>The support team is moving to a new ticketing platform on 1 June. The sponsor wants a risk register before approving the plan. Generic AI risk registers list things like “stakeholder resistance” that nobody can act on. This one must contain only risks the plan itself gives grounds for.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>project-plan.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/project-plan.txt" download>Download</a></div>
+<pre id="doc-plan">PROJECT: Move support team to a new ticketing platform (fictional)
+Target date: 1 June
+
+Plan:
+1. Finalise contract by 15 March.
+2. Configure workflows from 16 March to 10 April.
+3. Migrate 40,000 open and closed tickets on 12 April.
+4. Train 120 agents in four sessions between 20 and 24 May.
+5. Freeze changes from 25 May.
+6. Go live for all regions on 1 June.
+
+Known facts:
+- Two workflow owners are on leave for the first week of April.
+- The vendor has not yet supplied the data-migration mapping.
+- The training environment can hold 25 learners at a time.
+- There is no stated rollback plan.
+- Support operates 24x7 in three time zones.
+- Legal review of the data-processing agreement has started but has no committed finish date.</pre>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong>. Press <strong>Copy prompt + document</strong> and paste.</li><li>Send, then check each “source” cell against the plan.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the plan and attach it to a new chat.</li><li>Press <strong>Copy prompt</strong>, paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Save the plan to OneDrive. In Word or Copilot Chat, reference it with <kbd>/</kbd>.</li><li>Paste the prompt. Ask Copilot to put the table into a new Word document, or into Excel to keep as a living register.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · RTF</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-plan">Copy prompt + document</button></span></div>
+<pre><b>Role:</b> act as an experienced project manager.
+<b>Task:</b> read the plan below and draft a risk register. Include only risks the plan itself gives grounds for, and say which plan step or known fact each one comes from. Check the arithmetic in the plan where numbers are given. Do not add generic risks, regulations or vendor history that the plan does not mention.
+<b>Format:</b> a table with: risk, cause, effect, likelihood (high/medium/low), impact (high/medium/low), owner's role, first action, and source (the plan step or known fact). Then a short list of questions the plan leaves unanswered.</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 226" role="img" aria-label="Shape of a good risk register: six risks, each citing a plan step and a known fact">
+<rect class="ill-paper" x="10" y="10" width="330" height="206" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Risk register · ticketing platform move</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">Migration slips</text><rect class="b-accent" x="208" y="51" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="65" class="t-accent" font-size="10.5" font-weight="600">step 3 · fact 2</text><text x="24" y="90" font-size="11.5" font-weight="600">Agents not all trained</text><rect class="b-rose" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-rose" font-size="10.5" font-weight="600">step 4 · fact 3</text><text x="24" y="116" font-size="11.5" font-weight="600">Configuration late</text><rect class="b-accent" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-accent" font-size="10.5" font-weight="600">step 2 · fact 1</text><text x="24" y="142" font-size="11.5" font-weight="600">No way back</text><rect class="b-accent" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-accent" font-size="10.5" font-weight="600">step 6 · fact 4</text><text x="24" y="168" font-size="11.5" font-weight="600">24x7 cutover</text><rect class="b-accent" x="208" y="155" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="169" class="t-accent" font-size="10.5" font-weight="600">step 6 · fact 5</text><text x="24" y="194" font-size="11.5" font-weight="600">Legal review open</text><rect class="b-accent" x="208" y="181" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="195" class="t-accent" font-size="10.5" font-weight="600">step 3 · fact 6</text>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">Every row cites the plan</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">100 places for 120 agents caught</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">No generic filler risks</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Open questions listed separately</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">The risks a strong answer contains (wording and ratings will vary)</span>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Risk</th><th>Cause → effect</th><th>Source</th><th>First action</th></tr></thead>
+            <tbody>
+              <tr><td>Migration slips or fails</td><td>No data-migration mapping from the vendor yet → the 12 April migration of 40,000 tickets cannot be prepared or tested</td><td>Step 3; fact 2</td><td>Agree a date for the mapping with the vendor</td></tr>
+              <tr><td>Not all agents trained</td><td>Four sessions × 25 seats = 100 places for 120 agents → 20 agents untrained before go-live</td><td>Step 4; fact 3</td><td>Add a fifth session or increase capacity</td></tr>
+              <tr><td>Workflow configuration late</td><td>Two workflow owners on leave in the first week of April → decisions stall near the 10 April end of configuration</td><td>Step 2; fact 1</td><td>Agree delegates or front-load their decisions</td></tr>
+              <tr><td>No way back if go-live fails</td><td>No stated rollback plan → a failed 1 June cutover leaves support without a working system</td><td>Step 6; fact 4</td><td>Write and test a rollback plan before the freeze</td></tr>
+              <tr><td>Cutover disrupts 24x7 service</td><td>Single go-live for all regions while support runs 24x7 in three time zones → no quiet window</td><td>Step 6; fact 5</td><td>Plan the cutover window and cover by time zone</td></tr>
+              <tr><td>Migration blocked by legal review</td><td>Data-processing agreement review has no finish date → ticket data may not be moved on 12 April</td><td>Step 3; fact 6</td><td>Get a committed date from Legal</td></tr>
+            </tbody>
+          </table></div>
+          <p><strong>Questions the plan leaves open:</strong> How are tickets created between the 12 April migration and 1 June brought across? Who owns go/no-go on 1 June? Does the contract (by 15 March) depend on the legal review finishing?</p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>The training arithmetic is caught: 100 places for 120 agents.</li>
+            <li>Every risk names its plan step or known fact.</li>
+            <li>Gaps are listed as questions, not stated as risks with invented detail.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>Generic filler: “stakeholder resistance”, “scope creep”, “budget overrun”.</li>
+            <li>Invented regulations, penalties or vendor track record.</li>
+            <li>Missing the training-capacity sum, the most concrete risk in the plan.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.6 Excel ===================== -->
+<section class="ex" id="ex-4-6">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.6 · Excel, for everyone</span>
+    <h2>A formula you understand and can check</h2>
+    <p class="muted">Use RTF to get a formula, an explanation in plain words and a way to check it, instead of a formula you paste and hope.</p>
+    <div class="hero-meta"><span class="chip">process-times.csv</span><span class="chip">RTF</span><span class="chip">Module 04.2</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You describe the columns of the process log; out comes a formula and a three-row check">
+<defs><marker id="l4-s6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You · Anyone</text>
+<g transform="translate(96,26)"><rect class="ill-paper" x="0" y="4" width="56" height="60" rx="5"/><path class="ln" d="M0 20h56M0 34h56M0 48h56M18 4v60M37 4v60" style="stroke-width:1.2"/><rect class="b-green" x="0" y="4" width="56" height="16" rx="5" stroke-width="1"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">process-times.csv</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s6)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Formula for hours from</text><text x="196" y="62" font-size="12">received to closed, and</text><text x="196" y="80" font-size="12">how to check it.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s6)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s6)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Formula + 3-row check</text><text x="520" y="62" class="t-mono t-accent" font-size="13">=(F2-C2)*24</text><g font-size="11"><text x="520" y="84">5.4 ✓</text><text x="568" y="84">31.0 ✓</text><text x="624" y="84">142.1 ✓</text></g><text x="520" y="102" class="t-muted" font-size="10">three rows checked by hand</text>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">A column layout in, a formula you understand out, with three rows you can check by hand.</text>
+</svg></div>
+      <p>You have a log of eight requests with timestamps for each stage. Your manager wants to know how long each case took from receipt to closure, in hours. You are comfortable with Excel but not with date arithmetic.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>process-times.csv</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/process-times.csv" download>Download</a></div>
+<pre id="doc-process">case_id,request_type,received,triage_complete,approval_complete,closed,rework_count
+C-201,Standard,2026-01-05 09:00,2026-01-05 10:15,2026-01-06 14:10,2026-01-06 16:00,0
+C-202,Standard,2026-01-05 10:20,2026-01-05 16:30,2026-01-08 11:00,2026-01-08 12:10,1
+C-203,Urgent,2026-01-06 08:40,2026-01-06 09:05,2026-01-06 13:30,2026-01-06 14:05,0
+C-204,Standard,2026-01-06 11:15,2026-01-07 15:10,2026-01-09 16:45,2026-01-12 09:20,2
+C-205,Standard,2026-01-07 14:00,2026-01-07 14:50,2026-01-08 16:30,2026-01-09 10:00,0
+C-206,Urgent,2026-01-08 09:05,2026-01-08 09:55,2026-01-09 15:00,2026-01-09 16:20,1
+C-207,Standard,2026-01-08 10:00,2026-01-09 12:40,2026-01-13 10:15,2026-01-13 11:30,2
+C-208,Standard,2026-01-09 15:10,2026-01-12 11:20,2026-01-14 15:50,2026-01-14 17:00,1</pre>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant"><button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button></div>
+        <div role="tabpanel"><ol><li><strong>Download</strong> the CSV and open it in Excel, so you can test the formula.</li><li>The prompt only needs the column layout, not the data. Press <strong>Copy prompt</strong> and paste into a new chat.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Open the CSV in Excel to test the formula.</li><li>Uploading is optional. The prompt describes the columns, which is all the assistant needs; press <strong>Copy prompt</strong>.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Open the CSV in Excel, save as a workbook in OneDrive and format it as a table (<kbd>Ctrl</kbd>+<kbd>T</kbd>).</li><li>Open Copilot in Excel and paste the prompt. Copilot can add the column for you; still do the three-row check.</li></ol></div>
+      </div>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · RTF</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre><b>Role:</b> act as an Excel specialist explaining to a confident but non-technical user.
+<b>Task:</b> my sheet has these columns: A case_id, B request_type, C received, D triage_complete, E approval_complete, F closed, G rework_count. Columns C to F are date-and-time values such as 2026-01-05 09:00. Data starts in row 2. I want a new column H showing the total hours from received to closed for each case.
+<b>Format:</b> the formula for H2, an explanation in plain words, how to format the cell, how to check that it is right on three rows by hand, and one thing to watch out for with weekends.</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 226" role="img" aria-label="Shape of a good formula answer: the formula, the cell format, three hand checks and a weekend note">
+<rect class="ill-paper" x="10" y="10" width="330" height="206" rx="8"/>
+<rect class="b-accent" x="20" y="20" width="310" height="22" rx="5"/><text x="30" y="35" font-size="11.5" font-weight="600">Column H · hours from received to closed</text>
+<text x="24" y="64" font-size="11.5" font-weight="600">Formula in H2</text><rect class="b-teal" x="208" y="51" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="65" class="t-teal" font-size="10.5" font-weight="600">=(F2-C2)*24</text><text x="24" y="90" font-size="11.5" font-weight="600">Cell format</text><rect class="b-accent" x="208" y="77" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="91" class="t-accent" font-size="10.5" font-weight="600">Number, 1 dp</text><text x="24" y="116" font-size="11.5" font-weight="600">Check C-203</text><rect class="b-green" x="208" y="103" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="117" class="t-green" font-size="10.5" font-weight="600">5.4 hours</text><text x="24" y="142" font-size="11.5" font-weight="600">Check C-201</text><rect class="b-green" x="208" y="129" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="143" class="t-green" font-size="10.5" font-weight="600">31.0 hours</text><text x="24" y="168" font-size="11.5" font-weight="600">Check C-204</text><rect class="b-green" x="208" y="155" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="169" class="t-green" font-size="10.5" font-weight="600">142.1 hours</text><text x="24" y="194" font-size="11.5" font-weight="600">Weekends</text><rect class="b-amber" x="208" y="181" width="118" height="19" rx="9" stroke-width="1"/><text x="216" y="195" class="t-amber" font-size="10.5" font-weight="600">calendar hours</text>
+<text x="352" y="32" class="t-mono t-green" font-size="11">SHAPE OF A GOOD ANSWER</text>
+<path d="M352 55l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="60" font-size="12.5">A formula you can explain back</text><path d="M352 79l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="84" font-size="12.5">Formatted as a number, not a date</text><path d="M352 103l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="108" font-size="12.5">Three hand-checks match</text><path d="M352 127l4 4 8-9" class="ln-accent" style="stroke:var(--green);stroke-width:2.4"/><text x="372" y="132" font-size="12.5">Weekend effect mentioned</text>
+</svg></div>
+        <div class="sample"><span class="sample-label">A strong answer looks like this</span>
+          <p><strong>Formula for H2:</strong> <code>=(F2-C2)*24</code>, then fill down to H9.</p>
+          <p><strong>In plain words:</strong> Excel stores dates as days, so closed minus received gives the gap in days (for example 1.29). Multiplying by 24 turns days into hours.</p>
+          <p><strong>Format:</strong> set column H to Number with one decimal place, not Date or Time, or Excel will show a strange date.</p>
+          <p><strong>Check three rows by hand:</strong></p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Case</th><th>Received → closed</th><th>By hand</th><th>H should show</th></tr></thead>
+            <tbody>
+              <tr><td>C-203</td><td>6 Jan 08:40 → 6 Jan 14:05</td><td>5 h 25 min</td><td>5.4</td></tr>
+              <tr><td>C-201</td><td>5 Jan 09:00 → 6 Jan 16:00</td><td>24 h + 7 h</td><td>31.0</td></tr>
+              <tr><td>C-204</td><td>6 Jan 11:15 → 12 Jan 09:20</td><td>5 days 22 h 5 min</td><td>142.1</td></tr>
+            </tbody>
+          </table></div>
+          <p><strong>Watch out for weekends:</strong> these are calendar hours. C-204 and C-208 run over a weekend, which inflates their totals. For working days use <code>=NETWORKDAYS(C2,F2)</code>; working <em>hours</em> need a longer formula, so ask for it separately if you need it.</p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>Good signs</h4><ul>
+            <li>The formula is simple and you can explain it back.</li>
+            <li>Your three hand-checks match: 5.4, 31.0 and 142.1.</li>
+            <li>It mentions the weekend effect without being asked twice.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>A formula that returns a date or ##### instead of hours (wrong format).</li>
+            <li>Over-complex formulas with TEXT or MID parsing when the values are already dates.</li>
+            <li>If the values imported as text, the fix is to convert them, not to rewrite the formula. Ask the assistant how.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 4.7 Capstone ===================== -->
+<section class="ex" id="ex-4-7">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 4.7 · Capstone</span>
+    <h2>One real task, end to end</h2>
+    <p class="muted">Take a task from your own work, complete it with the framework that suits it, check it, assess it against the four points, and save three prompts to your library.</p>
+    <div class="hero-meta"><span class="chip">Your own task</span><span class="chip">Any framework</span><span class="chip">Module 04.7</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>Choose the task</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 158" role="img" aria-label="You bring your own task, fill the canvas, prompt the assistant, then check the result and save three prompts">
+<defs><marker id="l4-s7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+<g transform="translate(16,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><text x="44" y="112" text-anchor="middle" class="t-muted" font-size="11.5">You</text>
+<g transform="translate(96,26)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="123" y="127" text-anchor="middle" class="t-muted" font-size="11">Your own task</text>
+<path class="ln" d="M158 59 H178" marker-end="url(#l4-s7)"/>
+<rect class="ill-bubble" x="184" y="22" width="196" height="76" rx="10"/><text x="196" y="44" font-size="12">Canvas first, then the</text><text x="196" y="62" font-size="12">framework that fits,</text><text x="196" y="80" font-size="12">then check and save.</text>
+<path class="ln" d="M384 59 H404" marker-end="url(#l4-s7)"/>
+<g transform="translate(410,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="112" text-anchor="middle" class="t-muted" font-size="11.5">Assistant</text>
+<path class="ln" d="M480 59 H502" marker-end="url(#l4-s7)"/>
+<rect class="ill-paper" x="508" y="14" width="204" height="96" rx="8"/><text x="520" y="34" font-size="12" font-weight="600">Checked result + 3 saved</text><rect class="b-accent" x="520" y="44" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 50h100" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="64" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 70h82" style="stroke-width:2.2"/><rect class="b-accent" x="520" y="84" width="54" height="12" rx="3" stroke-width="1"/><path class="ill-line" d="M582 90h64" style="stroke-width:2.2"/>
+<text x="360" y="150" text-anchor="middle" class="t-muted" font-size="12">Your own work in, a checked result out, plus three prompts saved for next time.</text>
+</svg></div>
+      <p>Pick something due this week that is real, bounded and safe (see <a href="../modules/04-ai-in-action.html#capstone">Module 04.7</a>). If nothing of your own is suitable, use any practice file above with a deliverable you choose yourself.</p>
+      <div class="block safe"><div class="bh">Before you paste anything</div><p>Run the <a href="../modules/01-foundations.html#safe-checklist">safe-use checklist</a>. Remove names and identifiers the task does not need. Safe use is the one assessment point you cannot miss.</p></div>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>Fill in the capstone canvas</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Capstone canvas · copy into your practice log</span><span class="pb-actions"><button class="copy-btn" type="button">Copy canvas</button></span></div>
+<pre><b>Deliverable:</b> <span class="ph">[WHAT EXACTLY WILL EXIST AT THE END]</span>
+<b>Audience:</b> <span class="ph">[WHO WILL READ OR USE IT]</span>
+<b>Decision or action:</b> <span class="ph">[WHAT THEY WILL DO WITH IT]</span>
+<b>Source:</b> <span class="ph">[FILE, THREAD OR DATA IT MUST COME FROM]</span>
+<b>Framework and why:</b> <span class="ph">[RTF / CO-STAR / MICROSOFT / CRIT, BECAUSE ...]</span>
+<b>Must not invent:</b> <span class="ph">[DATES / FIGURES / PROMISES / NAMES]</span>
+<b>Removed before pasting:</b> <span class="ph">[WHAT RESTRICTED DATA YOU TOOK OUT]</span>
+<b>Verification:</b> <span class="ph">[WHAT YOU WILL CHECK, AGAINST WHAT]</span></pre></div>
+      <details class="reveal"><summary>Example: the canvas filled in</summary><div class="rv">
+        <div class="prompt"><div class="prompt-bar"><span>Filled canvas · operations coordinator</span><span class="pb-actions"><button class="copy-btn" type="button">Copy example</button></span></div>
+<pre><b>Deliverable:</b> a one-page standard operating procedure for new supplier setup
+<b>Audience:</b> new procurement staff
+<b>Decision or action:</b> follow the procedure without asking anyone
+<b>Source:</b> my rough process notes (sop-rough-notes.txt)
+<b>Framework and why:</b> CRIT, because staff will follow it and the exceptions are in my head
+<b>Must not invent:</b> approval thresholds, owners, systems
+<b>Removed before pasting:</b> real supplier names and tax IDs
+<b>Verification:</b> every threshold and approver checked against the notes; a colleague follows it cold</pre></div>
+      </div></details>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Write and run the prompt</h3>
+      <p>Write your prompt with the framework you chose. If you are not sure it is complete, ask the assistant to review it before you run it:</p>
+      <div class="prompt"><div class="prompt-bar"><span>Template · improve my prompt before I run it</span><span class="pb-actions"><button class="copy-btn" type="button">Copy template</button></span></div>
+<pre>Review the prompt below before I run it. I want <span class="ph">[DELIVERABLE]</span> for <span class="ph">[AUDIENCE]</span>.
+List: (1) anything a capable new colleague would need to ask me before starting, (2) where the expected format or length is unclear, (3) where the answer might invent facts instead of saying "not stated".
+Then suggest an improved version. Do not carry out the task yet.
+
+MY PROMPT:</pre></div>
+      <p class="muted" style="font-size:14.5px">This one is a template: replace the two <code>[brackets]</code> with your deliverable and audience, then paste your own prompt after <strong>MY PROMPT:</strong>. Not sure what that looks like? Open the filled example below and try it as it is.</p>
+      <details class="reveal"><summary>Example: the review prompt filled in, with a draft prompt to review</summary><div class="rv">
+        <div class="prompt"><div class="prompt-bar"><span>Filled example · review before running</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="l4-myprompt">Copy prompt + example draft</button></span></div>
+<pre>Review the prompt below before I run it. I want a one-page standard operating procedure for new supplier setup, for new procurement staff.
+List: (1) anything a capable new colleague would need to ask me before starting, (2) where the expected format or length is unclear, (3) where the answer might invent facts instead of saying "not stated".
+Then suggest an improved version. Do not carry out the task yet.</pre></div>
+        <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>my-draft-prompt</span><span class="doc-tag">Example draft</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="l4-myprompt" data-doc-label="MY PROMPT:">Context: I need a standard operating procedure for new supplier setup. It will be followed by new procurement staff.
+Role: act as a process documentation specialist.
+Interview: before you draft, ask me up to five questions, one at a time, about exceptions, approvals and systems.
+Task: write the procedure with purpose, scope, numbered steps, exceptions and escalation contacts.</pre></div>
+        <div class="sample"><span class="sample-label">What a useful review points out</span>
+          <ul>
+            <li>The rough notes are not attached, so the procedure would be written from general knowledge. Paste <a href="../practice-files/sop-rough-notes.txt">sop-rough-notes.txt</a> or reference it.</li>
+            <li>“One page” is in the goal but not in the Task. Add the length, and say what to do with steps the notes do not cover (mark them [TO CONFIRM]).</li>
+            <li>Approval thresholds and owners must come only from the notes; tell it not to invent them.</li>
+          </ul>
+          <p>The improved version it suggests should look much like the CRIT example in <a href="../modules/02-prompt-anatomy.html#crit">Module 02</a>. Run that, with the notes, in a new chat.</p>
+        </div>
+      </div></details>
+      <p>Then run your prompt in a <strong>new chat</strong>. If it uses CRIT, answer every interview question in full; the answers are where the quality comes from.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Check it and assess it</h3>
+      <p>Run the <a href="../checklists/safety-card.html">verification checklist</a>: numbers, names, dates and amounts, quotes and policy statements, sources, commitments, tone. Then tick what you can honestly claim:</p>
+      <ul class="checklist">
+        <li><label><input type="checkbox" class="persist-check"><span><strong>Framework used properly.</strong> It suits the task; a stranger could start from my context; if I used CRIT, I answered the interview in full.</span></label></li>
+        <li><label><input type="checkbox" class="persist-check"><span><strong>Output checked.</strong> I can show what I verified and how.</span></label></li>
+        <li><label><input type="checkbox" class="persist-check"><span><strong>Safe use (mandatory).</strong> Nothing restricted by policy went into the tool.</span></label></li>
+        <li><label><input type="checkbox" class="persist-check"><span><strong>Usable result.</strong> A colleague who read it cold could use it with light editing.</span></label></li>
+      </ul>
+      <p class="muted">Complete = at least three ticked, and safe use must be one of them. Learning alone? Ask a colleague to read the result without being told AI was involved, and confirm the last point.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Save three prompts to your library</h3>
+      <p>Save the capstone prompt and two others that worked during the labs. Replace case details with <code>[PLACEHOLDERS]</code> and fill every field of the template:</p>
+      <div class="prompt"><div class="prompt-bar"><span>Library entry template</span><span class="pb-actions"><button class="copy-btn" type="button">Copy template</button></span></div>
+<pre><b>Name:</b> <span class="ph">[CLEAR TASK NAME]</span>
+<b>When to use it:</b> <span class="ph">[THE SITUATION, IN ONE LINE]</span>
+<b>Framework:</b> <span class="ph">[RTF / CO-STAR / MICROSOFT / CRIT]</span>
+<b>Inputs needed:</b> <span class="ph">[FILES, FACTS OR DECISIONS YOU MUST HAVE FIRST]</span>
+<b>Prompt:</b>
+<span class="ph">[THE PROMPT, WITH CASE DETAILS REPLACED BY [PLACEHOLDERS]]</span>
+<b>Verify:</b> <span class="ph">[NUMBERS / NAMES / DATES / POLICY / COMMITMENTS / TONE]</span>
+<b>Owner and last reviewed:</b> <span class="ph">[NAME, DATE]</span></pre></div>
+      <details class="reveal expected"><summary>What a finished capstone looks like</summary><div class="rv">
+        <div class="sample"><span class="sample-label">Example: operations coordinator</span>
+          <p><strong>Deliverable:</strong> a one-page SOP for new supplier setup. <strong>Audience:</strong> new procurement staff. <strong>Source:</strong> rough process notes. <strong>Framework:</strong> CRIT, because staff will follow it and the exceptions live in my head. <strong>Must not invent:</strong> approval thresholds, owners. <strong>Removed:</strong> real supplier names.</p>
+          <p><strong>Result:</strong> the assistant asked five questions about exceptions and approvals; two steps where the notes were silent were marked [TO CONFIRM]; thresholds were checked against the notes; a colleague followed it without asking a question.</p>
+          <p><strong>Assessment:</strong> all four points met. <strong>Saved:</strong> “SOP first draft (CRIT)”, “Thread to actions (Microsoft)”, “Meeting notes to minutes (RTF)”.</p>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<section id="wrap">
+  <h2>Before you move on</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" class="persist-check">I completed at least one functional lab and compared it with the expected output.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I completed the capstone and met at least three of the four points, including safe use.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I saved three prompts, each with a line on when to use it.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I have a plan for the first week of the <a href="../modules/04-ai-in-action.html#thirty-days">thirty days of practice</a>.</label></li>
+  </ul>
+  <div class="block next">
+    <div><strong>Next:</strong> keep going with ready-made prompts for every function in Part III.</div>
+    <a class="btn primary" href="../prompt-library.html">Open the prompt library →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="lab-03.html"><small>Previous lab</small>← Lab 03 · Techniques and Verification</a>
+  <a class="next" href="../prompt-library.html"><small>Part III · Keep</small>Prompt library →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

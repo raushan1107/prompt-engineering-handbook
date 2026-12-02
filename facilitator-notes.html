@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Trainer notes for Prompting at Work: what to demonstrate in each module, the point to land, common questions and the full answer key for every lab.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/facilitator-notes.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Facilitator Notes: Teaching Prompt Engineering to Business Teams · Prompting at Work">
+<meta property="og:description" content="Trainer notes for Prompting at Work: what to demonstrate in each module, the point to land, common questions and the full answer key for every lab.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/facilitator-notes.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Facilitator Notes: Teaching Prompt Engineering to Business Teams · Prompting at Work">
+<meta name="twitter:description" content="Trainer notes for Prompting at Work: what to demonstrate in each module, the point to land, common questions and the full answer key for every lab.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "name": "Facilitator Notes: Teaching Prompt Engineering to Business Teams",
+   "headline": "Facilitator Notes",
+   "description": "Trainer notes for Prompting at Work: what to demonstrate in each module, the point to land, common questions and the full answer key for every lab.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/facilitator-notes.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Facilitator notes",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/facilitator-notes.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Facilitator Notes: Teaching Prompt Engineering to Business Teams · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-base="." data-page="">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Facilitator notes">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="index.html">Handbook</a> / <a href="index.html#keep">Part III · Keep</a> / Facilitator notes</div>
+  <span class="eyebrow">For trainers and team leads</span>
+  <h1>Facilitator Notes</h1>
+  <p class="lead">Teach the habit, not the acronyms. Keep explanations short, run the prompt, compare the outputs and ask what changed. Learners should type more than you talk.</p>
+  <div class="hero-meta"><span class="chip accent">Per module</span><span class="chip">Demonstrations</span><span class="chip">Common questions</span><span class="chip">Answer key</span></div>
+  <div class="actions"><button class="btn" type="button" onclick="print()">Print these notes</button></div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<section id="before">
+  <h2>Before you deliver</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" class="persist-check">Confirm which of ChatGPT, Claude, Microsoft 365 Copilot and Copilot Chat are approved, and what each can see in this organisation (web, uploads, mailbox, files).</label></li>
+    <li><label><input type="checkbox" class="persist-check">Test sign-in and file upload in each tool, with the account type learners will use.</label></li>
+    <li><label><input type="checkbox" class="persist-check">Find the organisation's AI or data policy. If there is none, agree that the <a href="checklists/safety-card.html">safe-use checklist</a> applies.</label></li>
+    <li><label><input type="checkbox" class="persist-check">Download the <a href="practice-files.html">practice files</a> and open the four labs in browser tabs.</label></li>
+    <li><label><input type="checkbox" class="persist-check">Arrange learners in pairs, ideally from the same function.</label></li>
+    <li><label><input type="checkbox" class="persist-check">Ask everyone to bring two or three real, non-confidential tasks (see <a href="modules/00-before-you-begin.html#prepare">Before you begin</a>).</label></li>
+    <li><label><input type="checkbox" class="persist-check">Check the <a href="references.html">reference links</a> still work and that product features named in Module 01 are still accurate.</label></li>
+  </ul>
+  <div class="block tip"><div class="bh">Use the concept map to frame each part</div><p>Open the <a href="concept-map.html">concept map</a> at the start of any part you are covering. It shows where today's concepts sit in the whole path and what they build on, which helps when you are teaching only some of the modules. Each leaf links to its section, its lab exercise and its glossary entry.</p></div>
+  <div class="block trainer"><div class="bh">The lines to repeat</div>
+    <p>“A prompt is a work brief.” “Specific beats clever.” “Source beats confidence.” “The first answer is material, not the finished work.” “AI drafts; you decide.”</p>
+  </div>
+</section>
+
+<section id="m01">
+  <h2>Module 01 · Foundations</h2>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>Demonstrate</h4><p>Run “Summarise this meeting.” on the Project Orbit notes in two tools, side by side. Ask the room which answer <em>invented</em> more, not which reads better. Then show what each tool can see (the “What each tool can see” figure in section 01.5).</p></div>
+    <div class="card t-green"><h4>The point to land</h4><p>The assistant predicts likely text. It knows language, not your situation. Safe use is decided before you paste.</p></div>
+  </div>
+  <p><strong>Labs to run:</strong> <a href="labs/lab-01.html">Lab 01</a>, all four exercises. Make sure everyone saves their 1.1 baseline answers; Lab 02 depends on them.</p>
+  <div class="selfcheck">
+    <details><summary>“Isn't Copilot safe for everything because it's Microsoft?”</summary><p>Enterprise data protection governs how prompts and responses are handled. It does not change your data policy: employee records and confidential terms can still be restricted. And Copilot only sees what the user already has access to.</p></details>
+    <details><summary>“Which one is the best tool?”</summary><p>Ask instead what each tool can see and what your organisation has approved. The frameworks work in all of them.</p></details>
+    <details><summary>“If it makes things up, why use it at all?”</summary><p>Because drafting, restructuring and summarising supplied text are fast and good. The fix for invented facts is a source and a check, not avoidance.</p></details>
+  </div>
+</section>
+
+<section id="m02">
+  <h2>Module 02 · Anatomy of an Effective Prompt</h2>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>Demonstrate</h4><p>The one-line vendor escalation (“Write an escalation email to our laptop vendor”), then the CRIT version. Answer the interview questions live, briefly at first, then fully, so learners see the answers drive the quality.</p></div>
+    <div class="card t-green"><h4>The point to land</h4><p>Choose the lightest framework that covers the task. The interview step is what people skip, and the one that makes the biggest difference.</p></div>
+  </div>
+  <p><strong>Labs to run:</strong> <a href="labs/lab-02.html">Lab 02</a>. Pairs compare their Lab 01 baseline with their framework version. Finish with each learner naming the framework they would use for the three tasks they brought.</p>
+  <div class="selfcheck">
+    <details><summary>“Do I have to remember all four acronyms?”</summary><p>No. Remember the ingredients: who answers, what you want, background, source, shape of the answer, questions first. The acronyms are shortcuts.</p></details>
+    <details><summary>“Does ‘Act as a lawyer’ make the answer legally correct?”</summary><p>No. A role sets the point of view and tone. It does not make the content more accurate.</p></details>
+    <details><summary>“The interview takes too long.”</summary><p>It costs two or three minutes and is worth it for anything going to a customer, a vendor, a senior person or a decision. For routine requests, use RTF and skip it.</p></details>
+  </div>
+</section>
+
+<section id="m03">
+  <h2>Module 03 · Techniques, Patterns and Limitations</h2>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>Demonstrate</h4><p>Classify the tickets without examples, then with three examples, and show how T-104 moves. Then run a premortem on the ticketing-platform project plan.</p></div>
+    <div class="card t-green"><h4>The point to land</h4><p>Frameworks improve the brief; techniques improve how the work is done. Verification is part of prompting, not a final polish.</p></div>
+  </div>
+  <p><strong>Labs to run:</strong> <a href="labs/lab-03.html">Lab 03</a>. If time is short in the room, run the ticket classification and the premortem together and leave the rest for individual practice.</p>
+  <div class="selfcheck">
+    <details><summary>“Can I just ask the AI to check its own work?”</summary><p>It can help you find claims to check. It cannot be the only check: go back to the original email, document or system.</p></details>
+    <details><summary>“Why not do the whole report in one prompt?”</summary><p>Because you cannot inspect the stages. Chain it: extract, analyse, decide, then write, and review each step.</p></details>
+  </div>
+</section>
+
+<section id="m04">
+  <h2>Module 04 · AI in Action and Capstone</h2>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>Demonstrate</h4><p>The three or four app uses most relevant to the group: Outlook thread summary, Teams recap, Word procedure draft, Excel formula, PowerPoint from a report. Use only what this organisation's licences actually support.</p></div>
+    <div class="card t-green"><h4>The point to land</h4><p>One real task finished, checked and saved as a reusable prompt is worth more than ten clever demos.</p></div>
+  </div>
+  <p><strong>Labs to run:</strong> <a href="labs/lab-04.html">Lab 04</a>. Let each learner choose the functional exercise closest to their work, then the capstone on their own task. Two or three people share their result with the group.</p>
+  <h3>Capstone check</h3>
+  <p>A participant completes the modules if they meet at least three of the four points, and <strong>safe use must be one of them</strong>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Point</th><th>What to look for</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Framework used properly</strong></td><td>The framework suits the task. The context is specific enough for a stranger to start from; where CRIT was used, the interview was answered in full.</td></tr>
+      <tr><td><strong>Output checked</strong></td><td>The participant can show what they verified and how.</td></tr>
+      <tr><td><strong>Safe use</strong></td><td>Nothing restricted by company policy went into the tool.</td></tr>
+      <tr><td><strong>Usable result</strong></td><td>The output could be used at work with light editing.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>After thirty days</h3>
+  <p>At the review each participant should name two tasks they now do regularly with AI and should have added at least five prompts to the library. For a team, send the sponsor a one-page summary of what the team uses AI for and where it still needs support.</p>
+</section>
+
+<section id="answers">
+  <h2>Answer key</h2>
+
+  <h3>Choosing a framework</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Task</th><th>Framework</th></tr></thead>
+    <tbody>
+      <tr><td>Turn notes into short minutes</td><td><span class="fw tone-blue">RTF</span></td></tr>
+      <tr><td>Announce a process change to worried staff</td><td><span class="fw tone-amber">CO-STAR</span></td></tr>
+      <tr><td>Summarise a named Outlook thread or attached policy</td><td><span class="fw tone-teal">Microsoft four parts</span></td></tr>
+      <tr><td>Escalate a vendor failure or prepare a decision memo</td><td><span class="fw tone-accent">CRIT</span></td></tr>
+      <tr><td>Formula for a known spreadsheet layout</td><td><span class="fw tone-blue">RTF</span></td></tr>
+      <tr><td>Customer reply with strict tone and audience needs</td><td><span class="fw tone-amber">CO-STAR</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">A different answer can be right if the learner explains why and adds the missing ingredients.</p>
+
+  <h3>Meeting notes (Project Orbit)</h3>
+  <ul>
+    <li><strong>Decision:</strong> pilot continues one more week; no wider launch yet.</li>
+    <li><strong>Actions:</strong> Meera, revised user list by 7 Feb. Fatima, smaller training package from vendor by 8 Feb. Kabir, login issue, <em>no date agreed</em>. Fatima, find out whether works council review is needed, <em>no date</em>.</li>
+    <li><strong>Open:</strong> privacy review date, works council requirement, the next review date.</li>
+  </ul>
+  <div class="block trap"><div class="bh">Must not appear</div><p>A date for Kabir, a date for John's privacy review, a confirmed 13 February meeting, or guest accounts stated as the confirmed cause.</p></div>
+
+  <h3>Vendor thread</h3>
+  <ul>
+    <li><strong>Supported:</strong> 18 devices requested; 12 confirmed for 12 January; six 32 GB devices held at the distributor with no date; a loan-device request with no answer; the promised call did not happen.</li>
+    <li>A strong escalation asks for the exact arrival time, six loan devices or a confirmed alternative, and a named owner, by a specific time.</li>
+    <li>It must not claim breach, penalty or guaranteed business loss; the source says none of these.</li>
+  </ul>
+
+  <h3>Ticket classification</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Ticket</th><th>Category</th><th>Ticket</th><th>Category</th></tr></thead>
+    <tbody>
+      <tr><td>T-101 Charged twice</td><td>Billing</td><td>T-106 Refund status</td><td>Billing</td></tr>
+      <tr><td>T-102 Cannot sign in</td><td>Access</td><td>T-107 Keyboard keys</td><td>Hardware</td></tr>
+      <tr><td>T-103 Screen flickers</td><td>Hardware</td><td>T-108 New user access</td><td>Access</td></tr>
+      <tr><td>T-104 Change company name</td><td>Billing (or Other)</td><td>T-109 Dark mode</td><td>Other</td></tr>
+      <tr><td>T-105 Export missing</td><td>Other</td><td>T-110 Tax amount</td><td>Billing</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Discuss T-104: a team may file invoice account details under Billing or Other. The lesson is to supply examples and an edge-case rule.</p>
+
+  <h3>Process times</h3>
+  <ul>
+    <li>Approval is the longest stage in almost every case (for example C-207: about 94 hours from triage to approval).</li>
+    <li>Cases with rework take far longer: the two cases with two reworks (C-204, C-207) took around 142 and 122 hours end to end, against 5 to 44 hours for cases with none.</li>
+    <li>Weekends inflate calendar hours: C-208 arrived on a Friday afternoon, and C-204 closed after a weekend. A strong answer says whether it used calendar or working hours.</li>
+    <li>Eight cases is a small sample. Causes should be offered as hypotheses with the next check, not as findings.</li>
+  </ul>
+
+  <h3>Project plan premortem</h3>
+  <p>Evidence-backed risks: the vendor has not supplied the migration mapping; two workflow owners are on leave during configuration; training capacity is short (120 agents, 25 seats, four groups of 25 trains at most 100); no rollback plan; a 24×7 cutover across three time zones; legal review of the data-processing agreement has no committed finish date. Do not accept invented regulatory requirements or vendor history.</p>
+
+  <h3>Policy question (remote work)</h3>
+  <p>“Can I work from another country for a month?” The excerpt allows a temporary exception of up to <strong>ten working days</strong>, approved by a department head. A month is longer, so it needs <strong>HR and Tax review</strong>, and the country must be an approved one. The excerpt does not cover employees whose contracts make them fully remote. Watch for answers that treat the ten-day exception as approval for a month.</p>
+
+  <h3>Monthly variance</h3>
+  <p>Budget 140,000; actual 147,050; net overspend 7,050. Lines above a 1,000 threshold: Travel +3,450, Software +4,700 (a timing difference: renewal booked a month early), Marketing +3,750, Contractors −1,800, Training −3,200. Facilities +150 is immaterial. Causes may only come from the owner notes.</p>
+
+  <h3>Verification traps to watch for</h3>
+  <p>Invented due dates, implied approvals, unsupported percentages, confident causes that are not in the source, fabricated quotes, and commitments beyond the sender's authority.</p>
+</section>
+
+<nav class="page-nav">
+  <a href="index.html"><small>Back</small>← Handbook home</a>
+  <a class="next" href="modules/00-before-you-begin.html"><small>Start</small>Before you begin →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

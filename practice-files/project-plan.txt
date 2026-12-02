@@ -1,0 +1,18 @@
+PROJECT: Move support team to a new ticketing platform (fictional)
+Target date: 1 June
+
+Plan:
+1. Finalise contract by 15 March.
+2. Configure workflows from 16 March to 10 April.
+3. Migrate 40,000 open and closed tickets on 12 April.
+4. Train 120 agents in four sessions between 20 and 24 May.
+5. Freeze changes from 25 May.
+6. Go live for all regions on 1 June.
+
+Known facts:
+- Two workflow owners are on leave for the first week of April.
+- The vendor has not yet supplied the data-migration mapping.
+- The training environment can hold 25 learners at a time.
+- There is no stated rollback plan.
+- Support operates 24x7 in three time zones.
+- Legal review of the data-processing agreement has started but has no committed finish date.

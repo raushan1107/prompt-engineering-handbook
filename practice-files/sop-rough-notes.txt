@@ -1,0 +1,14 @@
+PROCESS: New supplier setup (fictional rough notes)
+
+Requester sends legal name, country, tax ID, bank letter and business reason.
+Procurement checks existing supplier list first.
+If duplicate, stop and tell requester.
+Finance validates tax ID and bank document.
+Compliance check needed for high-risk countries or expected annual spend over 50,000.
+Department head approves spend. CFO also approves if expected spend over 100,000.
+Procurement creates supplier in ERP, then sends supplier number to requester.
+Normal target: five working days after complete documents.
+Missing detail: Who owns chasing incomplete documents?
+Missing detail: What counts as acceptable bank evidence?
+Exception: Urgent supplier required for service restoration.
+Systems: RequestHub and ERP.

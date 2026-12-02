@@ -1,0 +1,21 @@
+QUICK PROMPTS — RTF
+
+1. MEETING MINUTES
+Role: Act as an experienced project coordinator.
+Task: Turn the notes below into minutes. Use only the notes; do not add decisions, owners or dates.
+Format: Decisions, actions table (owner and due date), open questions. Write “not stated” for gaps.
+
+2. EXCEL HELP
+Role: Act as an Excel specialist.
+Task: My table has columns [LIST]. I need to [OUTCOME]. Use formulas available in [VERSION].
+Format: Formula, plain explanation, and three test cases including a blank and edge case.
+
+3. CRITIQUE
+Role: Act as a demanding but fair editor for [AUDIENCE].
+Task: Critique this draft against [CRITERIA]. Identify the three largest problems before minor edits. Do not rewrite yet.
+Format: Problem, evidence, impact, recommended change.
+
+4. RISK REGISTER
+Role: Act as an experienced project manager.
+Task: Read the plan and identify only risks supported by it. Cite the exact line that signals each risk.
+Format: Risk, cause, effect, likelihood, impact, evidence, owner role, first response.

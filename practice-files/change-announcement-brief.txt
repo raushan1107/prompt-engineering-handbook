@@ -1,0 +1,11 @@
+CHANGE ANNOUNCEMENT BRIEF (fictional)
+
+Change: All purchase requests will move from email to the ProcureFlow portal.
+Go-live: Monday, 9 March.
+Audience: 85 employees who raise 1–5 requests a month. Many worry approvals will take longer.
+Why: Email requests are often incomplete and difficult to audit.
+What changes: New requests start in the portal; required fields; live status view.
+What does not change: Approval limits, approvers, purchasing policy, emergency process.
+Support: Drop-in sessions on 4 and 6 March; quick guide on intranet; questions to procurement-help@example.test.
+Tone: Practical and reassuring, not promotional.
+Required response: Email under 200 words, three-line summary first, clear action before go-live.

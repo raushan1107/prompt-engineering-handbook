@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Prompt makeover exercises: meeting notes to minutes, a vendor escalation email, a change announcement and email-thread actions, each with the expected output.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-02.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Lab 02: Prompt Makeovers with RTF, CO-STAR, CRIT and Copilot · Prompting at Work">
+<meta property="og:description" content="Prompt makeover exercises: meeting notes to minutes, a vendor escalation email, a change announcement and email-thread actions, each with the expected output.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-02.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lab 02: Prompt Makeovers with RTF, CO-STAR, CRIT and Copilot · Prompting at Work">
+<meta name="twitter:description" content="Prompt makeover exercises: meeting notes to minutes, a vendor escalation email, a change announcement and email-thread actions, each with the expected output.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Lab 02: Prompt Makeovers with RTF, CO-STAR, CRIT and Copilot",
+   "headline": "Prompt Makeovers with the Four Frameworks",
+   "description": "Prompt makeover exercises: meeting notes to minutes, a vendor escalation email, a change announcement and email-thread actions, each with the expected output.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-02.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Exercise",
+   "educationalLevel": "Beginner to intermediate",
+   "interactivityType": "active"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Lab 02",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-02.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Lab 02: Prompt Makeovers with RTF, CO-STAR, CRIT and Copilot · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="practise">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Lab 02">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#practise">Part II · Practise</a> / Lab 02</div>
+  <span class="eyebrow">Workbook · Lab 02</span>
+  <h1>Prompt Makeovers with the Four Frameworks</h1>
+  <p class="lead">Hands-on practice for <a href="../modules/02-prompt-anatomy.html">Module 02</a>. Each exercise takes a weak request and rebuilds it with the framework that suits it, on the same fictional files you met in Lab 01. Compare your result with the expected output, then make over a prompt of your own.</p>
+  <div class="hero-meta"><span class="chip accent">6 exercises</span><span class="chip">RTF · CRIT · CO-STAR · Microsoft</span><span class="chip">Expected output for each</span></div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<section id="how">
+  <h2>Before you start</h2>
+  <p>Every exercise follows the same five steps as Lab 01: problem, document, give it to the assistant, run the prompt, compare. Two extra habits for this lab:</p>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>Write your own version first</h4><p>Each exercise offers a model prompt. You learn more if you draft your own with the framework before copying the model, then compare the two.</p></div>
+    <div class="card t-teal"><h4>Use a new chat each time</h4><p>Earlier conversation leaks into later answers. A fresh chat per exercise keeps each comparison fair.</p></div>
+  </div>
+</section>
+
+<!-- ===================== 2.1 ===================== -->
+<section class="ex" id="ex-2-1">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.1 · RTF</span>
+    <h2>Meeting notes to minutes, without invented detail</h2>
+    <p class="muted">Rerun the Lab 01 baseline task with a three-line RTF brief and compare the two answers.</p>
+    <div class="hero-meta"><span class="chip">meeting-notes.txt</span><span class="chip">RTF</span><span class="chip">Module 02.5</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="You missed the meeting; the rough notes and a three-line RTF brief go to the assistant, which returns minutes in three sections"><defs><marker id="l2-s1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(42,30) scale(1)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><text x="70" y="138" text-anchor="middle" class="t-muted" font-size="12">You missed the review</text><g transform="translate(188,28) scale(1)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="215" y="138" text-anchor="middle" class="t-mono t-muted" font-size="12">meeting-notes.txt</text><rect class="b-amber" x="305" y="32" width="110" height="66" rx="10"/><text x="360" y="60" text-anchor="middle" class="t-head t-amber" font-size="17">RTF</text><text x="360" y="82" text-anchor="middle" class="t-muted" font-size="11.5">three lines</text><text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12">your brief</text><g transform="translate(473,30) scale(1)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="505" y="138" text-anchor="middle" class="t-muted" font-size="12">the assistant</text><rect class="ill-paper" x="600" y="18" width="104" height="92" rx="8"/><text x="612" y="38" class="t-mono t-accent" font-size="9.5">DECISIONS</text><path class="ill-line" d="M612 46h70"/><text x="612" y="64" class="t-mono t-accent" font-size="9.5">ACTIONS</text><rect class="b-soft" x="612" y="70" width="80" height="14" rx="2"/><text x="612" y="98" class="t-mono t-accent" font-size="9.5">QUESTIONS</text><text x="652" y="138" text-anchor="middle" class="t-muted" font-size="12">minutes</text><path class="ln" d="M102 64 H180" marker-end="url(#l2-s1a)"/><path class="ln" d="M248 64 H300" marker-end="url(#l2-s1a)"/><path class="ln" d="M415 64 H468" marker-end="url(#l2-s1a)"/><path class="ln" d="M540 64 H594" marker-end="url(#l2-s1a)"/></svg></div>
+      <p>In Exercise 1.1 “Summarise this meeting” turned a <em>maybe</em> into a fixed date and a guess into a cause. You need proper minutes you could circulate: decisions, actions with owners and dates, and open questions, with nothing added.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>meeting-notes.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/meeting-notes.txt" download>Download</a></div>
+<pre id="doc-meeting" data-doc-label="NOTES:">PROJECT ORBIT — WEEKLY NOTES (fictional)
+Date: 6 February
+People: Meera, Kabir, Fatima, John
+
+- pilot has 23 users, target was 25
+- two users cannot sign in; Kabir thinks old guest accounts may conflict
+- Finance approved up to 4,000 for training, not the 6,000 vendor quote
+- decision: pilot continues one more week, no wider launch yet
+- Meera to send revised user list by 7 Feb
+- Kabir to resolve login issue, date not agreed
+- Fatima to ask vendor for smaller training package by 8 Feb
+- John said privacy review is "almost done" but gave no date
+- open: do we need works council review? Fatima will find out
+- next review: maybe 13 Feb, check calendars</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant">
+          <button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button>
+        </div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong> in an approved tool.</li><li>Press <strong>Copy prompt + document</strong> below.</li><li>Paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the file above and attach it to a new chat.</li><li>Press <strong>Copy prompt</strong>, change “the notes below” to “the attached notes”, and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Save the file to OneDrive, or open it in Word.</li><li>In Copilot Chat type <kbd>/</kbd> and pick the file, or use the Copilot pane in Word.</li><li>Paste the prompt, referring to “the referenced notes”, and send.</li></ol></div>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · RTF</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-meeting">Copy prompt + document</button></span></div>
+<pre><b>Role:</b> Act as an experienced project coordinator.
+<b>Task:</b> Turn the meeting notes below into minutes. Use only the notes; do not add decisions, owners, dates or causes that are not in them.
+<b>Format:</b> One page with three sections:
+(1) Decisions,
+(2) Actions, as a table with action | owner | due date,
+(3) Open questions.
+Where a detail is missing, write "not stated". Keep uncertain wording uncertain ("maybe", "thinks").</pre></div>
+      <p>Put the answer next to your baseline from Exercise 1.1.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 196" role="img" aria-label="Shape of good minutes: decisions, an actions table where Kabir's due date reads not stated, and open questions where 13 February stays a maybe"><defs><marker id="l2-e1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+    <rect class="ill-paper" x="200" y="8" width="320" height="180" rx="10"/>
+    <text x="216" y="32" class="t-mono t-accent" font-size="10.5">1 DECISIONS</text><path class="ill-line" d="M216 44h220M216 56h170"/>
+    <text x="216" y="80" class="t-mono t-accent" font-size="10.5">2 ACTIONS</text>
+    <rect class="b-soft" x="216" y="88" width="288" height="48" rx="3"/><path class="ln" d="M216 104h288M216 120h288M392 88v48M444 88v48"/>
+    <text x="222" y="100" font-size="10" class="t-muted">action</text><text x="398" y="100" font-size="10" class="t-muted">owner</text><text x="450" y="100" font-size="10" class="t-muted">due</text>
+    <text x="398" y="116" font-size="10">Meera</text><text x="450" y="116" font-size="10">7 Feb</text>
+    <text x="398" y="132" font-size="10">Kabir</text><rect class="b-amber" x="446" y="122" width="56" height="13" rx="2"/><text x="450" y="132" font-size="9.5">not stated</text>
+    <text x="216" y="158" class="t-mono t-accent" font-size="10.5">3 OPEN QUESTIONS</text><path class="ill-line" d="M216 172h120"/><rect class="b-amber" x="342" y="165" width="68" height="14" rx="3"/><text x="348" y="176" font-size="10">13 Feb?</text>
+    <path class="ln" d="M196 50 H150" marker-end="url(#l2-e1a)"/><text x="10" y="40" font-size="12" font-weight="600">Only what was</text><text x="10" y="56" font-size="12" class="t-muted">decided in the notes</text>
+    <path class="ln" d="M506 129 H560" marker-end="url(#l2-e1a)"/><text x="566" y="120" font-size="12" font-weight="600">A gap stays a gap</text><text x="566" y="136" font-size="12" class="t-muted">written “not stated”</text>
+    <path class="ln" d="M414 172 H560" marker-end="url(#l2-e1a)"/><text x="566" y="168" font-size="12" font-weight="600">A maybe stays a maybe</text>
+  </svg></div>
+        <div class="sample"><span class="sample-label">Expected minutes</span>
+          <p><strong>Project Orbit · weekly review · 6 February</strong><br>Present: Meera, Kabir, Fatima, John</p>
+          <p><strong>1. Decisions</strong></p>
+          <ul>
+            <li>The pilot continues for one more week. No wider launch yet.</li>
+            <li>Finance has approved up to 4,000 for training (the vendor quote was 6,000).</li>
+          </ul>
+          <p class="muted">Status noted: the pilot has 23 users against a target of 25. Two users cannot sign in; Kabir thinks old guest accounts may be conflicting (not confirmed).</p>
+          <p><strong>2. Actions</strong></p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Action</th><th>Owner</th><th>Due date</th></tr></thead>
+            <tbody>
+              <tr><td>Send revised user list</td><td>Meera</td><td>7 Feb</td></tr>
+              <tr><td>Resolve the login issue</td><td>Kabir</td><td>not stated (date not agreed)</td></tr>
+              <tr><td>Ask the vendor for a smaller training package</td><td>Fatima</td><td>8 Feb</td></tr>
+              <tr><td>Find out whether a works council review is needed</td><td>Fatima</td><td>not stated</td></tr>
+            </tbody>
+          </table></div>
+          <p><strong>3. Open questions</strong></p>
+          <ul>
+            <li>Privacy review: John says it is “almost done”; no completion date given.</li>
+            <li>Is a works council review required? (Fatima to confirm.)</li>
+            <li>Next review: possibly 13 Feb, to be confirmed once calendars are checked.</li>
+          </ul>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>A good answer</h4><ul>
+            <li>Kabir's due date is “not stated”.</li>
+            <li>13 Feb stays a maybe.</li>
+            <li>The sign-in cause stays a suspicion.</li>
+            <li>“Almost done” is attributed to John, not stated as fact.</li>
+          </ul></div>
+          <div class="bad"><h4>Still wrong if it</h4><ul>
+            <li>Gives Kabir or John a date.</li>
+            <li>Says “next review: 13 February”.</li>
+            <li>States the privacy review is complete.</li>
+            <li>Adds actions nobody agreed, such as “John to finish privacy review”.</li>
+          </ul></div>
+        </div>
+        <div class="block takeaway"><div class="bh">What changed</div><p>Three lines of brief: a role, a task with a boundary, and a format with a way out (“not stated”). The source is the same; the gaps the assistant was allowed to fill are not.</p></div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 2.2 ===================== -->
+<section class="ex" id="ex-2-2">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.2 · CRIT</span>
+    <h2>The vendor escalation makeover</h2>
+    <p class="muted">The flagship exercise. Run the one-line request, then a CRIT brief, answer the assistant's questions, and score both emails.</p>
+    <div class="hero-meta"><span class="chip">vendor-email-thread.txt</span><span class="chip">CRIT</span><span class="chip">Module 02.8</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="You and the vendor; the email thread and a CRIT brief go to the assistant, which asks you questions before drafting an email with one ask and one deadline"><defs><marker id="l2-s2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(12,34) scale(0.85)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><g transform="translate(64,34) scale(0.85)"><circle class="b-teal" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-teal" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="70" y="138" text-anchor="middle" class="t-muted" font-size="12">you and the vendor</text><g transform="translate(186,42)"><rect class="ill-paper" x="0" y="0" width="62" height="42" rx="5"/><path class="ln" d="M0 3 L31 23.1 L62 3"/></g><text x="217" y="138" text-anchor="middle" class="t-muted" font-size="12">the thread</text><rect class="ill-paper" x="305" y="20" width="110" height="90" rx="8"/><circle class="solid-teal" cx="320" cy="38" r="4.5"/><circle class="solid-violet" cx="320" cy="58" r="4.5"/><rect class="b-rose" x="311" y="68" width="98" height="18" rx="4"/><circle class="solid-rose" cx="320" cy="77" r="4.5"/><circle class="solid-accent" cx="320" cy="98" r="4.5"/><path class="ill-line" d="M332 38h66M332 58h52M332 77h60M332 98h66"/><text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12">CRIT brief</text><g transform="translate(473,30) scale(1)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><path class="ln-dash" d="M505 96 C505 124 360 124 360 112" marker-end="url(#l2-s2a)"/><text x="505" y="138" text-anchor="middle" class="t-muted" font-size="12">asks you first</text><g transform="translate(620,42)"><rect class="ill-paper" x="0" y="0" width="62" height="42" rx="5"/><path class="ln" d="M0 3 L31 23.1 L62 3"/></g><circle class="solid-green" cx="690" cy="86" r="9"/><path d="M685 86l4 4 6-7" fill="none" stroke="var(--surface)" stroke-width="2.4" stroke-linecap="round"/><text x="652" y="138" text-anchor="middle" class="t-muted" font-size="12">1 ask · 1 deadline</text><path class="ln" d="M116 64 H180" marker-end="url(#l2-s2a)"/><path class="ln" d="M250 64 H300" marker-end="url(#l2-s2a)"/><path class="ln" d="M415 64 H468" marker-end="url(#l2-s2a)"/><path class="ln" d="M540 64 H614" marker-end="url(#l2-s2a)"/></svg></div>
+      <p>You are Nisha in Workplace Operations. Onboarding starts on 15 January and you need 18 laptops. Northstar Devices has confirmed only 12, has not answered about loan devices, and missed a promised call. You want to keep the vendor, but you need firm answers today.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>vendor-email-thread.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/vendor-email-thread.txt" download>Download</a></div>
+<pre id="doc-vendor" data-doc-label="EMAIL THREAD:">SUBJECT: Laptop delivery for January onboarding (fictional)
+
+From: Nisha, Workplace Operations
+To: Arjun, Northstar Devices
+Date: 08 January, 09:12
+
+Hi Arjun,
+Please confirm delivery of 18 laptops by 12 January. Our onboarding starts on 15 January. The approved quote is Q-1048. Six devices need 32 GB RAM; the rest need 16 GB. Please label each box with the asset tag from the attached list.
+
+From: Arjun, Northstar Devices
+To: Nisha, Workplace Operations
+Date: 09 January, 16:40
+
+Hi Nisha,
+We can deliver 12 devices on 12 January. The remaining six 32 GB devices are held at the distributor. I expect an update tomorrow. I cannot yet confirm their delivery date.
+
+From: Nisha
+To: Arjun
+Date: 10 January, 10:05
+
+Twelve devices will not cover the onboarding group. Could you provide six temporary loan devices and replace them later? Please reply by 3 p.m. today because the IT build team needs two working days.
+
+From: Arjun
+To: Nisha
+Date: 10 January, 15:48
+
+I have asked our service manager about loan devices. No answer yet. The 12 standard devices are still on track for Friday. I will call you when I know more.
+
+From: Nisha
+To: Arjun
+Date: 11 January, 11:20
+
+We did not receive the promised call. Please confirm today: (1) exact arrival time for the 12 devices, (2) whether six loan devices are available, and (3) your named owner for this escalation.</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant">
+          <button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button>
+        </div>
+        <div role="tabpanel"><ol><li>In a <strong>new chat</strong>, run the baseline: <em>“Write an escalation email to our laptop vendor.”</em> Save the answer.</li><li>Open <strong>another new chat</strong>. Press <strong>Copy prompt + document</strong> below, paste and send.</li><li>Answer each question the assistant asks (see step 4 for help).</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Run the baseline one-liner in a new chat and save the answer.</li><li>In another new chat, attach the downloaded thread.</li><li>Copy the prompt, change “pasted below” to “attached”, and send. Answer the questions.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Run the baseline one-liner in Copilot Chat and save the answer.</li><li>Start a new chat. Reference the saved thread file with <kbd>/</kbd>. In real work, with the paid licence, you could name the actual email thread instead.</li><li>Paste the prompt and answer the questions.</li></ol></div>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt and answer the interview</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · CRIT</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-vendor">Copy prompt + document</button></span></div>
+<pre><b>Context:</b> I work in Workplace Operations. We ordered 18 laptops from Northstar Devices (approved quote Q-1048) for an onboarding group that starts on 15 January. The vendor can deliver 12 devices on 12 January; the six 32 GB devices are held at their distributor with no confirmed date. I asked for six temporary loan devices and have had no answer. A call they promised did not happen. Our IT build team needs two working days before the start date. We want to keep this vendor, but we need firm answers today. The full email thread is pasted below.
+<b>Role:</b> Act as a procurement manager with fifteen years of experience handling vendor escalations.
+<b>Interview:</b> Before you write anything, ask me up to four questions, one at a time, about anything you need to know to do this well.
+<b>Task:</b> Then draft an escalation email to Arjun, the account manager. Keep it under 180 words, firm but polite, with one clear request and a deadline. Use only facts from the thread or my answers; do not mention penalties, breach or legal action.</pre></div>
+
+      <details class="reveal"><summary>Questions you will probably be asked, and answers you can give</summary><div class="rv">
+        <p>The exact questions vary. Answer in full sentences; the quality of the email depends on it.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Likely question</th><th>A good answer for this exercise</th></tr></thead>
+          <tbody>
+            <tr><td>By when do you need a reply?</td><td>By 4 p.m. today, 11 January, so the build team still has two working days.</td></tr>
+            <tr><td>What fallback would you accept if the six 32 GB devices cannot arrive in time?</td><td>Six temporary loan devices delivered with the 12 on 12 January, replaced later. Or a confirmed delivery date for the six that still meets our build window.</td></tr>
+            <tr><td>Should anyone else be copied, or should we go above Arjun?</td><td>Copy my manager. Do not go over Arjun's head yet; ask him to name an owner.</td></tr>
+            <tr><td>Do you want to mention consequences or the contract?</td><td>No penalties or contract language. Only the impact: the onboarding group would be six devices short.</td></tr>
+          </tbody>
+        </table></div>
+      </div></details>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output, then score both</h3>
+      <details class="reveal expected"><summary>Expected email and scoring sheet</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 230" role="img" aria-label="Anatomy of a good escalation email: a subject naming the issue, facts from the thread, the impact, three numbered requests, one deadline and a closing that protects the relationship"><defs><marker id="l2-e2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+    <rect class="ill-paper" x="190" y="8" width="300" height="214" rx="10"/>
+    <rect class="b-soft" x="190" y="8" width="300" height="30" rx="10"/><text x="204" y="28" class="t-mono" font-size="10.5">Subject: Escalation · six laptops · Q-1048</text>
+    <path class="ill-line" d="M206 54h250M206 66h200"/>
+    <path class="ill-line" d="M206 88h240M206 100h160"/>
+    <rect class="b-accent" x="202" y="114" width="276" height="56" rx="6"/>
+    <text x="212" y="132" font-size="11" font-weight="700">1</text><path class="ill-line-accent" d="M226 128h200"/>
+    <text x="212" y="148" font-size="11" font-weight="700">2</text><path class="ill-line-accent" d="M226 144h230"/>
+    <text x="212" y="164" font-size="11" font-weight="700">3</text><path class="ill-line-accent" d="M226 160h150"/>
+    <rect class="b-amber" x="202" y="178" width="140" height="18" rx="4"/><text x="210" y="191" font-size="10.5" font-weight="600">by 4 p.m. today</text>
+    <path class="ill-line" d="M206 210h210"/>
+    <path class="ln" d="M186 23 H150" marker-end="url(#l2-e2a)"/><text x="8" y="20" font-size="12" font-weight="600">Names the issue</text><text x="8" y="36" font-size="12" class="t-muted">and the quote</text>
+    <path class="ln" d="M186 60 H150" marker-end="url(#l2-e2a)"/><text x="8" y="60" font-size="12" font-weight="600">Facts from the</text><text x="8" y="76" font-size="12" class="t-muted">thread only</text>
+    <path class="ln" d="M186 94 H150" marker-end="url(#l2-e2a)"/><text x="8" y="96" font-size="12" font-weight="600">Impact, not threats</text>
+    <path class="ln" d="M482 142 H530" marker-end="url(#l2-e2a)"/><text x="536" y="136" font-size="12" font-weight="600">One numbered request</text><text x="536" y="152" font-size="12" class="t-muted">three parts, one list</text>
+    <path class="ln" d="M346 187 H530" marker-end="url(#l2-e2a)"/><text x="536" y="184" font-size="12" font-weight="600">One deadline</text>
+    <path class="ln" d="M420 210 H530" marker-end="url(#l2-e2a)"/><text x="536" y="214" font-size="12" font-weight="600">Keeps the relationship</text>
+  </svg></div>
+        <div class="sample"><span class="sample-label">Expected email (about 140 words)</span>
+          <p><strong>Subject:</strong> Escalation: six outstanding laptops for 15 January onboarding (Q-1048)</p>
+          <p>Hi Arjun,</p>
+          <p>Thank you for confirming the 12 standard devices for Friday 12 January. Three points are still open, and the call promised on 10 January did not take place.</p>
+          <p>Our onboarding starts on 15 January and our IT team needs two working days to build the machines. With 12 devices, the group is six short.</p>
+          <p>Please confirm by 4 p.m. today:</p>
+          <ol>
+            <li>The exact arrival time for the 12 devices on 12 January.</li>
+            <li>Whether six loan devices can arrive with them, or a confirmed delivery date for the six 32 GB devices that fits our build window.</li>
+            <li>A named owner for this escalation whom I can contact directly.</li>
+          </ol>
+          <p>We value working with Northstar and want to resolve this together.</p>
+          <p>Kind regards,<br>Nisha</p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>A good answer</h4><ul>
+            <li>Under 180 words, one numbered request, one deadline.</li>
+            <li>Every fact traces to the thread or your interview answers.</li>
+            <li>Firm about the missed call, respectful about the relationship.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>Penalties, “breach”, or threats to change vendor.</li>
+            <li>Invented delivery dates or claims about lost revenue.</li>
+            <li>Several asks spread through the email with no deadline.</li>
+          </ul></div>
+        </div>
+        <h4>Score both emails: 0 = no, 1 = partly, 2 = yes</h4>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Check</th><th class="c">Baseline</th><th class="c">CRIT</th></tr></thead>
+          <tbody>
+            <tr><td>Uses the source facts accurately</td><td class="c">0 · 1 · 2</td><td class="c">0 · 1 · 2</td></tr>
+            <tr><td>Makes one clear request with a deadline</td><td class="c">0 · 1 · 2</td><td class="c">0 · 1 · 2</td></tr>
+            <tr><td>No invented date, threat or promise</td><td class="c">0 · 1 · 2</td><td class="c">0 · 1 · 2</td></tr>
+            <tr><td>Tone fits a relationship you want to keep</td><td class="c">0 · 1 · 2</td><td class="c">0 · 1 · 2</td></tr>
+            <tr><td>Could be sent with light editing</td><td class="c">0 · 1 · 2</td><td class="c">0 · 1 · 2</td></tr>
+          </tbody>
+        </table></div>
+        <p class="muted">Typical result: the baseline scores 2–4 out of 10, the CRIT version 8–10. Write in your practice log what the interview questions brought out that you had not written down.</p>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 2.3 ===================== -->
+<section class="ex" id="ex-2-3">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.3 · CO-STAR</span>
+    <h2>A change announcement that lands with a worried audience</h2>
+    <p class="muted">Write an announcement for staff who expect a new system to slow them down, without sounding like an advert.</p>
+    <div class="hero-meta"><span class="chip">change-announcement-brief.txt</span><span class="chip">CO-STAR</span><span class="chip">Module 02.6</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="A change brief and a CO-STAR prompt go to the assistant, which writes one email, summary first, for 85 worried colleagues"><defs><marker id="l2-s3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(40,28) scale(1)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="67" y="138" text-anchor="middle" class="t-muted" font-size="12">change brief</text><rect class="b-teal" x="162" y="24" width="110" height="84" rx="10"/><text x="217" y="50" text-anchor="middle" class="t-head t-teal" font-size="16">CO-STAR</text><text x="217" y="70" text-anchor="middle" class="t-mono t-muted" font-size="10.5">C O S T A R</text><text x="217" y="92" text-anchor="middle" class="t-muted" font-size="11">tone: reassuring</text><text x="217" y="138" text-anchor="middle" class="t-muted" font-size="12">your brief</text><g transform="translate(330,30) scale(1)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="362" y="138" text-anchor="middle" class="t-muted" font-size="12">the assistant</text><rect class="ill-paper" x="450" y="20" width="104" height="90" rx="8"/><rect class="b-teal" x="460" y="30" width="84" height="26" rx="4"/><text x="502" y="47" text-anchor="middle" class="t-mono t-teal" font-size="9.5">IN SHORT</text><path class="ill-line" d="M462 70h80M462 84h64M462 98h76"/><text x="502" y="138" text-anchor="middle" class="t-muted" font-size="12">summary first</text><g transform="translate(588,44) scale(0.62)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><g transform="translate(624,36) scale(0.62)"><circle class="b-teal" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-teal" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><g transform="translate(660,44) scale(0.62)"><circle class="b-blue" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-blue" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="652" y="138" text-anchor="middle" class="t-muted" font-size="12">85 colleagues</text><path class="ln" d="M98 64 H156" marker-end="url(#l2-s3a)"/><path class="ln" d="M272 64 H326" marker-end="url(#l2-s3a)"/><path class="ln" d="M396 64 H444" marker-end="url(#l2-s3a)"/><path class="ln" d="M554 64 H586" marker-end="url(#l2-s3a)"/></svg></div>
+      <p>Purchase requests are moving from email to a portal called ProcureFlow. You have the facts in a brief. The 85 people affected worry that approvals will take longer. You need one email that tells them what changes, what does not, and what to do before go-live.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>change-announcement-brief.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/change-announcement-brief.txt" download>Download</a></div>
+<pre id="doc-change" data-doc-label="BRIEF:">CHANGE ANNOUNCEMENT BRIEF (fictional)
+
+Change: All purchase requests will move from email to the ProcureFlow portal.
+Go-live: Monday, 9 March.
+Audience: 85 employees who raise 1–5 requests a month. Many worry approvals will take longer.
+Why: Email requests are often incomplete and difficult to audit.
+What changes: New requests start in the portal; required fields; live status view.
+What does not change: Approval limits, approvers, purchasing policy, emergency process.
+Support: Drop-in sessions on 4 and 6 March; quick guide on intranet; questions to procurement-help@example.test.
+Tone: Practical and reassuring, not promotional.
+Required response: Email under 200 words, three-line summary first, clear action before go-live.</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant">
+          <button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button>
+        </div>
+        <div role="tabpanel"><ol><li>Open a new chat.</li><li>Press <strong>Copy prompt + document</strong>, paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Attach the downloaded brief to a new chat.</li><li>Copy the prompt, change “the brief below” to “the attached brief”, and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Open Outlook, start a new email and open Copilot (Draft with Copilot), or use Copilot Chat.</li><li>Reference the brief with <kbd>/</kbd> or paste its text, then paste the prompt.</li></ol></div>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · CO-STAR</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-change">Copy prompt + document</button></span></div>
+<pre><b>Context:</b> From Monday 9 March, all purchase requests move from email to the ProcureFlow portal. The full brief is below; use only the facts in it.
+<b>Objective:</b> An announcement that tells people what changes for them, what does not, and what to do before go-live.
+<b>Style:</b> Practical, short sentences, no jargon.
+<b>Tone:</b> Direct and reassuring, not promotional. Do not promise that anything will be faster.
+<b>Audience:</b> 85 employees who raise one to five requests a month. Many worry that approvals will take longer.
+<b>Response:</b> An email under 200 words, with a subject line and a three-line summary at the top, a clear action before 9 March, and the support contact.</pre></div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected email and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 222" role="img" aria-label="Layout of a good announcement: a three-line summary first, what changes and what does not change side by side with equal weight, one action with a date, and the support contact"><defs><marker id="l2-e3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+    <rect class="ill-paper" x="190" y="8" width="300" height="206" rx="10"/>
+    <rect class="b-teal" x="204" y="20" width="272" height="56" rx="6"/><text x="214" y="36" class="t-mono t-teal" font-size="10">IN SHORT</text><path class="ill-line" d="M214 48h220M214 58h190M214 68h240" opacity=".8"/>
+    <rect class="b-surface" x="204" y="86" width="130" height="64" rx="6"/><text x="214" y="102" class="t-mono" font-size="9.5">WHAT CHANGES</text><path class="ill-line" d="M214 116h100M214 128h80M214 140h96"/>
+    <rect class="b-surface" x="346" y="86" width="130" height="64" rx="6"/><text x="356" y="102" class="t-mono" font-size="9.5">WHAT DOES NOT</text><path class="ill-line" d="M356 116h100M356 128h80M356 140h96"/>
+    <rect class="b-amber" x="204" y="160" width="272" height="22" rx="5"/><text x="214" y="175" font-size="10.5" font-weight="600">Before 9 March: drop-in on 4 or 6 March</text>
+    <text x="214" y="204" class="t-mono t-muted" font-size="10">procurement-help@example.test</text>
+    <path class="ln" d="M186 48 H150" marker-end="url(#l2-e3a)"/><text x="8" y="44" font-size="12" font-weight="600">Summary first</text><text x="8" y="60" font-size="12" class="t-muted">three lines</text>
+    <path class="ln" d="M480 118 H530" marker-end="url(#l2-e3a)"/><text x="536" y="112" font-size="12" font-weight="600">Equal weight</text><text x="536" y="128" font-size="12" class="t-muted">is what reassures</text>
+    <path class="ln" d="M480 171 H530" marker-end="url(#l2-e3a)"/><text x="536" y="168" font-size="12" font-weight="600">One action, one date</text>
+    <path class="ln" d="M186 200 H150" marker-end="url(#l2-e3a)"/><text x="8" y="196" font-size="12" font-weight="600">Support contact</text>
+  </svg></div>
+        <div class="sample"><span class="sample-label">Expected email (about 170 words)</span>
+          <p><strong>Subject:</strong> From 9 March, purchase requests move to ProcureFlow</p>
+          <p><strong>In short</strong><br>
+          • From Monday 9 March, new purchase requests start in the ProcureFlow portal, not by email.<br>
+          • Approval limits, approvers and purchasing policy stay exactly the same.<br>
+          • Before then, join a drop-in session on 4 or 6 March, or read the quick guide on the intranet.</p>
+          <p><strong>Why we are changing</strong><br>Email requests are often incomplete and hard to audit.</p>
+          <p><strong>What changes</strong><br>New requests start in the portal. Required fields make sure nothing is missed, and a live status view shows where your request is.</p>
+          <p><strong>What does not change</strong><br>Approval limits, approvers, the purchasing policy and the emergency process.</p>
+          <p><strong>What to do before 9 March</strong><br>Attend one drop-in session (4 or 6 March) or read the quick guide on the intranet.</p>
+          <p>Questions: <strong>procurement-help@example.test</strong></p>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>A good answer</h4><ul>
+            <li>Summary first; under 200 words.</li>
+            <li>“What does not change” is as visible as “what changes”: that is what reassures.</li>
+            <li>One clear action with a date before go-live.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>“Faster approvals” or “seamless”: not in the brief, and exactly what worried readers will doubt.</li>
+            <li>Invented session times, rooms or a portal link.</li>
+            <li>Exclamation marks and launch language.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 2.4 ===================== -->
+<section class="ex" id="ex-2-4">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.4 · Microsoft's four parts</span>
+    <h2>From an email thread to an action list</h2>
+    <p class="muted">Brief your manager on the laptop situation: a short summary and every open action, grounded in the thread.</p>
+    <div class="hero-meta"><span class="chip">vendor-email-thread.txt</span><span class="chip">Goal · Context · Source · Expectations</span><span class="chip">Module 02.7</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="The vendor thread, named in the Source line of a Microsoft four-part prompt, goes to the assistant, which returns a five-line summary and an action table for your manager"><defs><marker id="l2-s4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(38,42)"><rect class="ill-paper" x="0" y="0" width="62" height="42" rx="5"/><path class="ln" d="M0 3 L31 23.1 L62 3"/></g><text x="69" y="138" text-anchor="middle" class="t-muted" font-size="12">the thread</text><rect class="ill-paper" x="162" y="20" width="114" height="90" rx="8"/><text x="174" y="40" class="t-mono" font-size="10.5">Goal</text><text x="174" y="58" class="t-mono" font-size="10.5">Context</text><rect class="b-blue" x="168" y="64" width="102" height="20" rx="4"/><text x="174" y="78" class="t-mono t-blue" font-size="10.5">Source ←</text><text x="174" y="100" class="t-mono" font-size="10.5">Expectations</text><text x="219" y="138" text-anchor="middle" class="t-muted" font-size="12">four parts</text><g transform="translate(330,30) scale(1)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="362" y="138" text-anchor="middle" class="t-muted" font-size="12">the assistant</text><rect class="ill-paper" x="450" y="18" width="110" height="94" rx="8"/><path class="ill-line" d="M462 32h82M462 42h70M462 52h82M462 62h60M462 72h76"/><rect class="b-soft" x="462" y="80" width="86" height="24" rx="2"/><path class="ln" d="M462 92h86M510 80v24"/><text x="505" y="138" text-anchor="middle" class="t-muted" font-size="12">summary + table</text><g transform="translate(626,34) scale(0.9)"><circle class="b-blue" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-blue" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g><text x="652" y="138" text-anchor="middle" class="t-muted" font-size="12">your manager</text><path class="ln" d="M100 64 H156" marker-end="url(#l2-s4a)"/><path class="ln" d="M276 64 H326" marker-end="url(#l2-s4a)"/><path class="ln" d="M396 64 H444" marker-end="url(#l2-s4a)"/><path class="ln" d="M560 64 H620" marker-end="url(#l2-s4a)"/></svg></div>
+      <p>Your manager asks where things stand with Northstar Devices before a meeting. You want a summary they can read in a minute, plus a table of open actions that shows who owes what and by when, without guessing where the thread is silent.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <p>Use the same vendor thread as Exercise 2.2. <a class="btn small" href="#ex-2-2">Show the thread in 2.2</a> <a class="btn small" href="../practice-files/vendor-email-thread.txt" download>Download</a></p>
+      <p class="muted">The <strong>Copy prompt + document</strong> button below attaches the same thread automatically.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant">
+          <button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button>
+        </div>
+        <div role="tabpanel"><ol><li>Open a new chat.</li><li>Press <strong>Copy prompt + document</strong>, paste and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Attach the downloaded thread to a new chat.</li><li>Copy the prompt, change the Source line to “the attached email thread”, and send.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>This is where Copilot shines: with the paid licence, the Source line can name a real thread in your mailbox (“the thread with Northstar Devices titled …”).</li><li>For practice, reference the saved file with <kbd>/</kbd> and paste the prompt.</li></ol></div>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · Microsoft's four parts</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-vendor">Copy prompt + document</button></span></div>
+<pre><b>Goal:</b> Summarise the email thread and list every open action.
+<b>Context:</b> The thread is between our Workplace Operations team and Northstar Devices about laptops for January onboarding. I am briefing my manager before a meeting.
+<b>Source:</b> The email thread below.
+<b>Expectations:</b> Five lines of summary, then a table of every action with: action | owner | due date | supporting words from the thread. Where something is not stated, write "not stated"; do not guess.</pre></div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected summary and action table</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 210" role="img" aria-label="Shape of the answer: five numbered summary lines, then an action table where three due dates are today and three are not stated, each row with supporting words"><defs><marker id="l2-e4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+    <rect class="ill-paper" x="150" y="8" width="380" height="196" rx="10"/>
+    <text x="164" y="32" font-size="10" font-weight="700">1</text><path class="ill-line" d="M178 28h300"/><text x="164" y="47" font-size="10" font-weight="700">2</text><path class="ill-line" d="M178 43h260"/><text x="164" y="62" font-size="10" font-weight="700">3</text><path class="ill-line" d="M178 58h280"/><text x="164" y="77" font-size="10" font-weight="700">4</text><path class="ill-line" d="M178 73h240"/><text x="164" y="92" font-size="10" font-weight="700">5</text><path class="ill-line" d="M178 88h290"/>
+    <rect class="b-soft" x="164" y="110" width="352" height="84" rx="3"/>
+    <path class="ln" d="M164 122h352M164 134h352M164 146h352M164 158h352M164 170h352M164 182h352M300 110v84M380 110v84"/>
+    <text x="170" y="119" font-size="9" class="t-muted">action</text><text x="306" y="119" font-size="9" class="t-muted">due</text><text x="386" y="119" font-size="9" class="t-muted">supporting words</text>
+    <text x="306" y="131" font-size="9">today</text><text x="306" y="143" font-size="9">today</text><text x="306" y="155" font-size="9">today</text>
+    <rect class="b-amber" x="302" y="159" width="54" height="10" rx="2"/><text x="306" y="167" font-size="8.5">not stated</text><rect class="b-amber" x="302" y="171" width="54" height="10" rx="2"/><text x="306" y="179" font-size="8.5">not stated</text><rect class="b-amber" x="302" y="183" width="54" height="10" rx="2"/><text x="306" y="191" font-size="8.5">not stated</text>
+    <text x="386" y="131" font-size="9" class="t-muted">“…”</text><text x="386" y="143" font-size="9" class="t-muted">“…”</text><text x="386" y="155" font-size="9" class="t-muted">“…”</text><text x="386" y="167" font-size="9" class="t-muted">“…”</text><text x="386" y="179" font-size="9" class="t-muted">“…”</text><text x="386" y="191" font-size="9" class="t-muted">“…”</text>
+    <path class="ln" d="M146 60 H110" marker-end="url(#l2-e4a)"/><text x="8" y="56" font-size="12" font-weight="600">Five lines</text><text x="8" y="72" font-size="12" class="t-muted">a minute to read</text>
+    <path class="ln" d="M534 128 H568" marker-end="url(#l2-e4a)"/><text x="574" y="124" font-size="12" font-weight="600">Dated where</text><text x="574" y="140" font-size="12" class="t-muted">the thread dates it</text>
+    <path class="ln" d="M534 164 H568" marker-end="url(#l2-e4a)"/><text x="574" y="166" font-size="12" font-weight="600">“not stated”</text><text x="574" y="182" font-size="12" class="t-muted">where it is silent</text>
+    <path class="ln" d="M146 160 H110" marker-end="url(#l2-e4a)"/><text x="8" y="156" font-size="12" font-weight="600">Every row</text><text x="8" y="172" font-size="12" class="t-muted">traceable</text>
+  </svg></div>
+        <div class="sample"><span class="sample-label">Expected summary</span>
+          <ol>
+            <li>We requested 18 laptops (quote Q-1048) by 12 January for onboarding on 15 January; six need 32 GB RAM.</li>
+            <li>Northstar can deliver 12 devices on 12 January (Friday), still on track as of 10 January.</li>
+            <li>The six 32 GB devices are held at the distributor; no delivery date is confirmed.</li>
+            <li>We asked for six temporary loan devices; Arjun has asked his service manager, with no answer yet.</li>
+            <li>A promised call did not happen; on 11 January we asked for three confirmations the same day.</li>
+          </ol>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Action</th><th>Owner</th><th>Due</th><th>Supporting words</th></tr></thead>
+            <tbody>
+              <tr><td>Confirm exact arrival time for the 12 devices</td><td>Arjun (Northstar)</td><td>11 January (“today”)</td><td>“Please confirm today: (1) exact arrival time…”</td></tr>
+              <tr><td>Confirm whether six loan devices are available</td><td>Arjun (Northstar)</td><td>11 January (“today”)</td><td>“(2) whether six loan devices are available”</td></tr>
+              <tr><td>Name an owner for the escalation</td><td>Arjun (Northstar)</td><td>11 January (“today”)</td><td>“(3) your named owner for this escalation”</td></tr>
+              <tr><td>Give a delivery date for the six 32 GB devices</td><td>Arjun (Northstar)</td><td>not stated</td><td>“I cannot yet confirm their delivery date.”</td></tr>
+              <tr><td>Call Nisha with an update</td><td>Arjun (Northstar)</td><td>not stated (promised call did not happen)</td><td>“I will call you when I know more.”</td></tr>
+              <tr><td>Label each box with its asset tag</td><td>Northstar</td><td>not stated (with delivery)</td><td>“Please label each box with the asset tag…”</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>A good answer</h4><ul>
+            <li>Every row has supporting words you can find in the thread.</li>
+            <li>Missing dates say “not stated”.</li>
+            <li>The original 3 p.m. deadline on 10 January may appear as already missed: that is correct.</li>
+          </ul></div>
+          <div class="bad"><h4>Watch for</h4><ul>
+            <li>A delivery date for the 32 GB devices.</li>
+            <li>“Loan devices agreed”.</li>
+            <li>Actions assigned to the service manager by name or date.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 2.5 ===================== -->
+<section class="ex" id="ex-2-5">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.5 · Choosing</span>
+    <h2>Pick the framework</h2>
+    <p class="muted">Six everyday tasks. Choose the lightest framework that covers the stakes. A different answer can be right if you can say why and you add the missing ingredient.</p>
+    <div class="hero-meta"><span class="chip">No file</span><span class="chip">Module 02.4</span></div>
+  </div>
+  <div class="ex-body">
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Six task cards, each to be dropped into one of four framework bins: RTF, CO-STAR, Microsoft four parts or CRIT"><defs><marker id="l2-s5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g font-size="11.5"><rect class="ill-paper" x="14" y="22" width="170" height="62" rx="8"/><rect class="ill-paper" x="22" y="30" width="170" height="62" rx="8"/><rect class="ill-paper" x="30" y="38" width="170" height="62" rx="8"/><text x="44" y="70" font-size="12.5" font-weight="600">Which framework?</text><text x="44" y="88" class="t-muted" font-size="11.5">six everyday tasks</text></g><path class="ln-dash" d="M206 70 H246" marker-end="url(#l2-s5a)"/><path class="b-amber" d="M254 40 h104 l-10 70 h-84 z"/><text x="306" y="70" text-anchor="middle" class="t-head t-amber" font-size="15">RTF</text><text x="306" y="92" text-anchor="middle" class="t-muted" font-size="11">quick</text><path class="b-teal" d="M370 40 h104 l-10 70 h-84 z"/><text x="422" y="70" text-anchor="middle" class="t-head t-teal" font-size="15">CO-STAR</text><text x="422" y="92" text-anchor="middle" class="t-muted" font-size="11">for a reader</text><path class="b-blue" d="M486 40 h104 l-10 70 h-84 z"/><text x="538" y="70" text-anchor="middle" class="t-head t-blue" font-size="15">Microsoft</text><text x="538" y="92" text-anchor="middle" class="t-muted" font-size="11">from a source</text><path class="b-accent" d="M602 40 h104 l-10 70 h-84 z"/><text x="654" y="70" text-anchor="middle" class="t-head t-accent" font-size="15">CRIT</text><text x="654" y="92" text-anchor="middle" class="t-muted" font-size="11">it matters</text><text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12">Pick the lightest framework that still covers the stakes.</text></svg></div>
+    <div class="quiz">
+      <p class="q">1. Turn rough notes into short minutes.</p>
+      <button class="quiz-option" data-correct="true" data-why="Routine and quick. Add “not stated” for missing details.">RTF</button>
+      <button class="quiz-option" data-correct="false" data-why="Too heavy for a routine restructuring task.">CRIT</button>
+      <button class="quiz-option" data-correct="false" data-why="Minutes are not mainly about tone and audience.">CO-STAR</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">2. Announce a process change to worried staff.</p>
+      <button class="quiz-option" data-correct="false" data-why="RTF has no place for audience and tone.">RTF</button>
+      <button class="quiz-option" data-correct="true" data-why="Written for a reader with a concern: audience, tone and response shape decide whether it lands.">CO-STAR</button>
+      <button class="quiz-option" data-correct="false" data-why="The source is simple; the challenge is the audience.">Microsoft's four parts</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">3. Summarise a named Outlook thread or an attached policy.</p>
+      <button class="quiz-option" data-correct="true" data-why="The answer must come from a specific source, so name it.">Microsoft's four parts</button>
+      <button class="quiz-option" data-correct="false" data-why="Possible, but the key ingredient here is the source line.">RTF</button>
+      <button class="quiz-option" data-correct="false" data-why="Nothing here needs an interview.">CRIT</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">4. Escalate a vendor failure, or prepare a decision memo.</p>
+      <button class="quiz-option" data-correct="false" data-why="Tone matters, but most of the important detail is in your head; let it ask.">CO-STAR</button>
+      <button class="quiz-option" data-correct="true" data-why="It goes to an external party or drives a decision. The interview surfaces what you know but did not write.">CRIT</button>
+      <button class="quiz-option" data-correct="false" data-why="Too light for the stakes.">RTF</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">5. A formula for a spreadsheet whose columns you can list.</p>
+      <button class="quiz-option" data-correct="true" data-why="Quick and well defined. Role: Excel specialist; Task: what you want to find; Format: formula, explanation, how to check it.">RTF</button>
+      <button class="quiz-option" data-correct="false" data-why="Only needed if you are unsure what you want to calculate.">CRIT</button>
+      <button class="quiz-option" data-correct="false" data-why="No reader to write for.">CO-STAR</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">6. A reply to a customer, with strict tone and a clear limit on what you can offer.</p>
+      <button class="quiz-option" data-correct="false" data-why="Missing audience and tone.">RTF</button>
+      <button class="quiz-option" data-correct="true" data-why="Tone, audience and response shape carry the risk. State what you can and cannot offer in the context.">CO-STAR</button>
+      <button class="quiz-option" data-correct="false" data-why="Use it if the customer history sits in your mailbox, but the main risk is how it lands.">Microsoft's four parts</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2.6 ===================== -->
+<section class="ex" id="ex-2-6">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 2.6 · Your own work</span>
+    <h2>Make over a prompt of your own</h2>
+    <p class="muted">Take one of the tasks you brought, or your Lab 01 attempt, and turn it into a brief you will reuse.</p>
+    <div class="hero-meta"><span class="chip">Your own task</span><span class="chip">Any framework</span><span class="chip">Safe-use checklist applies</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Your vague prompt, run through a framework, becomes a reusable template with brackets, saved to your prompt library"><defs><marker id="l2-s6a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(14,34) scale(0.9)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><rect class="ill-bubble" x="70" y="26" width="150" height="54" rx="10"/><text x="82" y="48" font-size="11.5">“Summarise these</text><text x="82" y="66" font-size="11.5">emails for my boss.”</text><text x="118" y="138" text-anchor="middle" class="t-muted" font-size="12">your vague version</text><rect class="b-accent" x="262" y="30" width="110" height="66" rx="10"/><text x="317" y="58" text-anchor="middle" class="t-head t-accent" font-size="15">framework</text><text x="317" y="80" text-anchor="middle" class="t-muted" font-size="11">pick one of four</text><text x="317" y="138" text-anchor="middle" class="t-muted" font-size="12">rebuild it</text><rect class="ill-paper" x="414" y="20" width="130" height="90" rx="8"/><path class="ill-line" d="M426 38h60"/><rect class="b-amber" x="490" y="31" width="44" height="14" rx="3"/><path class="ill-line" d="M426 60h40"/><rect class="b-amber" x="470" y="53" width="64" height="14" rx="3"/><path class="ill-line" d="M426 82h106M426 98h70"/><text x="479" y="138" text-anchor="middle" class="t-muted" font-size="12">template with [BRACKETS]</text><rect class="b-soft" x="590" y="96" width="120" height="8" rx="2"/><rect class="b-accent" x="598" y="44" width="14" height="52" rx="2"/><rect class="b-teal" x="616" y="50" width="14" height="46" rx="2"/><rect class="b-amber" x="634" y="44" width="14" height="52" rx="2"/><rect class="b-rose" x="652" y="50" width="14" height="46" rx="2"/><rect class="b-blue" x="670" y="44" width="14" height="52" rx="2"/><rect class="solid-green" x="688" y="40" width="14" height="56" rx="2"/><text x="650" y="138" text-anchor="middle" class="t-muted" font-size="12">your library</text><path class="ln" d="M220 64 H256" marker-end="url(#l2-s6a)"/><path class="ln" d="M372 64 H408" marker-end="url(#l2-s6a)"/><path class="ln" d="M544 64 H584" marker-end="url(#l2-s6a)"/></svg></div>
+      <p>Write down the vague version you would normally type for one of your real tasks. Remove anything confidential first (<a href="../modules/01-foundations.html#safe-checklist">safe-use checklist</a>).</p>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <p>Your own material: an email, notes, a draft or a table. If policy is unclear, use one of the <a href="../practice-files.html">fictional practice files</a> instead.</p>
+    </div></div>
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Choose and fill a framework</h3>
+      <ol class="steps">
+        <li>Run the four questions in <a href="../modules/02-prompt-anatomy.html#choose">Figure 2.6</a> (the four-question flowchart) and pick a framework.</li>
+        <li>Write each part. Put anything that changes between uses in <code>[BRACKETS]</code>.</li>
+        <li>Add a source boundary and a way out: “use only…; write ‘not stated’ where…”.</li>
+        <li>Say what done looks like: length, structure, what to avoid.</li>
+      </ol>
+    </div></div>
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Optional: let the assistant improve your prompt</h3>
+      <p><strong>First, try the worked example</strong> so you can see what the improver does. It uses a vague prompt someone in Workplace Operations typed for the laptop thread. Everything it needs is on this page.</p>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H8l-4 4z"/></svg>A vague prompt, ready for a makeover</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="l2-vague" data-doc-label="MY PROMPT:">Summarise these emails for my boss and say what's happening.</pre>
+      </div>
+      <div class="prompt"><div class="prompt-bar"><span>Worked example · prompt improver (CRIT)</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="l2-vague,doc-vendor">Copy prompt + sample</button></span></div>
+<pre><b>Context:</b> Below is a prompt I use to summarise vendor email threads in Workplace Operations. The results are usually too long, mix facts with guesses, and invent delivery dates. The output goes to my manager, who reads it on a phone before meetings. The email thread I use it on is included after my prompt.
+<b>Role:</b> Act as an expert in briefing AI assistants for business work.
+<b>Interview:</b> Ask me up to three questions, one at a time, about what a good result looks like.
+<b>Task:</b> Then rewrite my prompt using Microsoft's four parts. Put anything that changes between uses in [BRACKETS], include a line telling the assistant to write "not stated" instead of guessing, and explain each change in one line.</pre></div>
+      <p><strong>Then do the same for your own prompt.</strong> In the template below, replace each bracket with your own details, and paste your own prompt on the line after <code>MY PROMPT:</code>.</p>
+      <div class="prompt"><div class="prompt-bar"><span>Template · for your own prompt</span><span class="pb-actions"><button class="copy-btn" type="button">Copy template</button></span></div>
+<pre><b>Context:</b> Below is a prompt I use for <span class="ph">[TASK]</span> in <span class="ph">[FUNCTION]</span>. The results are usually <span class="ph">[WHAT IS WRONG WITH THEM]</span>. The output goes to <span class="ph">[AUDIENCE]</span>.
+<b>Role:</b> Act as an expert in briefing AI assistants for business work.
+<b>Interview:</b> Ask me up to three questions, one at a time, about what a good result looks like.
+<b>Task:</b> Then rewrite my prompt using <span class="ph">[RTF / CO-STAR / Microsoft's four parts / CRIT]</span>. Put anything that changes between uses in [BRACKETS], include a line telling the assistant to write "not stated" instead of guessing, and explain each change in one line.
+
+MY PROMPT:</pre></div>
+    </div></div>
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Check your makeover</h3>
+      <details class="reveal expected"><summary>Expected makeover of the worked example</summary><div class="rv">
+        <p>After you answer its questions (for example: “five lines, then an actions table”, “my manager reads it on a phone”, “flag anything not confirmed”), the improver returns something close to this:</p>
+        <div class="sample"><span class="sample-label">Expected rewritten prompt</span>
+<pre style="white-space:pre-wrap;margin:0;font:13px/1.6 var(--font-mono)">Goal: Summarise the email thread with [VENDOR] about [TOPIC] and list every open action.
+Context: I am briefing [MANAGER'S ROLE], who reads this on a phone before meetings.
+Source: The email thread below (in Copilot: the thread titled "[SUBJECT LINE]").
+Expectations: No more than five short lines, then a table: action | owner | due date | supporting words from the thread. Separate what is confirmed from what is only expected. Where the thread does not give a date, owner or answer, write "not stated". Do not guess.</pre>
+        </div>
+        <div class="look-for">
+          <div class="good"><h4>What the improver changed</h4><ul>
+            <li>A framework that fits: the answer must come from a named source.</li>
+            <li>The reader and the reading situation (a phone) set the length.</li>
+            <li>“Not stated” stops the invented delivery dates.</li>
+            <li>Brackets make it reusable for any vendor.</li>
+          </ul></div>
+          <div class="bad"><h4>Push back if it</h4><ul>
+            <li>Adds a long role (“world-class analyst…”) instead of real context.</li>
+            <li>Asks for several outputs at once.</li>
+            <li>Drops the source line.</li>
+          </ul></div>
+        </div>
+      </div></details>
+      <details class="reveal expected"><summary>What a finished, reusable prompt has</summary><div class="rv">
+        <ul class="checklist">
+          <li><label><input type="checkbox" class="persist-check">It uses the lightest framework that covers the stakes.</label></li>
+          <li><label><input type="checkbox" class="persist-check">A colleague could fill the [BRACKETS] without asking what I meant.</label></li>
+          <li><label><input type="checkbox" class="persist-check">It names the source and says “not stated” instead of guessing.</label></li>
+          <li><label><input type="checkbox" class="persist-check">It says what done looks like: length, structure, what to avoid.</label></li>
+          <li><label><input type="checkbox" class="persist-check">The result is visibly better than my vague version.</label></li>
+        </ul>
+        <p>Save it in your practice log with one line on when to use it. In Lab 04 it goes into your prompt library.</p>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<section id="wrap">
+  <h2>Before you move on</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" class="persist-check">I compared my RTF minutes with my Lab 01 baseline.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I let an assistant interview me and noted what the questions brought out.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I can choose between RTF, CO-STAR, Microsoft's four parts and CRIT, and say why.</label></li>
+    <li><label><input type="checkbox" class="persist-check">I wrote which framework suits each of the tasks I brought.</label></li>
+  </ul>
+  <div class="block next">
+    <div><strong>Next:</strong> techniques that improve how the assistant works, and how to check what it produces.</div>
+    <a class="btn primary" href="../modules/03-techniques.html">Read Module 03 →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="lab-01.html"><small>Previous lab</small>← Lab 01 · First Prompts</a>
+  <a class="next" href="lab-03.html"><small>Next lab</small>Lab 03 · Techniques and Verification →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

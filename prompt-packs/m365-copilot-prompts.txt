@@ -1,0 +1,19 @@
+MICROSOFT FOUR-PART PROMPTS
+
+1. THREAD TO ACTIONS
+Goal: Summarise this thread and identify every action.
+Context: I am briefing my manager on [TOPIC].
+Source: The email thread below / referenced thread.
+Expectations: Five-line summary, then action, owner, due date and evidence. Write “not stated” for gaps. Do not guess.
+
+2. WEEKLY STATUS
+Goal: Draft this week’s status report for [PROJECT].
+Context: It goes to [AUDIENCE], who want exceptions and decisions.
+Source: This week’s updates and last week’s report.
+Expectations: RAG with reason, outcomes, milestones, risks/issues with owner, decisions needed and next week. Under 300 words.
+
+3. POLICY ANSWER
+Goal: Answer the employee question below.
+Context: Give practical guidance, not legal advice.
+Source: Only [POLICY FILE].
+Expectations: Direct answer, then the supporting clause. If silent or ambiguous, say so and name the team to contact. Do not use outside knowledge.

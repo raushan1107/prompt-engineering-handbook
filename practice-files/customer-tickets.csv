@@ -1,0 +1,11 @@
+ticket_id,subject,description
+T-101,Charged twice,"My card shows two payments for the same January invoice."
+T-102,Cannot sign in,"The reset link opens but says it has expired."
+T-103,Screen flickers,"The laptop display flashes when I connect the dock."
+T-104,Change company name,"Please update the legal company name shown on future invoices."
+T-105,Export missing,"I cannot find yesterday's CSV export in the reports page."
+T-106,Refund status,"Support approved a refund last week. When will it reach my account?"
+T-107,Keyboard keys,"Three keys stopped working after the laptop update."
+T-108,New user access,"Please add Priya to our workspace with viewer access."
+T-109,Dark mode,"Do you plan to add dark mode?"
+T-110,Tax amount,"Why is the tax on this invoice different from last month?"

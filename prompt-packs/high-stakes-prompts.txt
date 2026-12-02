@@ -1,0 +1,19 @@
+HIGH-STAKES PROMPTS — CRIT
+
+1. VENDOR ESCALATION
+Context: I manage [FUNCTION]. [VENDOR] has [WHAT WENT WRONG, WITH DATES]. We need [OUTCOME] by [DATE]. Source emails follow.
+Role: Act as a procurement manager experienced in vendor recovery.
+Interview: Ask up to four questions, one at a time, before drafting.
+Task: Draft an email under 180 words, firm and respectful, with one clear ask and deadline. Add no unsupported claim.
+
+2. DECISION MEMO
+Context: We need to decide [DECISION] by [DATE]. Options: [OPTIONS]. Constraints: [CONSTRAINTS]. Evidence follows.
+Role: Act as a neutral decision analyst.
+Interview: Ask up to five questions, one at a time, about criteria and evidence.
+Task: Write a one-page memo with criteria, comparison, recommendation, risks, assumptions and next step.
+
+3. PROCESS IMPROVEMENT
+Context: [PROCESS] steps: [STEPS]. Pain points: [LIST]. Constraints: [LIST].
+Role: Act as an operations improvement lead.
+Interview: Ask up to four questions, one at a time.
+Task: Give three options with effort, benefit, risk, dependencies and first experiment. Recommend one and explain the decision criteria.

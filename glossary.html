@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Plain-English definitions of generative AI, LLM, token, context window, hallucination, few-shot, prompt chaining, CRIT, CO-STAR and more, linked to each lesson.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/glossary.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Prompt Engineering Glossary: AI Terms in Plain English · Prompting at Work">
+<meta property="og:description" content="Plain-English definitions of generative AI, LLM, token, context window, hallucination, few-shot, prompt chaining, CRIT, CO-STAR and more, linked to each lesson.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/glossary.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prompt Engineering Glossary: AI Terms in Plain English · Prompting at Work">
+<meta name="twitter:description" content="Plain-English definitions of generative AI, LLM, token, context window, hallucination, few-shot, prompt chaining, CRIT, CO-STAR and more, linked to each lesson.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "DefinedTermSet",
+   "name": "Prompt Engineering Glossary: AI Terms in Plain English",
+   "headline": "Glossary",
+   "description": "Plain-English definitions of generative AI, LLM, token, context window, hallucination, few-shot, prompt chaining, CRIT, CO-STAR and more, linked to each lesson.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "name": "AI assistant (application)",
+     "description": "An application built on top of a large language model, such as ChatGPT, Claude or Microsoft 365 Copilot. It adds the chat window, file upload, web search, access to work data and safety controls. You use the application; the application uses the model.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-ai-assistant-application"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Artificial intelligence (AI)",
+     "description": "Machines doing tasks that usually need human judgement. The broad field that everything else here sits inside.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-artificial-intelligence-ai"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Assumption check",
+     "description": "Asking the assistant to list the assumptions behind its answer and mark those you should verify.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-assumption-check"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Automation bias",
+     "description": "Trusting an answer because it is polished and confident rather than because it has been checked.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-automation-bias"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Bias",
+     "description": "Skewed or stereotyped output inherited from training data, for example in job adverts or how people are described.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-bias"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Capstone",
+     "description": "One real task completed end to end with a suitable framework, checked, and saved as a reusable prompt.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-capstone"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "CO-STAR",
+     "description": "Context, Objective, Style, Tone, Audience, Response. The framework for anything written for someone.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-co-star"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Context window",
+     "description": "How much text the model can consider at once: your prompt, files, earlier chat and its own answer.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-context-window"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Copilot (Microsoft 365 Copilot)",
+     "description": "The licensed assistant that also works over the mail, meetings, chats and files you already have access to.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-copilot-microsoft-365-copilot"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Copilot Chat",
+     "description": "The assistant included with Microsoft 365 work accounts. It sees what you give it and the web, not your wider mailbox.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-copilot-chat"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "CRIT",
+     "description": "Context, Role, Interview, Task. The framework for work that matters, where the assistant asks questions before it writes.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-crit"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Critique pattern",
+     "description": "Asking the assistant to review a draft against criteria and name the biggest problems before rewriting anything.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-critique-pattern"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Enterprise data protection",
+     "description": "The protections that apply to prompts and responses when you use Copilot with a work account, rather than a personal one.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-enterprise-data-protection"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Few-shot prompting",
+     "description": "Giving two to five examples of the output you want so the assistant copies the pattern, labels or style.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-few-shot-prompting"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Framework (prompt framework)",
+     "description": "A checklist for briefing an assistant so that nothing it needs is left out.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-framework-prompt-framework"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Generative AI",
+     "description": "The branch of AI (within machine learning) that builds models which create new content (text, images, audio, code) from patterns learnt in existing content. A field, not a product.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-generative-ai"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Grounding",
+     "description": "Telling the assistant to work only from a named source instead of filling gaps from general patterns.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-grounding"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Hallucination (invented fact)",
+     "description": "A plausible date, number, name, quote or source the assistant produced without any basis in what it was given.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-hallucination-invented-fact"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Human in the loop",
+     "description": "The principle that AI drafts and a person checks and decides. The sender is accountable.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-human-in-the-loop"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Interview step",
+     "description": "The “I” in CRIT: telling the assistant to ask you a set number of questions, one at a time, before producing anything.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-interview-step"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Iteration (follow-up)",
+     "description": "Refining a result through further prompts in the same chat instead of starting again.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-iteration-follow-up"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Large language model (LLM)",
+     "description": "A trained generative AI model that reads and writes language by predicting the next piece of text. The engine inside ChatGPT, Claude and Copilot.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-large-language-model-llm"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Machine learning (ML)",
+     "description": "The branch of AI in which systems learn patterns from data rather than following hand-written rules.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-machine-learning-ml"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Microsoft four parts",
+     "description": "Goal, Context, Source, Expectations. The framework for Copilot and any work where the answer must come from named files or mail.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-microsoft-four-parts"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "“Not stated”",
+     "description": "The way out you give the assistant: write “not stated” when the source is silent, instead of guessing.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-not-stated"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Options before a recommendation",
+     "description": "Asking for several approaches with their trade-offs before asking which one to choose.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-options-before-a-recommendation"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Placeholder",
+     "description": "Text in [SQUARE BRACKETS] in a reusable prompt, to be replaced with your own detail before running it.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-placeholder"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Premortem",
+     "description": "Assuming a plan has already failed and asking for the most likely reasons, so you can prevent them now.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-premortem"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prompt",
+     "description": "Everything you give the assistant for a request: the instruction, the background and any material.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-prompt"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prompt chaining",
+     "description": "Breaking a large task into a sequence of smaller prompts, reviewing each output before the next.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-prompt-chaining"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prompt library",
+     "description": "A saved, shared collection of prompts that worked, each with a line on when to use it.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-prompt-library"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Role",
+     "description": "The expert point of view you ask the assistant to take. It sets viewpoint and tone; it does not make facts correct.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-role"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "RTF",
+     "description": "Role, Task, Format. The framework for quick, routine requests.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-rtf"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Source",
+     "description": "The material the answer must come from: a file, an email thread, data. Supplying it is the strongest defence against invented facts.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-source"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Step-by-step prompting",
+     "description": "Asking the assistant to work through a problem in visible stages, showing its evidence and checks.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-step-by-step-prompting"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Template pattern",
+     "description": "Writing a prompt once with placeholders so it can be reused for the same kind of task.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-template-pattern"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Thirty days of practice",
+     "description": "One real task a week after the modules, closing with a review of what worked.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-thirty-days-of-practice"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Token",
+     "description": "A small chunk of text, roughly three-quarters of a word. Models read, write and are limited in tokens.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-token"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Verification",
+     "description": "Checking numbers, names, dates, quotes, sources, commitments and tone against the original before using AI output.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-verification"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Zero-shot prompting",
+     "description": "Asking directly, with no examples. Fine when the task and format are common and clear.",
+     "url": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html#g-zero-shot-prompting"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Glossary",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/glossary.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Prompt Engineering Glossary: AI Terms in Plain English · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-base="." data-page="glossary">
+<div id="site-header"></div>
+<main id="main">
+<div class="page">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="index.html">Handbook</a> / <a href="index.html#keep">Part III · Keep</a> / Glossary</div>
+  <span class="eyebrow">Keep · Reference</span>
+  <h1>Glossary</h1>
+  <p class="lead">Every term used in the handbook, in one line, with a link to the section that teaches it and to its card on the <a href="concept-map.html">concept map</a>.</p>
+  <hr class="rule">
+</header>
+
+<div class="table-wrap"><table>
+  <thead><tr><th style="width:28%">Term</th><th>Meaning</th><th style="width:18%">Taught in · map</th></tr></thead>
+  <tbody>
+    <tr><td id="g-ai-assistant-application"><strong>AI assistant (application)</strong></td><td>An application built on top of a large language model, such as ChatGPT, Claude or Microsoft 365 Copilot. It adds the chat window, file upload, web search, access to work data and safety controls. You use the application; the application uses the model.</td><td><a href="modules/01-foundations.html#genai">01.2</a> · <a href="concept-map.html#c-assistant">map</a></td></tr>
+    <tr><td id="g-artificial-intelligence-ai"><strong>Artificial intelligence (AI)</strong></td><td>Machines doing tasks that usually need human judgement. The broad field that everything else here sits inside.</td><td><a href="modules/01-foundations.html#genai">01.2</a> · <a href="concept-map.html#c-ai">map</a></td></tr>
+    <tr><td id="g-assumption-check"><strong>Assumption check</strong></td><td>Asking the assistant to list the assumptions behind its answer and mark those you should verify.</td><td><a href="modules/03-techniques.html#working-practices">03</a> · <a href="concept-map.html#c-assumptions">map</a></td></tr>
+    <tr><td id="g-automation-bias"><strong>Automation bias</strong></td><td>Trusting an answer because it is polished and confident rather than because it has been checked.</td><td><a href="modules/01-foundations.html#limits">01.6</a> · <a href="concept-map.html#c-automation-bias">map</a></td></tr>
+    <tr><td id="g-bias"><strong>Bias</strong></td><td>Skewed or stereotyped output inherited from training data, for example in job adverts or how people are described.</td><td><a href="modules/01-foundations.html#limits">01.6</a> · <a href="concept-map.html#c-bias">map</a></td></tr>
+    <tr><td id="g-capstone"><strong>Capstone</strong></td><td>One real task completed end to end with a suitable framework, checked, and saved as a reusable prompt.</td><td><a href="modules/04-ai-in-action.html#capstone">04</a> · <a href="concept-map.html#c-capstone">map</a></td></tr>
+    <tr><td id="g-co-star"><strong>CO-STAR</strong></td><td>Context, Objective, Style, Tone, Audience, Response. The framework for anything written for someone.</td><td><a href="modules/02-prompt-anatomy.html#ingredients">02</a> · <a href="concept-map.html#c-costar">map</a></td></tr>
+    <tr><td id="g-context-window"><strong>Context window</strong></td><td>How much text the model can consider at once: your prompt, files, earlier chat and its own answer.</td><td><a href="modules/01-foundations.html#context">01.4</a> · <a href="concept-map.html#c-context-window">map</a></td></tr>
+    <tr><td id="g-copilot-microsoft-365-copilot"><strong>Copilot (Microsoft 365 Copilot)</strong></td><td>The licensed assistant that also works over the mail, meetings, chats and files you already have access to.</td><td><a href="modules/01-foundations.html#tools">01.5</a> · <a href="concept-map.html#c-copilot">map</a></td></tr>
+    <tr><td id="g-copilot-chat"><strong>Copilot Chat</strong></td><td>The assistant included with Microsoft 365 work accounts. It sees what you give it and the web, not your wider mailbox.</td><td><a href="modules/01-foundations.html#tools">01.5</a> · <a href="concept-map.html#c-copilot-chat">map</a></td></tr>
+    <tr><td id="g-crit"><strong>CRIT</strong></td><td>Context, Role, Interview, Task. The framework for work that matters, where the assistant asks questions before it writes.</td><td><a href="modules/02-prompt-anatomy.html#crit">02</a> · <a href="concept-map.html#c-crit">map</a></td></tr>
+    <tr><td id="g-critique-pattern"><strong>Critique pattern</strong></td><td>Asking the assistant to review a draft against criteria and name the biggest problems before rewriting anything.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-critique">map</a></td></tr>
+    <tr><td id="g-enterprise-data-protection"><strong>Enterprise data protection</strong></td><td>The protections that apply to prompts and responses when you use Copilot with a work account, rather than a personal one.</td><td><a href="modules/01-foundations.html#safety">01.8</a></td></tr>
+    <tr><td id="g-few-shot-prompting"><strong>Few-shot prompting</strong></td><td>Giving two to five examples of the output you want so the assistant copies the pattern, labels or style.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-few-shot">map</a></td></tr>
+    <tr><td id="g-framework-prompt-framework"><strong>Framework (prompt framework)</strong></td><td>A checklist for briefing an assistant so that nothing it needs is left out.</td><td><a href="modules/02-prompt-anatomy.html#ingredients">02</a> · <a href="concept-map.html#c-choose">map</a></td></tr>
+    <tr><td id="g-generative-ai"><strong>Generative AI</strong></td><td>The branch of AI (within machine learning) that builds models which create new content (text, images, audio, code) from patterns learnt in existing content. A field, not a product.</td><td><a href="modules/01-foundations.html#genai">01.2</a> · <a href="concept-map.html#c-genai">map</a></td></tr>
+    <tr><td id="g-grounding"><strong>Grounding</strong></td><td>Telling the assistant to work only from a named source instead of filling gaps from general patterns.</td><td><a href="modules/02-prompt-anatomy.html#input">02</a> · <a href="concept-map.html#c-grounding">map</a></td></tr>
+    <tr><td id="g-hallucination-invented-fact"><strong>Hallucination (invented fact)</strong></td><td>A plausible date, number, name, quote or source the assistant produced without any basis in what it was given.</td><td><a href="modules/01-foundations.html#limits">01.6</a> · <a href="concept-map.html#c-hallucination">map</a></td></tr>
+    <tr><td id="g-human-in-the-loop"><strong>Human in the loop</strong></td><td>The principle that AI drafts and a person checks and decides. The sender is accountable.</td><td><a href="modules/01-foundations.html#loop">01.7</a> · <a href="concept-map.html#c-hitl">map</a></td></tr>
+    <tr><td id="g-interview-step"><strong>Interview step</strong></td><td>The “I” in CRIT: telling the assistant to ask you a set number of questions, one at a time, before producing anything.</td><td><a href="modules/02-prompt-anatomy.html#crit">02</a> · <a href="concept-map.html#c-interview">map</a></td></tr>
+    <tr><td id="g-iteration-follow-up"><strong>Iteration (follow-up)</strong></td><td>Refining a result through further prompts in the same chat instead of starting again.</td><td><a href="modules/02-prompt-anatomy.html#iterate">02</a> · <a href="concept-map.html#c-iterate">map</a></td></tr>
+    <tr><td id="g-large-language-model-llm"><strong>Large language model (LLM)</strong></td><td>A trained generative AI model that reads and writes language by predicting the next piece of text. The engine inside ChatGPT, Claude and Copilot.</td><td><a href="modules/01-foundations.html#llm">01.3</a> · <a href="concept-map.html#c-llm">map</a></td></tr>
+    <tr><td id="g-machine-learning-ml"><strong>Machine learning (ML)</strong></td><td>The branch of AI in which systems learn patterns from data rather than following hand-written rules.</td><td><a href="modules/01-foundations.html#genai">01.2</a> · <a href="concept-map.html#c-ml">map</a></td></tr>
+    <tr><td id="g-microsoft-four-parts"><strong>Microsoft four parts</strong></td><td>Goal, Context, Source, Expectations. The framework for Copilot and any work where the answer must come from named files or mail.</td><td><a href="modules/02-prompt-anatomy.html#ingredients">02</a> · <a href="concept-map.html#c-microsoft">map</a></td></tr>
+    <tr><td id="g-not-stated"><strong>“Not stated”</strong></td><td>The way out you give the assistant: write “not stated” when the source is silent, instead of guessing.</td><td><a href="modules/02-prompt-anatomy.html#input">02</a> · <a href="concept-map.html#c-not-stated">map</a></td></tr>
+    <tr><td id="g-options-before-a-recommendation"><strong>Options before a recommendation</strong></td><td>Asking for several approaches with their trade-offs before asking which one to choose.</td><td><a href="modules/03-techniques.html#working-practices">03</a> · <a href="concept-map.html#c-options">map</a></td></tr>
+    <tr><td id="g-placeholder"><strong>Placeholder</strong></td><td>Text in <code>[SQUARE BRACKETS]</code> in a reusable prompt, to be replaced with your own detail before running it.</td><td><a href="modules/04-ai-in-action.html#library">04</a> · <a href="concept-map.html#c-placeholder">map</a></td></tr>
+    <tr><td id="g-premortem"><strong>Premortem</strong></td><td>Assuming a plan has already failed and asking for the most likely reasons, so you can prevent them now.</td><td><a href="modules/03-techniques.html#working-practices">03</a> · <a href="concept-map.html#c-premortem">map</a></td></tr>
+    <tr><td id="g-prompt"><strong>Prompt</strong></td><td>Everything you give the assistant for a request: the instruction, the background and any material.</td><td><a href="modules/01-foundations.html#context">01.4</a> · <a href="concept-map.html#c-prompt">map</a></td></tr>
+    <tr><td id="g-prompt-chaining"><strong>Prompt chaining</strong></td><td>Breaking a large task into a sequence of smaller prompts, reviewing each output before the next.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-chaining">map</a></td></tr>
+    <tr><td id="g-prompt-library"><strong>Prompt library</strong></td><td>A saved, shared collection of prompts that worked, each with a line on when to use it.</td><td><a href="modules/04-ai-in-action.html#library">04</a> · <a href="concept-map.html#c-library">map</a></td></tr>
+    <tr><td id="g-role"><strong>Role</strong></td><td>The expert point of view you ask the assistant to take. It sets viewpoint and tone; it does not make facts correct.</td><td><a href="modules/02-prompt-anatomy.html#crit">02</a> · <a href="concept-map.html#c-role">map</a></td></tr>
+    <tr><td id="g-rtf"><strong>RTF</strong></td><td>Role, Task, Format. The framework for quick, routine requests.</td><td><a href="modules/02-prompt-anatomy.html#ingredients">02</a> · <a href="concept-map.html#c-rtf">map</a></td></tr>
+    <tr><td id="g-source"><strong>Source</strong></td><td>The material the answer must come from: a file, an email thread, data. Supplying it is the strongest defence against invented facts.</td><td><a href="modules/02-prompt-anatomy.html#input">02</a> · <a href="concept-map.html#c-source">map</a></td></tr>
+    <tr><td id="g-step-by-step-prompting"><strong>Step-by-step prompting</strong></td><td>Asking the assistant to work through a problem in visible stages, showing its evidence and checks.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-step">map</a></td></tr>
+    <tr><td id="g-template-pattern"><strong>Template pattern</strong></td><td>Writing a prompt once with placeholders so it can be reused for the same kind of task.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-template">map</a></td></tr>
+    <tr><td id="g-thirty-days-of-practice"><strong>Thirty days of practice</strong></td><td>One real task a week after the modules, closing with a review of what worked.</td><td><a href="modules/04-ai-in-action.html#thirty-days">04</a> · <a href="concept-map.html#c-thirty">map</a></td></tr>
+    <tr><td id="g-token"><strong>Token</strong></td><td>A small chunk of text, roughly three-quarters of a word. Models read, write and are limited in tokens.</td><td><a href="modules/01-foundations.html#context">01.4</a> · <a href="concept-map.html#c-token">map</a></td></tr>
+    <tr><td id="g-verification"><strong>Verification</strong></td><td>Checking numbers, names, dates, quotes, sources, commitments and tone against the original before using AI output.</td><td><a href="modules/03-techniques.html#verification">03</a> · <a href="concept-map.html#c-verification">map</a></td></tr>
+    <tr><td id="g-zero-shot-prompting"><strong>Zero-shot prompting</strong></td><td>Asking directly, with no examples. Fine when the task and format are common and clear.</td><td><a href="modules/03-techniques.html">03</a> · <a href="concept-map.html#c-zero-shot">map</a></td></tr>
+  </tbody>
+</table></div>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

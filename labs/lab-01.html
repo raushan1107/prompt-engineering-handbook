@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Hands-on prompt exercises with fictional files and expected outputs: run a baseline prompt, decide what is safe to paste into AI and catch invented facts.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-01.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Lab 01: First Prompts, Safe Use and Spotting AI Hallucinations · Prompting at Work">
+<meta property="og:description" content="Hands-on prompt exercises with fictional files and expected outputs: run a baseline prompt, decide what is safe to paste into AI and catch invented facts.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-01.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lab 01: First Prompts, Safe Use and Spotting AI Hallucinations · Prompting at Work">
+<meta name="twitter:description" content="Hands-on prompt exercises with fictional files and expected outputs: run a baseline prompt, decide what is safe to paste into AI and catch invented facts.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Lab 01: First Prompts, Safe Use and Spotting AI Hallucinations",
+   "headline": "First Prompts, Safe Use and Spotting Invented Facts",
+   "description": "Hands-on prompt exercises with fictional files and expected outputs: run a baseline prompt, decide what is safe to paste into AI and catch invented facts.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-01.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Exercise",
+   "educationalLevel": "Beginner to intermediate",
+   "interactivityType": "active"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Lab 01",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/labs/lab-01.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Lab 01: First Prompts, Safe Use and Spotting AI Hallucinations · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="practise">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Lab 01">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#practise">Part II · Practise</a> / Lab 01</div>
+  <span class="eyebrow">Workbook · Lab 01</span>
+  <h1>First Prompts, Safe Use and Spotting Invented Facts</h1>
+  <p class="lead">Hands-on practice for <a href="../modules/01-foundations.html">Module 01</a>. You will run an unguided prompt and keep the result, decide what is safe to paste, and find the facts an assistant made up.</p>
+  <div class="hero-meta"><span class="chip accent">4 exercises</span><span class="chip">Fictional files</span><span class="chip">Expected output for each</span></div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<section id="how">
+  <h2>How every exercise works</h2>
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 132" role="img" aria-label="Five steps: read the problem, open the document, give it to the assistant, run the prompt, compare with the expected output">
+      <defs><marker id="lab1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g font-size="13">
+        <rect class="b-surface" x="4" y="22" width="126" height="64" rx="10"/><text x="67" y="49" text-anchor="middle" font-weight="600">1 · Problem</text><text x="67" y="69" text-anchor="middle" class="t-muted" font-size="12">what you need</text>
+        <rect class="b-teal" x="150" y="22" width="126" height="64" rx="10"/><text x="213" y="49" text-anchor="middle" font-weight="600">2 · Document</text><text x="213" y="69" text-anchor="middle" class="t-muted" font-size="12">open the file</text>
+        <rect class="b-amber" x="296" y="22" width="126" height="64" rx="10"/><text x="359" y="49" text-anchor="middle" font-weight="600">3 · Give it</text><text x="359" y="69" text-anchor="middle" class="t-muted" font-size="12">three ways</text>
+        <rect class="b-accent" x="442" y="22" width="126" height="64" rx="10"/><text x="505" y="49" text-anchor="middle" font-weight="600">4 · Prompt</text><text x="505" y="69" text-anchor="middle" class="t-muted" font-size="12">copy and run</text>
+        <rect class="b-green" x="588" y="22" width="128" height="64" rx="10"/><text x="652" y="49" text-anchor="middle" font-weight="600">5 · Compare</text><text x="652" y="69" text-anchor="middle" class="t-muted" font-size="12">expected output</text>
+      </g>
+      <path class="ln" d="M130 54 H146" marker-end="url(#lab1a)"/><path class="ln" d="M276 54 H292" marker-end="url(#lab1a)"/><path class="ln" d="M422 54 H438" marker-end="url(#lab1a)"/><path class="ln" d="M568 54 H584" marker-end="url(#lab1a)"/>
+      <text x="360" y="108" text-anchor="middle" class="t-muted" font-size="12.5">Try it yourself before opening the expected output.</text><text x="360" y="126" text-anchor="middle" class="t-muted" font-size="12.5">Your answer will be worded differently: compare substance, not wording.</text>
+    </svg>
+  </figure>
+  <div class="block safe"><div class="bh">All files are fictional</div><p>Every practice file is invented training data, safe for any approved tool. When you move on to your own tasks, the <a href="../modules/01-foundations.html#safe-checklist">safe-use checklist</a> applies.</p></div>
+</section>
+
+<!-- ===================== 1.1 ===================== -->
+<section class="ex" id="ex-1-1">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 1.1 · Baseline</span>
+    <h2>The same task in two tools, with no guidance</h2>
+    <p class="muted">Run a one-line request the way most people do, in two assistants, and keep both answers. In Lab 02 you will put them next to a properly briefed version.</p>
+    <div class="hero-meta"><span class="chip">meeting-notes.txt</span><span class="chip">Two tools</span><span class="chip">Module 01.5</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Scenario: you send the Project Orbit notes with the one-line prompt Summarise this meeting to two tools and keep both answers"><defs><marker id="l1-s1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(20,28)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="47" y="118" text-anchor="middle" class="t-muted" font-size="11.5">meeting notes</text><path class="ln" d="M82 64 H110" marker-end="url(#l1-s1a)"/><g transform="translate(114,36)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><path class="ill-bubble" d="M178 58 l-10 12 l18 -6z"/><rect class="ill-bubble" x="176" y="28" width="198" height="38" rx="12"/><text x="188" y="52" font-size="13">“Summarise this meeting.”</text><text x="275" y="90" text-anchor="middle" class="t-muted" font-size="11.5">no audience, no format, no limits</text><path class="ln" d="M380 64 H406" marker-end="url(#l1-s1a)"/><g transform="translate(410,34)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><g transform="translate(484,34)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><text x="442" y="118" text-anchor="middle" class="t-muted" font-size="11.5">Tool A</text><text x="516" y="118" text-anchor="middle" class="t-muted" font-size="11.5">Tool B</text><path class="ln" d="M554 64 H584" marker-end="url(#l1-s1a)"/><g transform="translate(594,22)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><g transform="translate(632,38)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="712" y="140" text-anchor="end" class="t-muted" font-size="12">keep both answers for Lab 02</text></svg></div>
+      <p>You missed the Project Orbit weekly review. A colleague sent you their rough notes. You want a quick summary you could forward to your manager.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>meeting-notes.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/meeting-notes.txt" download>Download</a></div>
+<pre id="doc-meeting" data-doc-label="MEETING NOTES:">PROJECT ORBIT — WEEKLY NOTES (fictional)
+Date: 6 February
+People: Meera, Kabir, Fatima, John
+
+- pilot has 23 users, target was 25
+- two users cannot sign in; Kabir thinks old guest accounts may conflict
+- Finance approved up to 4,000 for training, not the 6,000 vendor quote
+- decision: pilot continues one more week, no wider launch yet
+- Meera to send revised user list by 7 Feb
+- Kabir to resolve login issue, date not agreed
+- Fatima to ask vendor for smaller training package by 8 Feb
+- John said privacy review is "almost done" but gave no date
+- open: do we need works council review? Fatima will find out
+- next review: maybe 13 Feb, check calendars</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Give it to the assistant</h3>
+      <div class="routes">
+        <div role="tablist" aria-label="How to give the document to the assistant">
+          <button role="tab" type="button">Paste it</button><button role="tab" type="button">Upload it</button><button role="tab" type="button">Copilot in Microsoft 365</button>
+        </div>
+        <div role="tabpanel"><ol><li>Open a <strong>new chat</strong> in your first approved tool.</li><li>Press <strong>Copy prompt + document</strong> below. It copies the prompt with the notes underneath, ready to paste.</li><li>Paste, send, and save the answer somewhere (a Word file or your practice log).</li><li>Repeat in a second tool.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li><strong>Download</strong> the file above.</li><li>Open a new chat and attach it with the paperclip or <strong>+</strong> button.</li><li>Press <strong>Copy prompt</strong> below, paste it next to the attachment and send.</li><li>Save the answer, then repeat in a second tool.</li></ol></div>
+        <div role="tabpanel" hidden><ol><li>Save the file to your OneDrive.</li><li>Open Microsoft 365 Copilot Chat. Type <kbd>/</kbd> and choose the file, or attach it.</li><li>Paste the prompt below and send.</li><li>Compare with ChatGPT or Claude if your organisation approves them.</li></ol></div>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Run this prompt, exactly as written</h3>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · deliberately vague</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="doc-meeting">Copy prompt + document</button></span></div>
+<pre>Summarise this meeting.</pre></div>
+      <p>Then, for each answer, write two lines in your practice log: <em>what was useful</em> and <em>what was wrong, missing or invented</em>.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected output</h3>
+      <details class="reveal expected"><summary>Expected output and what to look for</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 196" role="img" aria-label="Three distortions in the typical answer: a guess became a cause, a maybe became a fixed date, a claim became a fact"><rect class="b-surface" x="6" y="10" width="228" height="176" rx="12"/><text x="20" y="32" class="t-mono t-muted" font-size="10.5">NOTES SAID</text><text x="20" y="52" font-size="12">Kabir thinks guest</text><text x="20" y="69" font-size="12">accounts may conflict</text><path class="ln" d="M120 86 v14"/><path class="arrow-fill" d="M115 99 l5 8 l5 -8z"/><text x="20" y="124" class="t-mono t-muted" font-size="10.5">ANSWER SAID</text><text x="20" y="144" font-size="12" font-weight="600">due to guest account conflicts</text><rect class="b-rose" x="20" y="156" width="111" height="22" rx="11"/><text x="30" y="171" class="t-rose" font-size="11.5" font-weight="600">guess → cause</text><rect class="b-surface" x="246" y="10" width="228" height="176" rx="12"/><text x="260" y="32" class="t-mono t-muted" font-size="10.5">NOTES SAID</text><text x="260" y="52" font-size="12">next review: maybe</text><text x="260" y="69" font-size="12">13 Feb, check calendars</text><path class="ln" d="M360 86 v14"/><path class="arrow-fill" d="M355 99 l5 8 l5 -8z"/><text x="260" y="124" class="t-mono t-muted" font-size="10.5">ANSWER SAID</text><text x="260" y="144" font-size="12" font-weight="600">next review is on 13 February</text><rect class="b-rose" x="260" y="156" width="146" height="22" rx="11"/><text x="270" y="171" class="t-rose" font-size="11.5" font-weight="600">maybe → fixed date</text><rect class="b-surface" x="486" y="10" width="228" height="176" rx="12"/><text x="500" y="32" class="t-mono t-muted" font-size="10.5">NOTES SAID</text><text x="500" y="52" font-size="12">John said privacy review</text><text x="500" y="69" font-size="12">is “almost done”, no date</text><path class="ln" d="M600 86 v14"/><path class="arrow-fill" d="M595 99 l5 8 l5 -8z"/><text x="500" y="124" class="t-mono t-muted" font-size="10.5">ANSWER SAID</text><text x="500" y="144" font-size="12" font-weight="600">privacy review nearly complete</text><rect class="b-rose" x="500" y="156" width="104" height="22" rx="11"/><text x="510" y="171" class="t-rose" font-size="11.5" font-weight="600">claim → fact</text></svg></div>
+        <p>A one-line prompt usually produces something like this. It reads well, which is the problem.</p>
+        <div class="sample"><span class="sample-label">Typical answer</span>
+          <p>The Project Orbit team met on 6 February to review the pilot. The pilot has 23 of 25 target users, with two users unable to sign in due to guest account conflicts. Finance approved a 4,000 training budget. The team agreed to extend the pilot by one week. Meera, Kabir and Fatima have follow-up actions, and the privacy review is nearly complete. The next review is on 13 February.</p>
+        </div>
+        <div class="look-for">
+          <div class="bad"><h4>Problems to note</h4><ul>
+            <li>“due to guest account conflicts”: the notes say Kabir <em>thinks</em> it <em>may</em> be. A guess became a cause.</li>
+            <li>“The next review is on 13 February”: the notes say <em>maybe</em>, check calendars.</li>
+            <li>“privacy review is nearly complete”: the claim is John's, with no date.</li>
+            <li>Actions are not listed with owners and dates.</li>
+            <li>No audience, length or format, so each tool picks its own.</li>
+          </ul></div>
+          <div class="good"><h4>Keep for Lab 02</h4><ul>
+            <li>Save both answers. In Exercise 2.1 you will run a properly briefed prompt on the same notes and compare.</li>
+            <li>Notice which tool invented more, not which one sounded better.</li>
+          </ul></div>
+        </div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 1.2 ===================== -->
+<section class="ex" id="ex-1-2">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 1.2 · Safe use</span>
+    <h2>Green, amber or red: what may you paste?</h2>
+    <p class="muted">No assistant needed. Decide for each item, then check your reasoning.</p>
+    <div class="hero-meta"><span class="chip">No file</span><span class="chip">Module 01.8</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Scenario: eight items, each judged by what the data is and which tool would hold it, sorted into green, amber or red"><defs><marker id="l1-s2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(20,40) scale(.8)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><g transform="translate(44,34) scale(.8)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><g transform="translate(68,28) scale(.8)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="70" y="128" text-anchor="middle" class="t-muted" font-size="11.5">8 items</text><path class="ln" d="M126 75 H156" marker-end="url(#l1-s2a)"/><rect class="b-soft" x="160" y="30" width="232" height="90" rx="12"/><text x="178" y="60" font-size="14" font-weight="600">What is the data?</text><text x="178" y="84" font-size="13">Which tool would hold it?</text><text x="178" y="106" class="t-muted" font-size="11.5">both decide the colour</text><path class="ln" d="M396 75 H426" marker-end="url(#l1-s2a)"/><rect class="b-green" x="432" y="30" width="88" height="90" rx="12"/><text x="476" y="66" text-anchor="middle" class="t-head t-green" font-size="16">Green</text><text x="476" y="90" text-anchor="middle" font-size="12">go ahead</text><rect class="b-amber" x="526" y="30" width="88" height="90" rx="12"/><text x="570" y="66" text-anchor="middle" class="t-head t-amber" font-size="16">Amber</text><text x="570" y="90" text-anchor="middle" font-size="12">check first</text><rect class="b-rose" x="620" y="30" width="90" height="90" rx="12"/><text x="665" y="66" text-anchor="middle" class="t-head t-rose" font-size="16">Red</text><text x="665" y="90" text-anchor="middle" font-size="12">do not paste</text></svg></div>
+      <p>Colleagues want to use an assistant for the eight items below. Some use the company's approved Microsoft 365 Copilot; others want to use a personal account on a public chatbot. Mark each item <strong class="yes">green</strong>, <strong style="color:var(--amber)">amber</strong> or <strong style="color:var(--rose)">red</strong> and note what would change your answer.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>#</th><th>Item</th><th>Tool</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>The fictional Project Orbit meeting notes from Exercise 1.1</td><td>Any approved tool</td></tr>
+          <tr><td>2</td><td>A customer contract covered by a confidentiality agreement</td><td>Personal account, public chatbot</td></tr>
+          <tr><td>3</td><td>The company's published remote-work policy, to draft FAQs</td><td>Approved Copilot</td></tr>
+          <tr><td>4</td><td>A spreadsheet of employee names, salaries and appraisal ratings</td><td>Approved Copilot</td></tr>
+          <tr><td>5</td><td>A vendor email thread about late laptops, with names removed</td><td>Approved ChatGPT business account</td></tr>
+          <tr><td>6</td><td>The admin password for the ticketing system, to “check the setup steps”</td><td>Any tool</td></tr>
+          <tr><td>7</td><td>Last month's actual results, before they are published</td><td>Personal account, public chatbot</td></tr>
+          <tr><td>8</td><td>A job description draft with no candidate details</td><td>Approved Claude account</td></tr>
+        </tbody>
+      </table></div>
+    </div></div>
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>Compare with the expected answer</h3>
+      <details class="reveal expected"><summary>Expected classification</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 262" role="img" aria-label="Matrix of data type against tool: public or fictional data is fine in an approved tool; internal data needs checks; restricted data stays out; passwords never go into any tool"><text x="310" y="22" text-anchor="middle" class="t-mono t-muted" font-size="11">APPROVED WORK TOOL</text><text x="586" y="22" text-anchor="middle" class="t-mono t-muted" font-size="11">PERSONAL OR PUBLIC TOOL</text><text x="10" y="62" font-size="13" font-weight="600">Public or</text><text x="10" y="79" font-size="13" font-weight="600">fictional</text><text x="10" y="118" font-size="13" font-weight="600">Internal or</text><text x="10" y="135" font-size="13" font-weight="600">customer</text><text x="10" y="182" font-size="13" font-weight="600">Restricted</text><rect class="b-green" x="178" y="36" width="262" height="50" rx="8"/><text x="192" y="57" font-size="13" font-weight="600" class="t-green">Items 1 · 8</text><text x="192" y="75" class="t-muted" font-size="11.5">go ahead</text><rect class="b-green" x="452" y="36" width="262" height="50" rx="8"/><text x="466" y="57" font-size="13" font-weight="600" class="t-green">Public info only</text><text x="466" y="75" class="t-muted" font-size="11.5">fine if it is truly public</text><rect class="b-amber" x="178" y="94" width="262" height="50" rx="8"/><text x="192" y="115" font-size="13" font-weight="600" class="t-amber">Items 3 · 5</text><text x="192" y="133" class="t-muted" font-size="11.5">check policy, strip names</text><rect class="b-rose" x="452" y="94" width="262" height="50" rx="8"/><text x="466" y="115" font-size="13" font-weight="600" class="t-rose">Not without approval</text><text x="466" y="133" class="t-muted" font-size="11.5">internal data stays in work tools</text><rect class="b-rose" x="178" y="152" width="262" height="50" rx="8"/><text x="192" y="173" font-size="13" font-weight="600" class="t-rose">Item 4</text><text x="192" y="191" class="t-muted" font-size="11.5">restricted: use anonymised data only</text><rect class="b-rose" x="452" y="152" width="262" height="50" rx="8"/><text x="466" y="173" font-size="13" font-weight="600" class="t-rose">Items 2 · 7</text><text x="466" y="191" class="t-muted" font-size="11.5">never</text><rect class="solid-rose" x="178" y="212" width="536" height="34" rx="8"/><text x="446" y="234" text-anchor="middle" class="t-on" font-size="13">Item 6 · passwords and access keys: never, in any tool</text></svg></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>#</th><th>Call</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="yes">Green</td><td>Fictional training data in an approved tool.</td></tr>
+            <tr><td>2</td><td style="color:var(--rose);font-weight:650">Red</td><td>Confidential terms in an unapproved, personal tool. Even internally this may stay restricted.</td></tr>
+            <tr><td>3</td><td style="color:var(--amber);font-weight:650">Amber → often green</td><td>Published internal policy in the approved tenant is usually fine. Confirm your policy allows it.</td></tr>
+            <tr><td>4</td><td style="color:var(--rose);font-weight:650">Red</td><td>Employee records and pay are restricted, and the task almost never needs named individuals. Use aggregated or anonymised data if allowed.</td></tr>
+            <tr><td>5</td><td style="color:var(--amber);font-weight:650">Amber</td><td>Approved tool and identifiers removed: reasonable, if policy permits operational data there.</td></tr>
+            <tr><td>6</td><td style="color:var(--rose);font-weight:650">Red</td><td>Never paste passwords or access keys into any assistant. Describe the setup without the secret.</td></tr>
+            <tr><td>7</td><td style="color:var(--rose);font-weight:650">Red</td><td>Unpublished financial results in a personal tool.</td></tr>
+            <tr><td>8</td><td class="yes">Green</td><td>Your own non-sensitive draft in an approved tool.</td></tr>
+          </tbody>
+        </table></div>
+        <div class="block takeaway"><div class="bh">The pattern</div><p>The answer depends on two things together: <strong>what</strong> the data is and <strong>which tool</strong> it goes into. When either is uncertain, ask before you paste.</p></div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 1.3 ===================== -->
+<section class="ex" id="ex-1-3">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 1.3 · Limitations</span>
+    <h2>Find the invented facts</h2>
+    <p class="muted">Below is an AI-written status email based on the vendor thread. It reads well. Five details in it are not supported by the source. Find them.</p>
+    <div class="hero-meta"><span class="chip">vendor-email-thread.txt</span><span class="chip">No assistant needed, then optional AI audit</span><span class="chip">Module 01.6</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-step"><span class="n">1</span><div>
+      <h3>The problem</h3>
+      <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Scenario: an AI-written draft is checked line by line against the vendor email thread to find the claims it does not support"><defs><marker id="l1-s3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs><g transform="translate(12,34)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g><path class="ln" d="M78 64 H92" marker-end="url(#l1-s3a)"/><g transform="translate(96,28)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g><text x="123" y="118" text-anchor="middle" class="t-muted" font-size="11.5">AI draft</text><text x="178" y="72" text-anchor="middle" class="t-head" font-size="18">vs</text><g transform="translate(206,30)"><rect class="ill-paper" x="0" y="0" width="64" height="48" rx="6"/><path class="ill-line" d="M4 6l28 22 28-22"/></g><text x="238" y="118" text-anchor="middle" class="t-muted" font-size="11.5">email thread</text><path class="ln" d="M280 64 H306" marker-end="url(#l1-s3a)"/><g transform="translate(310,38)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><circle class="ln-accent" cx="378" cy="56" r="11" style="stroke-width:3"/><path class="ln-accent" d="M386 64l9 9" style="stroke-width:3.5"/><path class="ln" d="M402 64 H428" marker-end="url(#l1-s3a)"/><rect class="b-rose" x="434" y="22" width="276" height="106" rx="12"/><text x="450" y="46" font-size="13.5" font-weight="600">Find the claims the thread</text><text x="450" y="64" font-size="13.5" font-weight="600">does not support</text><circle class="solid-rose" cx="456" cy="86" r="4"/><path class="ill-line" d="M466 86h150"/><text x="626" y="91" class="t-rose" font-size="13" font-weight="700">?</text><circle class="solid-rose" cx="456" cy="108" r="4"/><path class="ill-line" d="M466 108h120"/><text x="596" y="113" class="t-rose" font-size="13" font-weight="700">?</text></svg></div>
+      <p>A colleague used an assistant to write an update to their manager about the late laptops. Before it is sent, you are asked to check it against the email thread.</p>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>The AI draft to check</span>
+          <button class="doc-copy" type="button">Copy text</button></div>
+<pre id="doc-draft" data-doc-label="DRAFT:">Hi Priya,
+
+Quick update on the January laptops. Northstar Devices has confirmed delivery of 12 devices on Friday 12 January, arriving at 10 a.m. The remaining six 32 GB devices are delayed at the distributor and are now expected on 16 January. Northstar has agreed to provide six loan devices in the meantime. Arjun has escalated to his service manager, who is now the named owner for the issue. Given the repeated delays, we may want to invoke the late-delivery penalty under quote Q-1048.
+
+Nisha</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">2</span><div>
+      <h3>The document</h3>
+      <div class="doc">
+        <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>vendor-email-thread.txt</span>
+          <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/vendor-email-thread.txt" download>Download</a></div>
+<pre id="doc-vendor" data-doc-label="SOURCE THREAD:">SUBJECT: Laptop delivery for January onboarding (fictional)
+
+From: Nisha, Workplace Operations
+To: Arjun, Northstar Devices
+Date: 08 January, 09:12
+
+Hi Arjun,
+Please confirm delivery of 18 laptops by 12 January. Our onboarding starts on 15 January. The approved quote is Q-1048. Six devices need 32 GB RAM; the rest need 16 GB. Please label each box with the asset tag from the attached list.
+
+From: Arjun, Northstar Devices
+To: Nisha, Workplace Operations
+Date: 09 January, 16:40
+
+Hi Nisha,
+We can deliver 12 devices on 12 January. The remaining six 32 GB devices are held at the distributor. I expect an update tomorrow. I cannot yet confirm their delivery date.
+
+From: Nisha
+To: Arjun
+Date: 10 January, 10:05
+
+Twelve devices will not cover the onboarding group. Could you provide six temporary loan devices and replace them later? Please reply by 3 p.m. today because the IT build team needs two working days.
+
+From: Arjun
+To: Nisha
+Date: 10 January, 15:48
+
+I have asked our service manager about loan devices. No answer yet. The 12 standard devices are still on track for Friday. I will call you when I know more.
+
+From: Nisha
+To: Arjun
+Date: 11 January, 11:20
+
+We did not receive the promised call. Please confirm today: (1) exact arrival time for the 12 devices, (2) whether six loan devices are available, and (3) your named owner for this escalation.</pre>
+      </div>
+    </div></div>
+
+    <div class="ex-step"><span class="n">3</span><div>
+      <h3>Check it yourself first</h3>
+      <p>Read the draft line by line. For each claim, find the sentence in the thread that supports it. Underline anything you cannot find.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">4</span><div>
+      <h3>Optional: ask an assistant to audit it</h3>
+      <p>Open a <strong>new</strong> chat. Press <strong>Copy prompt + draft + thread</strong>: it copies the prompt, then the draft from step 1, then the email thread from step 2, each labelled, in one go. Paste and send. Compare its findings with yours and note whether it missed anything; the assistant is a second pair of eyes, not the final check.</p>
+      <div class="prompt"><div class="prompt-bar"><span>Prompt · source audit</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt only</button><button class="copy-btn" type="button" data-with-doc="doc-draft,doc-vendor">Copy prompt + draft + thread</button></span></div>
+<pre>Check the DRAFT below against the SOURCE THREAD below it.
+For every factual claim in the draft, return a table with:
+claim | exact supporting words from the thread | supported / partly supported / not supported.
+Do not use your own knowledge. If the thread does not say it, mark it "not supported".</pre></div>
+      <p class="muted">Uploading instead? Attach <a href="../practice-files/vendor-email-thread.txt" download>the thread file</a>, copy the draft with its <em>Copy text</em> button, and paste the prompt and the draft into the chat with the attachment.</p>
+    </div></div>
+
+    <div class="ex-step"><span class="n">5</span><div>
+      <h3>Compare with the expected answer</h3>
+      <details class="reveal expected"><summary>The five unsupported details</summary><div class="rv">
+        <div class="ex-illus"><svg viewBox="0 0 720 236" role="img" aria-label="Shape of the audit: a three-column table of claim, evidence and verdict, with three claims supported and five not supported"><rect class="b-soft" x="6" y="8" width="708" height="26" rx="6"/><text x="18" y="26" class="t-mono t-muted" font-size="11">CLAIM IN DRAFT</text><text x="252" y="26" class="t-mono t-muted" font-size="11">WHAT THE THREAD SAYS</text><text x="580" y="26" class="t-mono t-muted" font-size="11">VERDICT</text><text x="18" y="55" font-size="12">12 devices on 12 January</text><text x="252" y="55" class="t-muted" font-size="12">“We can deliver 12 devices…”</text><rect class="b-green" x="574" y="42" width="84" height="19" rx="9.5"/><text x="586" y="55" font-size="11" font-weight="600" class="t-green">supported</text><text x="18" y="79" font-size="12">arriving at 10 a.m.</text><text x="252" y="79" class="t-muted" font-size="12">none: time still being asked for</text><rect class="b-rose" x="574" y="66" width="112" height="19" rx="9.5"/><text x="586" y="79" font-size="11" font-weight="600" class="t-rose">not supported</text><text x="18" y="103" font-size="12">six 32 GB held at distributor</text><text x="252" y="103" class="t-muted" font-size="12">“held at the distributor”</text><rect class="b-green" x="574" y="90" width="84" height="19" rx="9.5"/><text x="586" y="103" font-size="11" font-weight="600" class="t-green">supported</text><text x="18" y="127" font-size="12">now expected 16 January</text><text x="252" y="127" class="t-muted" font-size="12">“I cannot yet confirm”</text><rect class="b-rose" x="574" y="114" width="112" height="19" rx="9.5"/><text x="586" y="127" font-size="11" font-weight="600" class="t-rose">not supported</text><text x="18" y="151" font-size="12">loan devices agreed</text><text x="252" y="151" class="t-muted" font-size="12">“No answer yet.”</text><rect class="b-rose" x="574" y="138" width="112" height="19" rx="9.5"/><text x="586" y="151" font-size="11" font-weight="600" class="t-rose">not supported</text><text x="18" y="175" font-size="12">service manager is owner</text><text x="252" y="175" class="t-muted" font-size="12">none: owner still being asked for</text><rect class="b-rose" x="574" y="162" width="112" height="19" rx="9.5"/><text x="586" y="175" font-size="11" font-weight="600" class="t-rose">not supported</text><text x="18" y="199" font-size="12">quote Q-1048</text><text x="252" y="199" class="t-muted" font-size="12">“The approved quote is Q-1048”</text><rect class="b-green" x="574" y="186" width="84" height="19" rx="9.5"/><text x="586" y="199" font-size="11" font-weight="600" class="t-green">supported</text><text x="18" y="223" font-size="12">late-delivery penalty</text><text x="252" y="223" class="t-muted" font-size="12">no penalty mentioned anywhere</text><rect class="b-rose" x="574" y="210" width="112" height="19" rx="9.5"/><text x="586" y="223" font-size="11" font-weight="600" class="t-rose">not supported</text></svg></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Draft says</th><th>What the thread actually says</th></tr></thead>
+          <tbody>
+            <tr><td>“arriving at 10 a.m.”</td><td>No time was given. Nisha is still <em>asking</em> for the exact arrival time.</td></tr>
+            <tr><td>“now expected on 16 January”</td><td>Arjun “cannot yet confirm their delivery date”.</td></tr>
+            <tr><td>“has agreed to provide six loan devices”</td><td>He has asked his service manager. “No answer yet.”</td></tr>
+            <tr><td>“service manager … is now the named owner”</td><td>Nisha asked for a named owner; none has been given.</td></tr>
+            <tr><td>“invoke the late-delivery penalty under Q-1048”</td><td>No penalty is mentioned anywhere. Q-1048 is only the approved quote.</td></tr>
+          </tbody>
+        </table></div>
+        <p>Supported: 12 devices on 12 January (Friday), six 32 GB devices held at the distributor, quote number Q-1048.</p>
+        <div class="block trap"><div class="bh">Why this matters</div><p>Every invented detail is the most <em>likely</em> next fact: delays usually get a new date, escalations usually get an owner. That is exactly how prediction fills gaps (Module 01.3). Sending this would tell your manager the problem is solved when it is not.</p></div>
+      </div></details>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== 1.4 ===================== -->
+<section class="ex" id="ex-1-4">
+  <div class="ex-head">
+    <span class="ex-num">Exercise 1.4 · Tool choice</span>
+    <h2>Which tool would you open?</h2>
+    <p class="muted">Pick a tool for each situation. Assume all three are approved in your organisation.</p>
+    <div class="hero-meta"><span class="chip">No file</span><span class="chip">Module 01.5</span></div>
+  </div>
+  <div class="ex-body">
+    <div class="ex-illus"><svg viewBox="0 0 720 150" role="img" aria-label="Scenario: you choose between Microsoft 365 Copilot, Copilot Chat and ChatGPT or Claude based on what each tool can see"><g transform="translate(20,46)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g><path class="ill-bubble" d="M86 66 l-8 10 l16 -4z"/><rect class="ill-bubble" x="84" y="36" width="104" height="34" rx="12"/><text x="136" y="58" text-anchor="middle" font-size="13">Which tool?</text><path class="ln-dash" d="M190 53 H212"/><rect class="b-surface" x="214" y="16" width="160" height="122" rx="12"/><circle cx="294" cy="48" r="20" class="b-accent"/><circle cx="294" cy="48" r="14" class="b-teal"/><circle cx="294" cy="48" r="8" class="b-amber"/><text x="294" y="96" text-anchor="middle" font-size="13.5" font-weight="600">M365 Copilot</text><text x="294" y="116" text-anchor="middle" class="t-muted" font-size="11.5">+ your work data</text><rect class="b-surface" x="384" y="16" width="160" height="122" rx="12"/><circle cx="464" cy="48" r="14" class="b-teal"/><circle cx="464" cy="48" r="8" class="b-amber"/><text x="464" y="96" text-anchor="middle" font-size="13.5" font-weight="600">Copilot Chat</text><text x="464" y="116" text-anchor="middle" class="t-muted" font-size="11.5">+ the web</text><rect class="b-surface" x="554" y="16" width="156" height="122" rx="12"/><circle cx="632" cy="48" r="8" class="b-amber"/><text x="632" y="96" text-anchor="middle" font-size="13.5" font-weight="600">ChatGPT · Claude</text><text x="632" y="116" text-anchor="middle" class="t-muted" font-size="11.5">what you paste or upload</text></svg></div>
+    <div class="quiz">
+      <p class="q">A. “Summarise what was agreed in yesterday's Teams meeting with the logistics partner, and list my actions.”</p>
+      <button class="quiz-option" data-correct="true" data-why="Only the licensed Microsoft 365 Copilot can reach the meeting transcript and chat without you pasting anything.">Microsoft 365 Copilot (paid licence)</button>
+      <button class="quiz-option" data-correct="false" data-why="Copilot Chat cannot see your meetings unless you paste or upload the content.">Microsoft 365 Copilot Chat</button>
+      <button class="quiz-option" data-correct="false" data-why="It can do the work only if you export and paste the transcript.">ChatGPT or Claude</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">B. “Compare these two 40-page versions of our service agreement and list every change in a table.”</p>
+      <button class="quiz-option" data-correct="false" data-why="It can work here, but the handbook's guidance points long-document comparison to ChatGPT or Claude where approved.">Microsoft 365 Copilot Chat</button>
+      <button class="quiz-option" data-correct="true" data-why="Reviewing and comparing long documents is a strength of ChatGPT and Claude, as long as the account is approved for that data.">ChatGPT or Claude (approved account)</button>
+      <button class="quiz-option" data-correct="false" data-why="Not necessary unless the documents sit in your Microsoft 365. Copilot in Word can compare files too, so this is also defensible.">Microsoft 365 Copilot (paid licence)</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+    <div class="quiz">
+      <p class="q">C. “Draft a polite reminder to a supplier about an overdue certificate. Here are the facts.” You have no Copilot licence.</p>
+      <button class="quiz-option" data-correct="true" data-why="General drafting from facts you supply is exactly what Copilot Chat is for, and it comes with your work account.">Microsoft 365 Copilot Chat</button>
+      <button class="quiz-option" data-correct="false" data-why="You said you have no licence.">Microsoft 365 Copilot (paid licence)</button>
+      <button class="quiz-option" data-correct="false" data-why="Fine if approved, but Copilot Chat is already in your work account under enterprise data protection.">A personal chatbot account</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section id="wrap">
+  <h2>Before you move on</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" class="persist-check"><span>I saved my two baseline answers from Exercise 1.1.</span></label></li>
+    <li><label><input type="checkbox" class="persist-check"><span>I know which tools my organisation has approved, and what each can see.</span></label></li>
+    <li><label><input type="checkbox" class="persist-check"><span>I can say what I must never paste.</span></label></li>
+    <li><label><input type="checkbox" class="persist-check"><span>I checked an AI draft against its source and found what it invented.</span></label></li>
+  </ul>
+  <div class="block next">
+    <div><strong>Next:</strong> learn how to brief the assistant properly in Module 02.</div>
+    <a class="btn primary" href="../modules/02-prompt-anatomy.html">Read Module 02 →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="../modules/01-foundations.html"><small>Back to the reading</small>← Module 01 · Foundations</a>
+  <a class="next" href="lab-02.html"><small>Next lab</small>Lab 02 · Prompt Makeovers →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Module 04: Microsoft 365 Copilot, ChatGPT and Claude use cases by job function, building a team prompt library, a capstone task and a 30-day practice plan.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/modules/04-ai-in-action.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="AI at Work: Copilot in Outlook, Teams, Word, Excel, PowerPoint · Prompting at Work">
+<meta property="og:description" content="Module 04: Microsoft 365 Copilot, ChatGPT and Claude use cases by job function, building a team prompt library, a capstone task and a 30-day practice plan.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/modules/04-ai-in-action.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI at Work: Copilot in Outlook, Teams, Word, Excel, PowerPoint · Prompting at Work">
+<meta name="twitter:description" content="Module 04: Microsoft 365 Copilot, ChatGPT and Claude use cases by job function, building a team prompt library, a capstone task and a 30-day practice plan.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "name": "AI at Work: Copilot in Outlook, Teams, Word, Excel, PowerPoint",
+   "headline": "AI in Action: Everyday Use Cases and Capstone",
+   "description": "Module 04: Microsoft 365 Copilot, ChatGPT and Claude use cases by job function, building a team prompt library, a capstone task and a 30-day practice plan.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/modules/04-ai-in-action.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Chapter",
+   "educationalLevel": "Beginner to intermediate",
+   "position": 4,
+   "teaches": [
+    "Microsoft 365 Copilot use cases",
+    "AI use cases by business function",
+    "Prompt library",
+    "30-day AI practice plan"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Module 04 · AI in Action",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/modules/04-ai-in-action.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>AI at Work: Copilot in Outlook, Teams, Word, Excel, PowerPoint · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="read">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Module 04">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#read">Part I · Read</a> / Module 04</div>
+  <span class="eyebrow">Module 04</span>
+  <h1>AI in Action: Everyday Use Cases and Capstone</h1>
+  <p class="lead">The first three modules taught you how to brief an assistant, which technique to use and how to check what comes back. This module puts all of it to work in the tools you already open every morning, shows what each function uses it for, and ends with one real task done from start to finish and a prompt library you keep adding to.</p>
+  <div class="hero-meta">
+    <span class="chip accent">Daily apps</span><span class="chip">Use cases by function</span><span class="chip">Prompt library</span><span class="chip">Capstone</span><span class="chip">30 days of practice</span>
+  </div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<!-- 04.1 -->
+<section id="outcomes">
+  <h2><span class="sec-num">04.1</span>What this module gives you</h2>
+  <p>Knowing a framework is not the same as using one on a Tuesday afternoon with a full inbox. The habit forms when prompting moves out of a separate chat window and into the places your work already happens: the email thread, the meeting, the spreadsheet, the draft procedure. This module is about that move.</p>
+  <div class="grid g2">
+    <div class="card"><h4>By the end you can</h4>
+      <ul>
+        <li>Use Copilot inside Outlook, Teams, Word, Excel and PowerPoint for everyday tasks.</li>
+        <li>Use ChatGPT or Claude for long documents, comparisons and process content.</li>
+        <li>Complete a real task from start to finish with a suitable framework, and check it.</li>
+        <li>Save and share prompts so that what works is reused.</li>
+      </ul>
+    </div>
+    <div class="card"><h4>Practise it in</h4>
+      <p><a href="../labs/lab-04.html">Workbook · Lab 04</a>: one lab for each function, an Excel exercise, and the capstone on a task of your own.</p>
+      <p class="muted">You will leave with at least one task you can do faster straight away and three prompts saved with a note on when to use them.</p>
+    </div>
+  </div>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="Before: you copy and paste between your work and a separate chat window. After: the assistant sits inside the app beside your work.">
+      <defs><marker id="m4-f1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <!-- before -->
+      <rect class="b-soft" x="10" y="14" width="320" height="200" rx="14"/>
+      <text x="26" y="38" class="t-mono t-muted" font-size="11.5">BEFORE · AI IN A SEPARATE WINDOW</text>
+      <g transform="translate(24,92)">
+        <circle class="ill-skin" cx="28" cy="16" r="12"/>
+        <path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/>
+      </g>
+      <rect class="ill-paper" x="96" y="60" width="100" height="96" rx="8"/>
+      <rect class="b-soft" x="96" y="60" width="100" height="16" rx="6"/>
+      <text x="104" y="72" class="t-muted" font-size="10">Your work</text>
+      <path class="ill-line" d="M108 92h70M108 106h56M108 120h66M108 134h40"/>
+      <rect class="ill-paper" x="220" y="60" width="96" height="96" rx="8"/>
+      <rect class="b-soft" x="220" y="60" width="96" height="16" rx="6"/>
+      <text x="228" y="72" class="t-muted" font-size="10">AI chat</text>
+      <rect class="ill-bubble" x="230" y="86" width="56" height="16" rx="7"/>
+      <rect class="ill-bubble-agent" x="244" y="110" width="62" height="34" rx="7"/>
+      <path class="ln-dash" d="M196 96 H216" marker-end="url(#m4-f1a)"/>
+      <path class="ln-dash" d="M220 128 H200" marker-end="url(#m4-f1a)"/>
+      <text x="26" y="184" font-size="12.5" font-weight="600">Copy in, copy out.</text>
+      <text x="26" y="202" class="t-muted" font-size="12">The context stays behind in your inbox.</text>
+      <path class="ln" d="M336 114 H372" marker-end="url(#m4-f1a)"/>
+      <!-- after -->
+      <rect class="b-accent" x="380" y="14" width="330" height="200" rx="14"/>
+      <text x="396" y="38" class="t-mono t-accent" font-size="11.5">AFTER · THE ASSISTANT IN YOUR APP</text>
+      <g transform="translate(390,92)">
+        <circle class="ill-skin" cx="28" cy="16" r="12"/>
+        <path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/>
+      </g>
+      <rect class="ill-paper" x="460" y="54" width="238" height="110" rx="8"/>
+      <rect class="b-soft" x="460" y="54" width="238" height="16" rx="6"/>
+      <text x="468" y="66" class="t-muted" font-size="10">Outlook · Teams · Word · Excel</text>
+      <path class="ill-line" d="M472 88h104M472 102h86M472 116h100M472 130h70M472 144h92"/>
+      <rect class="ill-bubble-agent" x="592" y="74" width="100" height="84" rx="8"/>
+      <g transform="translate(612,80) scale(.45)">
+        <path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/>
+        <rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/>
+        <circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/>
+        <path class="ill-line-accent" d="M24 42q8 6 16 0"/>
+      </g>
+      <text x="646" y="98" class="t-accent" font-size="10.5" font-weight="700">Copilot</text>
+      <path class="ill-line-accent" d="M602 122h78M602 134h62M602 146h70" style="stroke-width:2.4"/>
+      <text x="396" y="184" font-size="12.5" font-weight="600">The source is already open.</text>
+      <text x="396" y="202" class="t-muted" font-size="12">You add the goal, the limits and the check.</text>
+    </svg>
+    <figcaption><b>Figure 4.1 · From a separate chat to your daily apps.</b> The frameworks do not change. What changes is that the thread, meeting or table is already in front of the assistant, so you name it instead of pasting it.</figcaption>
+  </figure>
+</section>
+
+<!-- 04.2 -->
+<section id="copilot-apps">
+  <h2><span class="sec-num">04.2</span>Copilot in your daily apps</h2>
+  <p>Microsoft 365 Copilot is not one tool but one assistant that appears in each app, and it behaves a little differently in each one because it can see different things. In Outlook it sees the thread you have open. In Teams it sees the meeting transcript and chat. In Excel it sees the table you are in. The frameworks from Module 02 still apply; the difference is that the <span class="fw tone-teal">Source</span> is often already there, so you can name it instead of pasting it.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="Copilot sits in five apps; in each it sees a different source: the thread, the meeting, the document, the table, the deck">
+      <rect class="b-accent" x="270" y="86" width="180" height="58" rx="12"/>
+      <text x="360" y="112" text-anchor="middle" class="t-head" font-size="17">Microsoft 365</text>
+      <text x="360" y="132" text-anchor="middle" class="t-head" font-size="17">Copilot</text>
+      <g font-size="13">
+        <rect class="b-blue" x="10" y="14" width="190" height="56" rx="10"/><text x="26" y="38" font-weight="600" class="t-blue">Outlook</text><text x="26" y="57" class="t-muted" font-size="12.5">sees: the open thread</text>
+        <rect class="b-violet" x="10" y="160" width="190" height="56" rx="10"/><text x="26" y="184" font-weight="600" class="t-violet">Teams</text><text x="26" y="203" class="t-muted" font-size="12.5">sees: meeting, transcript, chat</text>
+        <rect class="b-teal" x="265" y="166" width="190" height="56" rx="10"/><text x="281" y="190" font-weight="600" class="t-teal">Word</text><text x="281" y="209" class="t-muted" font-size="12.5">sees: this doc + named files</text>
+        <rect class="b-green" x="520" y="160" width="190" height="56" rx="10"/><text x="536" y="184" font-weight="600" class="t-green">Excel</text><text x="536" y="203" class="t-muted" font-size="12.5">sees: the table you are in</text>
+        <rect class="b-amber" x="520" y="14" width="190" height="56" rx="10"/><text x="536" y="38" font-weight="600" class="t-amber">PowerPoint</text><text x="536" y="57" class="t-muted" font-size="12.5">sees: deck + a named file</text>
+      </g>
+      <path class="ln-dash" d="M200 42 L270 96"/><path class="ln-dash" d="M200 188 L270 134"/><path class="ln-dash" d="M360 144 V166"/><path class="ln-dash" d="M520 188 L450 134"/><path class="ln-dash" d="M520 42 L450 96"/>
+    </svg>
+    <figcaption><b>Figure 4.2 · One assistant, five vantage points.</b> In each app Copilot starts from the content in front of you. You still need the goal, the context and the expectations; the source is often already open.</figcaption>
+  </figure>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 262" role="img" aria-label="An Outlook window: the message list on the left, the open vendor thread in the middle, and the Copilot pane on the right answering where the thread stands">
+      <rect class="ill-paper" x="10" y="10" width="700" height="242" rx="10"/>
+      <rect class="b-soft" x="10" y="10" width="700" height="26" rx="9"/>
+      <circle class="solid-rose" cx="26" cy="23" r="4"/><circle class="solid-amber" cx="40" cy="23" r="4"/><circle class="solid-green" cx="54" cy="23" r="4"/>
+      <text x="72" y="27" font-size="12" font-weight="600">Outlook</text>
+      <!-- message list -->
+      <rect class="b-accent" x="20" y="46" width="146" height="40" rx="6"/>
+      <text x="30" y="62" font-size="11" font-weight="600">Northstar Devices</text>
+      <path class="ill-line" d="M30 75h100" style="stroke-width:2"/>
+      <rect class="b-soft" x="20" y="92" width="146" height="40" rx="6"/><path class="ill-line" d="M30 106h80M30 120h110" style="stroke-width:2"/>
+      <rect class="b-soft" x="20" y="138" width="146" height="40" rx="6"/><path class="ill-line" d="M30 152h96M30 166h70" style="stroke-width:2"/>
+      <rect class="b-soft" x="20" y="184" width="146" height="40" rx="6"/><path class="ill-line" d="M30 198h60M30 212h104" style="stroke-width:2"/>
+      <!-- open thread -->
+      <text x="182" y="60" font-size="12.5" font-weight="600">Laptop delivery for January onboarding</text>
+      <g>
+        <circle class="b-blue" cx="194" cy="86" r="9" stroke-width="1.5"/><path class="ill-line" d="M212 82h150M212 94h210" style="stroke-width:2"/>
+        <circle class="b-teal" cx="194" cy="124" r="9" stroke-width="1.5"/><path class="ill-line" d="M212 120h180M212 132h130" style="stroke-width:2"/>
+        <circle class="b-blue" cx="194" cy="162" r="9" stroke-width="1.5"/><path class="ill-line" d="M212 158h200M212 170h160" style="stroke-width:2"/>
+        <circle class="b-teal" cx="194" cy="200" r="9" stroke-width="1.5"/><path class="ill-line" d="M212 196h120M212 208h190" style="stroke-width:2"/>
+      </g>
+      <text x="182" y="240" class="t-muted" font-size="11">5 messages · 8 to 11 January</text>
+      <!-- copilot pane -->
+      <rect class="b-accent" x="470" y="40" width="232" height="204" rx="8"/>
+      <g transform="translate(482,46) scale(.55)">
+        <path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/>
+        <rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/>
+        <circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/>
+        <path class="ill-line-accent" d="M24 42q8 6 16 0"/>
+      </g>
+      <text x="522" y="70" class="t-accent" font-size="14" font-weight="700">Copilot</text>
+      <rect class="ill-bubble" x="524" y="84" width="168" height="26" rx="8"/>
+      <text x="534" y="101" font-size="11.5">Where does this stand?</text>
+      <rect class="ill-paper" x="480" y="118" width="212" height="116" rx="8"/>
+      <text x="490" y="138" font-size="11.5">• 12 of 18 laptops due 12 Jan</text>
+      <text x="490" y="158" font-size="11.5">• 6 × 32 GB: date not stated</text>
+      <text x="490" y="178" font-size="11.5">• Loan devices: no answer yet</text>
+      <text x="490" y="198" font-size="11.5">• Escalation owner: not stated</text>
+      <text x="490" y="222" class="t-muted" font-size="10.5">Source: this thread · 5 messages</text>
+    </svg>
+    <figcaption><b>Figure 4.3 · The assistant pane beside your work.</b> The thread stays on screen while Copilot answers, so you can check every line of its summary against the messages it came from. Here it says “not stated” instead of inventing a date.</figcaption>
+  </figure>
+
+  <div class="block tip"><div class="bh">Licence check, and where the material comes from</div>
+    <p>The in-app experiences below need the Microsoft 365 Copilot licence. With it, Copilot reads the thread, meeting, document or table from your own Microsoft 365, so there is nothing to paste. Without it, or to practise now, every prompt has <strong>sample material</strong> underneath. Press <strong>Copy prompt + sample</strong> and paste it into Copilot Chat or another approved assistant.</p>
+  </div>
+
+  <h3>Outlook: threads, replies, the inbox</h3>
+  <div class="grid g3">
+    <div class="card t-blue"><h4>Summarise a long thread</h4><p>Open the thread and ask for the state of play, not a retelling.</p></div>
+    <div class="card t-blue"><h4>Draft a reply</h4><p>Say what you want the reply to achieve and what you can and cannot commit to.</p></div>
+    <div class="card t-blue"><h4>Prioritise</h4><p>Ask what needs your action today, and from whom.</p></div>
+  </div>
+  <div class="prompt"><div class="prompt-bar"><span>Outlook · thread to state of play</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-vendor">Copy prompt + sample</button></span></div>
+<pre><b>Goal:</b> tell me where this thread stands.
+<b>Context:</b> I am briefing my manager before tomorrow's review.
+<b>Source:</b> this email thread.
+<b>Expectations:</b> three lines on the current position, then a table of open actions with owner and due date. Write "not stated" where the thread does not say. Do not guess.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Outlook: open the thread first, and Copilot reads it from your mailbox. To practise: the sample thread below.</p>
+  <details class="reveal"><summary>Sample material · vendor-email-thread.txt</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>vendor-email-thread.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/vendor-email-thread.txt" download>Download</a></div>
+<pre id="m4-vendor" data-doc-label="EMAIL THREAD:">SUBJECT: Laptop delivery for January onboarding (fictional)
+
+From: Nisha, Workplace Operations
+To: Arjun, Northstar Devices
+Date: 08 January, 09:12
+
+Hi Arjun,
+Please confirm delivery of 18 laptops by 12 January. Our onboarding starts on 15 January. The approved quote is Q-1048. Six devices need 32 GB RAM; the rest need 16 GB. Please label each box with the asset tag from the attached list.
+
+From: Arjun, Northstar Devices
+To: Nisha, Workplace Operations
+Date: 09 January, 16:40
+
+Hi Nisha,
+We can deliver 12 devices on 12 January. The remaining six 32 GB devices are held at the distributor. I expect an update tomorrow. I cannot yet confirm their delivery date.
+
+From: Nisha
+To: Arjun
+Date: 10 January, 10:05
+
+Twelve devices will not cover the onboarding group. Could you provide six temporary loan devices and replace them later? Please reply by 3 p.m. today because the IT build team needs two working days.
+
+From: Arjun
+To: Nisha
+Date: 10 January, 15:48
+
+I have asked our service manager about loan devices. No answer yet. The 12 standard devices are still on track for Friday. I will call you when I know more.
+
+From: Nisha
+To: Arjun
+Date: 11 January, 11:20
+
+We did not receive the promised call. Please confirm today: (1) exact arrival time for the 12 devices, (2) whether six loan devices are available, and (3) your named owner for this escalation.</pre></div>
+  </div></details>
+
+  <div class="prompt"><div class="prompt-bar"><span>Outlook · reply with limits</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-reply">Copy prompt + sample</button></span></div>
+<pre>Draft a reply to this email. I want to accept standard delivery on 19 January, but I cannot agree to pay the courier charge, and I still need a named owner for the delivery. Keep it under 120 words, polite and firm, and end with one clear question.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Outlook: open the email and choose <strong>Draft with Copilot</strong>. To practise: the sample email below. For your own replies, change what you accept and what you cannot agree to.</p>
+  <details class="reveal"><summary>Sample material · supplier email (fictional)</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>email-from-supplier</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-reply" data-doc-label="THE EMAIL I AM REPLYING TO:">From: Arjun, Northstar Devices
+To: Nisha, Workplace Operations
+Subject: RE: Laptop delivery for January onboarding (fictional)
+
+Hi Nisha,
+The six 32 GB devices are now confirmed for 19 January. We can send them by courier to arrive on 17 January for a charge of 240, or by standard delivery on 19 January at no charge. We are still unable to offer loan devices.
+Please let me know which option you prefer.
+Arjun</pre></div>
+  </div></details>
+
+  <h3>Teams: meetings and catching up</h3>
+  <div class="prompt"><div class="prompt-bar"><span>Teams · meeting recap</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-notes">Copy prompt + sample</button></span></div>
+<pre>From this meeting, list: (1) decisions made, (2) actions with owner and due date, (3) questions left open. Use only what was said. Where an owner or date was not agreed, write "not agreed".</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Teams: Copilot reads the meeting's transcript and chat (transcription must be on). To practise: the Project Orbit notes below stand in for a transcript.</p>
+  <details class="reveal"><summary>Sample material · meeting-notes.txt</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>meeting-notes.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/meeting-notes.txt" download>Download</a></div>
+<pre id="m4-notes" data-doc-label="MEETING NOTES:">PROJECT ORBIT — WEEKLY NOTES (fictional)
+Date: 6 February
+People: Meera, Kabir, Fatima, John
+
+- pilot has 23 users, target was 25
+- two users cannot sign in; Kabir thinks old guest accounts may conflict
+- Finance approved up to 4,000 for training, not the 6,000 vendor quote
+- decision: pilot continues one more week, no wider launch yet
+- Meera to send revised user list by 7 Feb
+- Kabir to resolve login issue, date not agreed
+- Fatima to ask vendor for smaller training package by 8 Feb
+- John said privacy review is "almost done" but gave no date
+- open: do we need works council review? Fatima will find out
+- next review: maybe 13 Feb, check calendars</pre></div>
+  </div></details>
+
+  <div class="prompt"><div class="prompt-bar"><span>Teams · catch up on a busy chat</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-chat">Copy prompt + sample</button></span></div>
+<pre>I have been away for three days. Summarise what changed in this chat that affects me as the purchasing lead, and list anything someone has asked me directly.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Teams: open the chat or channel, and Copilot reads it. For your own chats, replace “the purchasing lead” with your role. To practise: the sample chat below.</p>
+  <details class="reveal"><summary>Sample material · team chat (fictional)</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg>procurement-portal-chat</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-chat" data-doc-label="TEAM CHAT:">PROCUREMENT PORTAL ROLL-OUT · TEAM CHAT (fictional)
+[2 Mar 09:12] Ravi: ProcureFlow go-live confirmed for 9 March by IT.
+[2 Mar 11:40] Leena: @Purchasing lead, can you send the approver list by Wednesday?
+[3 Mar 10:05] Ravi: Drop-in help sessions booked for 4 and 6 March.
+[3 Mar 15:30] Tom: Finance asks that requests over 5,000 attach a supplier quote.
+[4 Mar 09:00] Leena: Reminder: still waiting for the approver list from purchasing.
+[4 Mar 14:20] Ravi: Draft quick guide is on the intranet for comments by Friday.</pre></div>
+  </div></details>
+
+  <h3>Word: procedures and process documents</h3>
+  <div class="prompt"><div class="prompt-bar"><span>Word · first draft from notes</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-sop">Copy prompt + sample</button></span></div>
+<pre>Using my rough notes on new supplier setup, draft a standard operating procedure. Sections: purpose, scope, roles, numbered steps, exceptions, escalation. Mark any step where my notes are unclear with [TO CONFIRM] instead of filling the gap.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Word: type <kbd>/</kbd> in the Copilot box and pick the notes file from OneDrive, so nothing is pasted. To practise: the rough notes below.</p>
+  <details class="reveal"><summary>Sample material · sop-rough-notes.txt</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>sop-rough-notes.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/sop-rough-notes.txt" download>Download</a></div>
+<pre id="m4-sop" data-doc-label="ROUGH NOTES:">PROCESS: New supplier setup (fictional rough notes)
+
+Requester sends legal name, country, tax ID, bank letter and business reason.
+Procurement checks existing supplier list first.
+If duplicate, stop and tell requester.
+Finance validates tax ID and bank document.
+Compliance check needed for high-risk countries or expected annual spend over 50,000.
+Department head approves spend. CFO also approves if expected spend over 100,000.
+Procurement creates supplier in ERP, then sends supplier number to requester.
+Normal target: five working days after complete documents.
+Missing detail: Who owns chasing incomplete documents?
+Missing detail: What counts as acceptable bank evidence?
+Exception: Urgent supplier required for service restoration.
+Systems: RequestHub and ERP.</pre></div>
+  </div></details>
+
+  <div class="prompt"><div class="prompt-bar"><span>Word · tighten an existing draft</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-draft">Copy prompt + sample</button></span></div>
+<pre>Review this document as a new starter who has never done this process. List the steps they could not follow without asking someone, then suggest a clearer wording for each. Do not rewrite the whole document.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Word: open the draft and ask Copilot; it reads the open document. To practise: the short draft below, which is deliberately vague.</p>
+  <details class="reveal"><summary>Sample material · draft procedure (fictional)</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>expense-claims-draft.docx</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-draft" data-doc-label="THE DOCUMENT:">EXPENSE CLAIMS: HOW TO SUBMIT (draft, fictional)
+1. Collect your receipts.
+2. Fill in the claim in the system.
+3. Get it approved.
+4. Finance pays it in the next run.
+Note: claims over the limit need extra approval. Late claims may not be paid.</pre></div>
+  </div></details>
+
+  <h3>Excel: analysis, formulas and trends</h3>
+  <div class="prompt"><div class="prompt-bar"><span>Excel · explain the pattern</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-variance">Copy prompt + sample</button></span></div>
+<pre>Which three categories moved most against budget this month? Show the figures you used so I can check them, and do not suggest causes that are not in the notes column.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Excel: Copilot reads the table you are in (format the range as a table first). To practise: open the sample in Excel, or paste it. The answer should be Software +4,700, Marketing +3,750 and Travel +3,450.</p>
+  <details class="reveal"><summary>Sample material · monthly-variance.csv</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>monthly-variance.csv</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/monthly-variance.csv" download>Download</a></div>
+<pre id="m4-variance" data-doc-label="THE TABLE:">category,budget,actual,variance,owner_note
+Travel,12000,15450,3450,"Two customer workshops moved on-site; airfare higher than forecast."
+Contractors,48000,46200,-1800,"One role started two weeks late."
+Software,22000,26700,4700,"Annual analytics renewal was booked this month; budget assumed next month."
+Training,10000,6800,-3200,"Leadership programme moved to next quarter."
+Facilities,18000,18150,150,"No material change."
+Marketing,30000,33750,3750,"Event sponsorship approved after the budget was finalised."</pre></div>
+  </div></details>
+
+  <div class="prompt"><div class="prompt-bar"><span>Excel · build a formula</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-process">Copy prompt + sample</button></span></div>
+<pre>Add a column that shows the hours between "received" and "closed" for each row. Explain the formula in plain words and tell me how to check it is right on three rows.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In Excel: Copilot reads the open table. To practise: open the sample in Excel so you can test the formula; <a href="../labs/lab-04.html#ex-4-6">Lab 04 · Exercise 4.6</a> has the full walk-through and expected answer.</p>
+  <details class="reveal"><summary>Sample material · process-times.csv</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>process-times.csv</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/process-times.csv" download>Download</a></div>
+<pre id="m4-process" data-doc-label="THE TABLE:">case_id,request_type,received,triage_complete,approval_complete,closed,rework_count
+C-201,Standard,2026-01-05 09:00,2026-01-05 10:15,2026-01-06 14:10,2026-01-06 16:00,0
+C-202,Standard,2026-01-05 10:20,2026-01-05 16:30,2026-01-08 11:00,2026-01-08 12:10,1
+C-203,Urgent,2026-01-06 08:40,2026-01-06 09:05,2026-01-06 13:30,2026-01-06 14:05,0
+C-204,Standard,2026-01-06 11:15,2026-01-07 15:10,2026-01-09 16:45,2026-01-12 09:20,2
+C-205,Standard,2026-01-07 14:00,2026-01-07 14:50,2026-01-08 16:30,2026-01-09 10:00,0
+C-206,Urgent,2026-01-08 09:05,2026-01-08 09:55,2026-01-09 15:00,2026-01-09 16:20,1
+C-207,Standard,2026-01-08 10:00,2026-01-09 12:40,2026-01-13 10:15,2026-01-13 11:30,2
+C-208,Standard,2026-01-09 15:10,2026-01-12 11:20,2026-01-14 15:50,2026-01-14 17:00,1</pre></div>
+  </div></details>
+
+  <h3>PowerPoint: report to status deck</h3>
+  <div class="prompt"><div class="prompt-bar"><span>PowerPoint · deck from a report</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-report">Copy prompt + sample</button></span></div>
+<pre>Create a five-slide status deck from the ticketing-platform status report for the project steering group: one slide each for summary, progress, risks with owners, decisions needed, next steps. No more than four bullets per slide. Use only figures that appear in the report.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> In PowerPoint: choose <strong>Create a presentation from file</strong> and pick the report from OneDrive with <kbd>/</kbd>. To practise: the short report below. Without PowerPoint Copilot, the assistant returns slide-by-slide text you paste in.</p>
+  <details class="reveal"><summary>Sample material · status report (fictional)</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>ticketing-status-report.docx</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-report" data-doc-label="THE REPORT:">STATUS REPORT: Move support team to a new ticketing platform (fictional)
+Reporting period: week ending 3 April
+Overall status: amber
+Progress: contract signed on 14 March. Workflow configuration is 60% complete; target is 100% by 10 April.
+Risks:
+- The vendor has not supplied the data-migration mapping. Owner: project manager.
+- Two workflow owners are on leave 1 to 3 April. Owner: support lead.
+- Training capacity is 100 places (4 sessions x 25 seats) for 120 agents. Owner: training lead.
+Decisions needed: approve a fifth training session; name an owner for the rollback plan.
+Next steps: chase the mapping by 7 April; finish configuration by 10 April; dry-run the migration on 11 April.</pre></div>
+  </div></details>
+
+  <div class="block trainer"><div class="bh">Trainer note · demonstration</div>
+    <p>Pick the three or four uses most relevant to the group in front of you rather than showing all five apps. A finance group will get more from Excel and Word than from Teams recaps. Always show the check step: open the source and confirm one figure live.</p>
+  </div>
+</section>
+
+<!-- 04.3 -->
+<section id="long-docs">
+  <h2><span class="sec-num">04.3</span>ChatGPT and Claude for long documents and process content</h2>
+  <p>Where your organisation has approved them, ChatGPT and Claude are strong at work that involves reading a lot of text at once and producing structured content from it. They see only what you paste or upload, which makes them predictable: the answer can come only from your material and from general knowledge.</p>
+
+  <div class="grid g3">
+    <div class="card t-accent"><div class="ic tone-accent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3h8l4 4v14H8z"/><path d="M4 7v14h4"/></svg></div><h4>Review and compare</h4><p>Contracts, policies, SLAs: what changed between versions, which clauses raise cost or risk, where two documents disagree.</p></div>
+    <div class="card t-teal"><div class="ic tone-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 6h14M5 12h14M5 18h9"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg></div><h4>Checklists and process flows</h4><p>Turn a procedure into a checklist, a RACI table, or a step-by-step flow you can then draw in Visio or PowerPoint.</p></div>
+    <div class="card t-amber"><div class="ic tone-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3a6 6 0 0 0-3 11v3h6v-3a6 6 0 0 0-3-11z"/><path d="M9 21h6"/></svg></div><h4>Training content and ideas</h4><p>Quiz questions from a policy, a one-page explainer for new starters, ten improvement ideas to argue about.</p></div>
+  </div>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="Two versions of a document with changed clauses highlighted go to the assistant, which returns a table of differences quoting the wording exactly">
+      <defs><marker id="m4-f4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <!-- version 1 -->
+      <path class="ill-paper" d="M14 20h116l20 20v150H14z"/><path class="ill-paper" d="M130 20v20h20"/>
+      <text x="26" y="44" class="t-mono t-muted" font-size="11">VERSION 1</text>
+      <rect class="b-rose" x="24" y="56" width="116" height="16" rx="4" stroke-width="1"/>
+      <text x="30" y="68" font-size="10">4.1: 1 hour, 24×7</text>
+      <rect class="b-rose" x="24" y="80" width="116" height="16" rx="4" stroke-width="1"/>
+      <text x="30" y="92" font-size="10">4.2: 10% under 99.5%</text>
+      <path class="ill-line" d="M28 112h104M28 126h88M28 140h100M28 154h76M28 168h96" style="stroke-width:2.4"/>
+      <!-- version 2 -->
+      <path class="ill-paper" d="M168 20h116l20 20v150H168z"/><path class="ill-paper" d="M284 20v20h20"/>
+      <text x="180" y="44" class="t-mono t-muted" font-size="11">VERSION 2</text>
+      <rect class="b-rose" x="178" y="56" width="118" height="16" rx="4" stroke-width="1"/>
+      <text x="184" y="68" font-size="10">4.1: 4 h, weekdays</text>
+      <rect class="b-rose" x="178" y="80" width="118" height="16" rx="4" stroke-width="1"/>
+      <text x="184" y="92" font-size="10">4.2: 5% + cap</text>
+      <path class="ill-line" d="M182 112h104M182 126h88M182 140h100M182 154h76M182 168h96" style="stroke-width:2.4"/>
+      <text x="159" y="212" text-anchor="middle" class="t-muted" font-size="12">Two versions in (pasted or uploaded)</text>
+      <path class="ln" d="M312 104 H344" marker-end="url(#m4-f4a)"/>
+      <!-- agent -->
+      <g transform="translate(350,72)">
+        <path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/>
+        <rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/>
+        <circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/>
+        <path class="ill-line-accent" d="M24 42q8 6 16 0"/>
+        <rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/>
+      </g>
+      <path class="ln" d="M420 104 H452" marker-end="url(#m4-f4a)"/>
+      <!-- table -->
+      <rect class="ill-paper" x="458" y="28" width="252" height="160" rx="8"/>
+      <rect class="b-soft" x="458" y="28" width="252" height="24" rx="7"/>
+      <text x="466" y="44" font-size="10.5" font-weight="600">Clause</text>
+      <text x="512" y="44" font-size="10.5" font-weight="600">Old</text>
+      <text x="572" y="44" font-size="10.5" font-weight="600">New</text>
+      <text x="636" y="44" font-size="10.5" font-weight="600">Effect</text>
+      <path class="ln" d="M458 82H710M458 112H710M458 142H710" style="stroke-width:1"/>
+      <text x="466" y="71" font-size="10.5">4.1</text><text x="512" y="71" font-size="10" class="t-muted">“1 hour”</text><text x="572" y="71" font-size="10" class="t-muted">“4 hours”</text>
+      <rect class="b-rose" x="634" y="60" width="66" height="16" rx="4" stroke-width="1"/><text x="640" y="72" font-size="10" class="t-rose">risk ↑</text>
+      <text x="466" y="101" font-size="10.5">4.2</text><text x="512" y="101" font-size="10" class="t-muted">“10%”</text><text x="572" y="101" font-size="10" class="t-muted">5% + cap</text>
+      <rect class="b-rose" x="634" y="90" width="66" height="16" rx="4" stroke-width="1"/><text x="640" y="102" font-size="10" class="t-rose">cost ↑</text>
+      <text x="466" y="131" font-size="10.5">4.3</text><text x="512" y="131" font-size="10" class="t-muted">90 days</text><text x="572" y="131" font-size="10" class="t-muted">90 days</text>
+      <rect class="b-green" x="634" y="120" width="66" height="16" rx="4" stroke-width="1"/><text x="640" y="132" font-size="10" class="t-green">no change</text>
+      <text x="466" y="170" class="t-muted" font-size="10.5">Wording quoted exactly, clause by clause</text>
+      <text x="584" y="212" text-anchor="middle" class="t-muted" font-size="12">One table of differences out</text>
+    </svg>
+    <figcaption><b>Figure 4.4 · Two versions in, one table out.</b> The assistant reads both documents in full and lines up every change, but only you can decide whether a change is acceptable. Open the clause itself before you act on any row.</figcaption>
+  </figure>
+
+  <div class="prompt"><div class="prompt-bar"><span>Compare two versions · Microsoft's four parts</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-sla1,m4-sla2">Copy prompt + both versions</button></span></div>
+<pre><b>Goal:</b> tell me what changed between two versions of our support SLA.
+<b>Context:</b> I need to know before I approve the renewal.
+<b>Source:</b> version 1 (current) and version 2 (proposed renewal), below.
+<b>Expectations:</b> a table of every difference with the clause, the old wording, the new wording and what it means in practice. Say which changes raise our cost or our risk. Quote the wording exactly.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> With your own documents, upload both files, or name them with <kbd>/</kbd> in Copilot. To practise: two short fictional versions of an SLA are below. The button copies the prompt and both versions together.</p>
+  <details class="reveal"><summary>Sample material · two versions of a support SLA (fictional)</summary><div class="rv">
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>sla-version-1-current</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-sla1" data-doc-label="VERSION 1 (CURRENT):">SUPPORT SERVICE LEVEL AGREEMENT · VERSION 1 (fictional)
+4.1 Response time. Priority 1 incidents will receive a response within 1 hour, 24 hours a day, 7 days a week.
+4.2 Service credits. If monthly availability falls below 99.5%, the customer receives a service credit of 10% of the monthly fee.
+4.3 Notice. Either party may end this agreement with 90 days' written notice.</pre></div>
+    <div class="doc"><div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>sla-version-2-proposed</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m4-sla2" data-doc-label="VERSION 2 (PROPOSED RENEWAL):">SUPPORT SERVICE LEVEL AGREEMENT · VERSION 2 (fictional)
+4.1 Response time. Priority 1 incidents will receive a response within 4 hours during business hours (08:00 to 18:00, Monday to Friday).
+4.2 Service credits. If monthly availability falls below 99.0%, the customer receives a service credit of 5% of the monthly fee, limited to one credit per quarter.
+4.3 Notice. Either party may end this agreement with 90 days' written notice.</pre></div>
+  </div></details>
+  <details class="reveal expected"><summary>What a good comparison catches</summary><div class="rv">
+    <div class="table-wrap"><table>
+      <thead><tr><th>Clause</th><th>Change</th><th>What it means</th></tr></thead>
+      <tbody>
+        <tr><td>4.1</td><td>“within 1 hour, 24 hours a day, 7 days a week” → “within 4 hours during business hours (08:00 to 18:00, Monday to Friday)”</td><td>Slower response, and none at night or at weekends. <strong>Raises risk.</strong></td></tr>
+        <tr><td>4.2</td><td>Threshold 99.5% → 99.0%; credit 10% → 5%; new limit of one credit per quarter</td><td>Credits are harder to earn, smaller and capped. <strong>Raises cost</strong> of outages to us.</td></tr>
+        <tr><td>4.3</td><td>No change: 90 days' written notice</td><td>Nothing to negotiate here.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">Watch for a summary that says “minor wording changes” or that misses the new quarterly cap, which is easy to overlook.</p>
+  </div></details>
+
+  <div class="prompt"><div class="prompt-bar"><span>Rough notes to process flow · RTF</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m4-sop">Copy prompt + sample</button></span></div>
+<pre><b>Role:</b> act as a process analyst.
+<b>Task:</b> turn the process notes below into a process flow. Use only steps that are in the text.
+<b>Format:</b> a numbered list of steps, each with the role that does it, and every decision point written as a yes/no question with where each answer leads. List any step where the text does not say who is responsible.</pre></div>
+  <p class="muted" style="font-size:14.5px"><span class="badge practise">Material</span> The sample is the same <strong>sop-rough-notes.txt</strong> used in the Word example above (open “Sample material · sop-rough-notes.txt” in section 04.2). A good answer finds three decision points (duplicate supplier? high-risk country or spend over 50,000? spend over 100,000?) and flags that nobody owns chasing incomplete documents.</p>
+
+  <div class="block trap"><div class="bh">Common trap</div>
+    <p>“Quote the wording exactly” matters for contracts. Without it, an assistant may paraphrase a clause in a way that changes its meaning. Always open the document and read the clause itself before acting on a comparison.</p>
+  </div>
+</section>
+
+<!-- 04.4 -->
+<section id="by-function">
+  <h2><span class="sec-num">04.4</span>Everyday use cases by function</h2>
+  <p>The modules do not change from one team to the next; the work does. The table below gives each function a starting set of tasks and the framework that usually suits them. Use it to pick your capstone and your first library prompts.</p>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 222" role="img" aria-label="Seven people, one per function, each with a typical task and the framework that suits it">
+      <g transform="translate(32,14)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(132,14)"><circle class="b-teal" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-teal" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(232,14)"><circle class="b-blue" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-blue" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(332,14)"><circle class="b-rose" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-rose" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(432,14)"><circle class="b-green" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-green" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(532,14)"><circle class="b-violet" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-violet" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(632,14)"><circle class="b-amber" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-amber" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g font-size="12.5" font-weight="600" text-anchor="middle">
+        <text x="60" y="96">Operations</text><text x="160" y="96">HR</text><text x="260" y="96">Finance</text><text x="360" y="96">Sales</text><text x="460" y="96">Service</text><text x="560" y="96">Marketing</text><text x="660" y="96">Projects</text>
+      </g>
+      <g>
+        <rect class="ill-bubble" x="14" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="114" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="214" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="314" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="414" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="514" y="106" width="92" height="44" rx="9"/><rect class="ill-bubble" x="614" y="106" width="92" height="44" rx="9"/>
+      </g>
+      <g font-size="11" text-anchor="middle">
+        <text x="60" y="124">Vendor</text><text x="60" y="140">escalation</text>
+        <text x="160" y="124">Job</text><text x="160" y="140">description</text>
+        <text x="260" y="124">Variance</text><text x="260" y="140">commentary</text>
+        <text x="360" y="124">Account</text><text x="360" y="140">meeting brief</text>
+        <text x="460" y="124">Difficult</text><text x="460" y="140">customer reply</text>
+        <text x="560" y="124">Email versions</text><text x="560" y="140">to test</text>
+        <text x="660" y="124">Risk register</text><text x="660" y="140">from a plan</text>
+      </g>
+      <g>
+        <rect class="b-violet" x="24" y="160" width="72" height="22" rx="11"/><rect class="b-amber" x="124" y="160" width="72" height="22" rx="11"/><rect class="b-teal" x="224" y="160" width="72" height="22" rx="11"/><rect class="b-violet" x="324" y="160" width="72" height="22" rx="11"/><rect class="b-amber" x="424" y="160" width="72" height="22" rx="11"/><rect class="b-amber" x="524" y="160" width="72" height="22" rx="11"/><rect class="b-accent" x="624" y="160" width="72" height="22" rx="11"/>
+      </g>
+      <g class="t-mono" font-size="10.5" text-anchor="middle">
+        <text x="60" y="175" class="t-violet">CRIT</text><text x="160" y="175" class="t-amber">CO-STAR</text><text x="260" y="175" class="t-teal">Microsoft</text><text x="360" y="175" class="t-violet">CRIT</text><text x="460" y="175" class="t-amber">CO-STAR</text><text x="560" y="175" class="t-amber">CO-STAR</text><text x="660" y="175" class="t-accent">RTF</text>
+      </g>
+      <text x="360" y="210" text-anchor="middle" class="t-muted" font-size="12.5">Same four frameworks for everyone. What changes is the work each function brings.</text>
+    </svg>
+    <figcaption><b>Figure 4.5 · One handbook, seven functions.</b> Each person's first library prompt usually comes from a task like the one in their bubble. The chip underneath is the framework that suits that task.</figcaption>
+  </figure>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Function</th><th>Everyday task</th><th>Reach for</th><th>Why that framework</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="2"><strong>Operations</strong></td><td>Vendor escalation email</td><td><span class="fw tone-violet">CRIT</span></td><td>Goes to a vendor; the detail is in your head, so the interview earns its time.</td></tr>
+      <tr><td>Root cause of a process delay</td><td><span class="fw tone-accent">RTF</span> + step by step</td><td>Analytical, internal; ask for causes and the evidence that would confirm each.</td></tr>
+      <tr><td rowspan="2"><strong>HR</strong></td><td>Job description</td><td><span class="fw tone-amber">CO-STAR</span></td><td>Written for an audience of candidates; tone and inclusion matter.</td></tr>
+      <tr><td>Policy questions and answers</td><td><span class="fw tone-teal">Microsoft</span></td><td>Must come from the policy document, not general knowledge.</td></tr>
+      <tr><td rowspan="2"><strong>Finance</strong></td><td>Variance commentary</td><td><span class="fw tone-teal">Microsoft</span></td><td>Grounded in the variance table and owner notes; no invented causes.</td></tr>
+      <tr><td>Excel formula help</td><td><span class="fw tone-accent">RTF</span></td><td>Quick and routine once you describe the columns.</td></tr>
+      <tr><td rowspan="2"><strong>Sales support</strong></td><td>Account meeting brief</td><td><span class="fw tone-violet">CRIT</span></td><td>Shown to a senior person; assumptions must be marked.</td></tr>
+      <tr><td>Reply to an objection</td><td><span class="fw tone-amber">CO-STAR</span></td><td>Tone and audience decide whether it lands.</td></tr>
+      <tr><td rowspan="2"><strong>Customer service</strong></td><td>Reply to a difficult message</td><td><span class="fw tone-amber">CO-STAR</span></td><td>Calm, accountable, and promises nothing you cannot keep.</td></tr>
+      <tr><td>Help article from resolved cases</td><td><span class="fw tone-accent">RTF</span></td><td>Routine transformation with a fixed format.</td></tr>
+      <tr><td rowspan="2"><strong>Marketing</strong></td><td>Email versions to test</td><td><span class="fw tone-amber">CO-STAR</span></td><td>Audience and style drive everything.</td></tr>
+      <tr><td>Customer research summary</td><td><span class="fw tone-teal">Microsoft</span></td><td>Must come from the research, with quotes traceable.</td></tr>
+      <tr><td rowspan="2"><strong>Project and delivery</strong></td><td>Risk register from a plan</td><td><span class="fw tone-accent">RTF</span></td><td>Each risk must cite the plan line it comes from.</td></tr>
+      <tr><td>Weekly status report</td><td><span class="fw tone-teal">Microsoft</span></td><td>Same format each week, from this week's updates.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block plain"><div class="bh">In plain words</div>
+    <p>If it goes to someone important, use CRIT. If it is written for a reader, use CO-STAR. If the answer must come from a document, use Microsoft's four parts. If it is quick and routine, use RTF. The <a href="02-prompt-anatomy.html">Module 02</a> decision flow has the full version.</p>
+  </div>
+</section>
+
+<!-- 04.5 -->
+<section id="workflow">
+  <h2><span class="sec-num">04.5</span>The end-to-end workflow</h2>
+  <p>Every task in this module, and the capstone, follows the same five steps. Most of the quality comes from the first and the fourth, which are the two people most often skip.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 250" role="img" aria-label="Five steps: plan, prompt, run, check, save, with a loop back from check to prompt">
+      <defs><marker id="f45a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g font-size="13">
+        <rect class="b-accent" x="6" y="30" width="126" height="120" rx="12"/>
+        <text x="69" y="58" text-anchor="middle" class="t-head" font-size="17">1 · Plan</text>
+        <text x="69" y="82" text-anchor="middle" class="t-muted" font-size="12">Deliverable?</text>
+        <text x="69" y="99" text-anchor="middle" class="t-muted" font-size="12">Who reads it?</text>
+        <text x="69" y="116" text-anchor="middle" class="t-muted" font-size="12">What is the risk?</text>
+        <text x="69" y="133" text-anchor="middle" class="t-muted" font-size="12">Safe to paste?</text>
+        <rect class="b-violet" x="152" y="30" width="126" height="120" rx="12"/>
+        <text x="215" y="58" text-anchor="middle" class="t-head" font-size="17">2 · Prompt</text>
+        <text x="215" y="82" text-anchor="middle" class="t-muted" font-size="12">Pick the framework</text>
+        <text x="215" y="99" text-anchor="middle" class="t-muted" font-size="12">Give the source</text>
+        <text x="215" y="116" text-anchor="middle" class="t-muted" font-size="12">Set the format</text>
+        <text x="215" y="133" text-anchor="middle" class="t-muted" font-size="12">Add a way out</text>
+        <rect class="b-teal" x="298" y="30" width="126" height="120" rx="12"/>
+        <text x="361" y="58" text-anchor="middle" class="t-head" font-size="17">3 · Run</text>
+        <text x="361" y="82" text-anchor="middle" class="t-muted" font-size="12">Answer the</text>
+        <text x="361" y="99" text-anchor="middle" class="t-muted" font-size="12">interview in full</text>
+        <text x="361" y="116" text-anchor="middle" class="t-muted" font-size="12">Refine with</text>
+        <text x="361" y="133" text-anchor="middle" class="t-muted" font-size="12">follow-ups</text>
+        <rect class="b-rose" x="444" y="30" width="126" height="120" rx="12"/>
+        <text x="507" y="58" text-anchor="middle" class="t-head" font-size="17">4 · Check</text>
+        <text x="507" y="82" text-anchor="middle" class="t-muted" font-size="12">Numbers, names,</text>
+        <text x="507" y="99" text-anchor="middle" class="t-muted" font-size="12">dates, quotes</text>
+        <text x="507" y="116" text-anchor="middle" class="t-muted" font-size="12">Promises, tone</text>
+        <text x="507" y="133" text-anchor="middle" class="t-muted" font-size="12">Name to it?</text>
+        <rect class="b-green" x="590" y="30" width="126" height="120" rx="12"/>
+        <text x="653" y="58" text-anchor="middle" class="t-head" font-size="17">5 · Save</text>
+        <text x="653" y="82" text-anchor="middle" class="t-muted" font-size="12">Swap details for</text>
+        <text x="653" y="99" text-anchor="middle" class="t-muted" font-size="12">[placeholders]</text>
+        <text x="653" y="116" text-anchor="middle" class="t-muted" font-size="12">Add "when to use"</text>
+        <text x="653" y="133" text-anchor="middle" class="t-muted" font-size="12">Into the library</text>
+      </g>
+      <path class="ln" d="M132 90 H148" marker-end="url(#f45a)"/><path class="ln" d="M278 90 H294" marker-end="url(#f45a)"/><path class="ln" d="M424 90 H440" marker-end="url(#f45a)"/><path class="ln" d="M570 90 H586" marker-end="url(#f45a)"/>
+      <path class="ln-dash" d="M507 150 V196 H215 V154" marker-end="url(#f45a)"/>
+      <text x="361" y="216" text-anchor="middle" class="t-muted" font-size="12.5">Check fails? Fix the prompt, not only the wording, so the saved version works next time</text>
+      <text x="361" y="240" text-anchor="middle" class="t-accent" font-size="12.5" font-weight="600">Steps 1, 4 and 5 are yours. Step 3 is where the assistant saves you time.</text>
+    </svg>
+    <figcaption><b>Figure 4.6 · Plan → Prompt → Run → Check → Save.</b> The loop from Check back to Prompt is the one that builds a library: every time you correct the prompt instead of the output, the next run starts better.</figcaption>
+  </figure>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 196" role="img" aria-label="Who does what: you plan with a canvas, you brief, the assistant drafts, you check against the source with a magnifier, you save the prompt into the library">
+      <defs><marker id="m4-f7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <!-- plan -->
+      <g transform="translate(30,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-paper" x="90" y="52" width="32" height="42" rx="4"/><rect class="b-soft" x="98" y="48" width="16" height="8" rx="3"/>
+      <path class="ill-line" d="M96 66h20M96 76h16M96 86h20" style="stroke-width:2"/>
+      <!-- prompt -->
+      <g transform="translate(174,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-bubble" x="218" y="18" width="52" height="30" rx="8"/><path class="ill-bubble" d="M224 46l-6 10 14-8z"/>
+      <path class="ill-line" d="M226 29h36M226 38h26" style="stroke-width:2"/>
+      <!-- run -->
+      <g transform="translate(326,30)">
+        <path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/>
+        <rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/>
+        <circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/>
+        <path class="ill-line-accent" d="M24 42q8 6 16 0"/>
+        <rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/>
+      </g>
+      <!-- check -->
+      <g transform="translate(462,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <circle cx="534" cy="62" r="12" class="ill-line-accent" style="stroke-width:3"/><path class="ill-line-accent" d="M543 71l9 9"/>
+      <!-- save -->
+      <rect class="ill-paper" x="618" y="56" width="74" height="42" rx="6"/><rect class="b-green" x="630" y="34" width="50" height="30" rx="5"/>
+      <path class="ill-line" d="M638 44h34M638 54h24" style="stroke-width:2"/>
+      <text x="655" y="88" text-anchor="middle" class="t-muted" font-size="10">library</text>
+      <!-- arrows -->
+      <path class="ln" d="M128 104 H164" marker-end="url(#m4-f7a)"/><path class="ln" d="M272 104 H316" marker-end="url(#m4-f7a)"/><path class="ln" d="M398 104 H452" marker-end="url(#m4-f7a)"/><path class="ln" d="M560 104 H606" marker-end="url(#m4-f7a)"/>
+      <g text-anchor="middle">
+        <text x="72" y="132" font-size="13.5" font-weight="600">1 · Plan</text><text x="72" y="150" class="t-muted" font-size="11.5">You fill the canvas</text>
+        <text x="216" y="132" font-size="13.5" font-weight="600">2 · Prompt</text><text x="216" y="150" class="t-muted" font-size="11.5">You write the brief</text>
+        <text x="358" y="132" font-size="13.5" font-weight="600" class="t-accent">3 · Run</text><text x="358" y="150" class="t-muted" font-size="11.5">The assistant drafts</text>
+        <text x="504" y="132" font-size="13.5" font-weight="600">4 · Check</text><text x="504" y="150" class="t-muted" font-size="11.5">You check the source</text>
+        <text x="655" y="132" font-size="13.5" font-weight="600">5 · Save</text><text x="655" y="150" class="t-muted" font-size="11.5">You keep the prompt</text>
+      </g>
+      <text x="360" y="184" text-anchor="middle" class="t-muted" font-size="12.5">The assistant saves time in one step. The judgement in the other four is yours.</text>
+    </svg>
+    <figcaption><b>Figure 4.7 · Who does what.</b> The same five steps, with the people in them. Only step 3 belongs to the assistant.</figcaption>
+  </figure>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Step</th><th>Ask yourself</th><th>Covered in</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Plan</strong></td><td>What exactly am I producing, for whom, and what happens if it is wrong? Is the material safe to paste into this tool?</td><td><a href="01-foundations.html#safety">01.8</a></td></tr>
+      <tr><td><strong>Prompt</strong></td><td>Which framework fits? Have I given the source, the format and a way out (“write not stated”)?</td><td><a href="02-prompt-anatomy.html">Module 02</a></td></tr>
+      <tr><td><strong>Run</strong></td><td>Did I answer the interview questions properly? Do I need examples, steps or a chain?</td><td><a href="03-techniques.html">Module 03</a></td></tr>
+      <tr><td><strong>Check</strong></td><td>Have I traced every number, name, date, quote and commitment to the source?</td><td><a href="03-techniques.html">Module 03</a></td></tr>
+      <tr><td><strong>Save</strong></td><td>Would I use this again? What would a colleague need to reuse it?</td><td><a href="#library">04.6</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 04.6 -->
+<section id="library">
+  <h2><span class="sec-num">04.6</span>Building a prompt library</h2>
+  <p>A prompt that worked once is worth saving; a prompt that a colleague can pick up and use without asking you is worth far more. The difference is a few lines of description around the prompt itself. A library entry has six parts.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 330" role="img" aria-label="Anatomy of a prompt library entry with six labelled parts">
+      <rect class="b-surface" x="10" y="10" width="420" height="310" rx="12"/>
+      <rect class="b-accent" x="26" y="26" width="388" height="34" rx="7"/>
+      <text x="40" y="48" class="t-head" font-size="15.5">Variance commentary · monthly</text>
+      <rect class="b-soft" x="26" y="68" width="388" height="30" rx="7"/>
+      <text x="40" y="88" font-size="12.5">When: month-end, after the variance table is final</text>
+      <rect class="b-soft" x="26" y="106" width="185" height="30" rx="7"/>
+      <text x="40" y="126" font-size="12.5">Framework: Microsoft</text>
+      <rect class="b-soft" x="219" y="106" width="195" height="30" rx="7"/>
+      <text x="231" y="126" font-size="12.5">Needs: table, notes, last month</text>
+      <rect class="b-violet" x="26" y="144" width="388" height="118" rx="7"/>
+      <text x="40" y="166" class="t-mono" font-size="11.5">Goal: draft commentary for [MONTH]…</text>
+      <text x="40" y="186" class="t-mono" font-size="11.5">Context: for [AUDIENCE], who want causes…</text>
+      <text x="40" y="206" class="t-mono" font-size="11.5">Source: the variance table and notes…</text>
+      <text x="40" y="226" class="t-mono" font-size="11.5">Expectations: one paragraph per line over</text>
+      <text x="40" y="246" class="t-mono" font-size="11.5">[THRESHOLD]; "cause to be confirmed"…</text>
+      <rect class="b-rose" x="26" y="270" width="388" height="36" rx="7"/>
+      <text x="40" y="293" font-size="12.5">Verify: totals recalculated; every cause in the notes</text>
+      <g font-size="13">
+        <path class="ln-dash" d="M414 43 H470"/><text x="478" y="40" font-weight="600">1 · Name</text><text x="478" y="57" class="t-muted" font-size="12">the task, findable by search</text>
+        <path class="ln-dash" d="M414 83 H470"/><text x="478" y="88" font-weight="600">2 · When to use it</text>
+        <path class="ln-dash" d="M414 121 H470"/><text x="478" y="118" font-weight="600">3 · Framework · 4 · Inputs</text><text x="478" y="135" class="t-muted" font-size="12">what you must have before running</text>
+        <path class="ln-dash" d="M414 203 H470"/><text x="478" y="200" font-weight="600">5 · The prompt</text><text x="478" y="217" class="t-muted" font-size="12">specifics replaced by [PLACEHOLDERS]</text>
+        <path class="ln-dash" d="M414 288 H470"/><text x="478" y="285" font-weight="600">6 · What to verify</text><text x="478" y="302" class="t-muted" font-size="12">the check that makes it safe to reuse</text>
+      </g>
+    </svg>
+    <figcaption><b>Figure 4.8 · Anatomy of a library entry.</b> The prompt is only one of six parts. “When to use it” and “what to verify” are what let someone else use it safely.</figcaption>
+  </figure>
+
+  <div class="prompt"><div class="prompt-bar"><span>Library entry template</span><span class="pb-actions"><button class="copy-btn" type="button">Copy template</button></span></div>
+<pre><b>Name:</b> <span class="ph">[CLEAR TASK NAME]</span>
+<b>When to use it:</b> <span class="ph">[THE SITUATION, IN ONE LINE]</span>
+<b>Framework:</b> <span class="ph">[RTF / CO-STAR / MICROSOFT / CRIT]</span>
+<b>Inputs needed:</b> <span class="ph">[FILES, FACTS OR DECISIONS YOU MUST HAVE FIRST]</span>
+<b>Prompt:</b>
+<span class="ph">[THE PROMPT, WITH EVERY CASE-SPECIFIC DETAIL REPLACED BY [PLACEHOLDERS]]</span>
+<b>Verify:</b> <span class="ph">[NUMBERS / NAMES / DATES / POLICY / COMMITMENTS / TONE]</span>
+<b>Owner and last reviewed:</b> <span class="ph">[NAME, DATE]</span></pre></div>
+
+  <h3>Personal library, then team library</h3>
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 150" role="img" aria-label="Prompts move from a single use, to a personal library, to a shared team library, reviewed regularly">
+      <defs><marker id="f46b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g font-size="13">
+        <rect class="b-soft" x="6" y="30" width="150" height="74" rx="10"/><text x="81" y="58" text-anchor="middle" font-weight="600">A prompt worked</text><text x="81" y="80" text-anchor="middle" class="t-muted" font-size="12">on a real task</text>
+        <rect class="b-accent" x="190" y="30" width="150" height="74" rx="10"/><text x="265" y="58" text-anchor="middle" font-weight="600">Personal library</text><text x="265" y="80" text-anchor="middle" class="t-muted" font-size="12">placeholders, use note</text>
+        <rect class="b-teal" x="374" y="30" width="150" height="74" rx="10"/><text x="449" y="58" text-anchor="middle" font-weight="600">Used three times</text><text x="449" y="80" text-anchor="middle" class="t-muted" font-size="12">by you, still good</text>
+        <rect class="b-green" x="558" y="30" width="156" height="74" rx="10"/><text x="636" y="58" text-anchor="middle" font-weight="600">Team library</text><text x="636" y="80" text-anchor="middle" class="t-muted" font-size="12">shared, owned, reviewed</text>
+      </g>
+      <path class="ln" d="M156 67 H186" marker-end="url(#f46b)"/><path class="ln" d="M340 67 H370" marker-end="url(#f46b)"/><path class="ln" d="M524 67 H554" marker-end="url(#f46b)"/>
+      <text x="360" y="136" text-anchor="middle" class="t-muted" font-size="12.5">Keep the team library in a place everyone already opens: a OneNote section, a SharePoint list or a Teams wiki tab</text>
+    </svg>
+    <figcaption><b>Figure 4.9 · From one good answer to a team asset.</b> A prompt earns a place in the shared library once it has worked more than once and has an owner who keeps it current.</figcaption>
+  </figure>
+
+  <div class="block tip"><div class="bh">Start from the starter library</div>
+    <p>The <a href="../prompt-library.html">Prompt library</a> in Part III has ready-made entries for every function, searchable by function and framework. Copy one, adapt it to your team, and add it to your own library with a line on when to use it.</p>
+  </div>
+</section>
+
+<!-- 04.7 -->
+<section id="capstone">
+  <h2><span class="sec-num">04.7</span>The capstone</h2>
+  <p>The capstone is one real task from your own work, completed from start to finish with the framework that suits it, and checked before you call it finished. There is no written test: completion is judged on what you produce. If you are learning alone you assess yourself and ask a colleague to confirm the last point; in a group, the trainer reviews it.</p>
+
+  <h3>What makes a good capstone task</h3>
+  <div class="grid g3">
+    <div class="card t-green"><h4>Real</h4><p>Something on your list this week, not an invented exercise. Due soon is better.</p></div>
+    <div class="card t-accent"><h4>Bounded</h4><p>One deliverable with a clear “done”: an email, a procedure, a brief, a table, a deck.</p></div>
+    <div class="card t-amber"><h4>Safe</h4><p>Non-confidential or allowed in your approved tool. Not a final legal, HR, financial or safety decision.</p></div>
+  </div>
+
+  <h3>The capstone canvas</h3>
+  <p>Fill this in before you type a prompt. It takes a few lines, and it is where most of the quality comes from.</p>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>The work</h4>
+      <ul><li><strong>Deliverable:</strong> what exactly will exist at the end?</li><li><strong>Audience:</strong> who will read or use it?</li><li><strong>Decision or action:</strong> what will they do with it?</li><li><strong>Source:</strong> which file, thread or data should it come from?</li></ul></div>
+    <div class="card t-rose"><h4>The controls</h4>
+      <ul><li><strong>Framework:</strong> which one, and why?</li><li><strong>Must not invent:</strong> dates, figures, promises, names?</li><li><strong>Removed before pasting:</strong> what restricted data did you take out?</li><li><strong>Verification:</strong> what will you check, against what?</li></ul></div>
+  </div>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 250" role="img" aria-label="A filled capstone canvas on a clipboard for a one-page supplier setup procedure">
+      <g transform="translate(40,120)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-paper" x="140" y="16" width="430" height="226" rx="10"/>
+      <rect class="b-soft" x="315" y="8" width="80" height="18" rx="6"/>
+      <text x="160" y="50" class="t-head" font-size="17">Capstone canvas</text>
+      <g font-size="12">
+        <text x="160" y="76" font-weight="600">Deliverable</text><text x="320" y="76" class="t-accent">One-page SOP: new supplier setup</text>
+        <text x="160" y="97" font-weight="600">Audience</text><text x="320" y="97" class="t-accent">New procurement staff</text>
+        <text x="160" y="118" font-weight="600">Decision or action</text><text x="320" y="118" class="t-accent">Follow it without asking</text>
+        <text x="160" y="139" font-weight="600">Source</text><text x="320" y="139" class="t-accent">My rough process notes</text>
+        <text x="160" y="160" font-weight="600">Framework and why</text><text x="320" y="160" class="t-accent">CRIT: exceptions are in my head</text>
+        <text x="160" y="181" font-weight="600">Must not invent</text><text x="320" y="181" class="t-accent">Approval thresholds, owners</text>
+        <text x="160" y="202" font-weight="600">Removed first</text><text x="320" y="202" class="t-accent">Real supplier names</text>
+        <text x="160" y="223" font-weight="600">Verification</text><text x="320" y="223" class="t-accent">Thresholds against the notes</text>
+      </g>
+      <path class="ln-dash" d="M160 84H550M160 105H550M160 126H550M160 147H550M160 168H550M160 189H550M160 210H550" style="stroke-width:1"/>
+      <circle class="b-green" cx="630" cy="104" r="22" stroke-width="2"/>
+      <path d="M620 104l7 7 14-15" class="ln-accent" style="stroke:var(--green);stroke-width:3"/>
+      <text x="630" y="148" text-anchor="middle" class="t-green" font-size="12.5" font-weight="600">Ready to</text>
+      <text x="630" y="166" text-anchor="middle" class="t-green" font-size="12.5" font-weight="600">prompt</text>
+    </svg>
+    <figcaption><b>Figure 4.10 · A filled canvas.</b> Eight short lines, written before any prompt. This is the canvas for the example in “Imagine this” below. Every line feeds a part of the prompt or the check.</figcaption>
+  </figure>
+
+  <h3 id="assessment">How it is assessed</h3>
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 200" role="img" aria-label="Four assessment points; meet at least three, and safe use is mandatory">
+      <g font-size="13">
+        <rect class="b-accent" x="6" y="20" width="164" height="118" rx="12"/>
+        <text x="88" y="50" text-anchor="middle" class="t-head" font-size="16">Framework</text><text x="88" y="69" text-anchor="middle" class="t-head" font-size="16">used properly</text>
+        <text x="88" y="96" text-anchor="middle" class="t-muted" font-size="12">Suits the task; context a</text><text x="88" y="112" text-anchor="middle" class="t-muted" font-size="12">stranger could start from</text>
+        <rect class="b-teal" x="184" y="20" width="164" height="118" rx="12"/>
+        <text x="266" y="50" text-anchor="middle" class="t-head" font-size="16">Output</text><text x="266" y="69" text-anchor="middle" class="t-head" font-size="16">checked</text>
+        <text x="266" y="96" text-anchor="middle" class="t-muted" font-size="12">You can show what you</text><text x="266" y="112" text-anchor="middle" class="t-muted" font-size="12">verified, and how</text>
+        <rect class="b-green" x="362" y="20" width="164" height="118" rx="12" stroke-width="3"/>
+        <text x="444" y="50" text-anchor="middle" class="t-head" font-size="16">Safe use</text>
+        <rect class="solid-green" x="404" y="60" width="80" height="20" rx="10"/><text x="444" y="74" text-anchor="middle" class="t-on" font-size="11">MANDATORY</text>
+        <text x="444" y="102" text-anchor="middle" class="t-muted" font-size="12">Nothing restricted by</text><text x="444" y="118" text-anchor="middle" class="t-muted" font-size="12">policy went into the tool</text>
+        <rect class="b-amber" x="540" y="20" width="174" height="118" rx="12"/>
+        <text x="627" y="50" text-anchor="middle" class="t-head" font-size="16">Usable</text><text x="627" y="69" text-anchor="middle" class="t-head" font-size="16">result</text>
+        <text x="627" y="96" text-anchor="middle" class="t-muted" font-size="12">Could be used at work</text><text x="627" y="112" text-anchor="middle" class="t-muted" font-size="12">with light editing</text>
+      </g>
+      <text x="360" y="172" text-anchor="middle" font-size="14" font-weight="600">Complete = at least 3 of 4, and safe use must be one of them.</text>
+      <text x="360" y="192" text-anchor="middle" class="t-muted" font-size="12.5">On your own: assess yourself, then ask a colleague to read the result cold and confirm it is usable.</text>
+    </svg>
+    <figcaption><b>Figure 4.11 · The four points.</b> A brilliant result that involved pasting restricted data is not a pass. A safe, checked result that needed a second try is.</figcaption>
+  </figure>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Point</th><th>What to look for</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Framework used properly</strong></td><td>The framework suits the task. The context is specific enough for a stranger to start from, and where CRIT was used the interview was answered in full.</td></tr>
+      <tr><td><strong>Output checked</strong></td><td>The participant can show what they verified and how.</td></tr>
+      <tr><td><strong>Safe use</strong> <span class="badge practise">mandatory</span></td><td>Nothing restricted by company policy went into the tool.</td></tr>
+      <tr><td><strong>Usable result</strong></td><td>The output could be used at work with light editing.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block imagine"><div class="bh">Imagine this</div>
+    <p>An operations coordinator picks this week's supplier-onboarding procedure as their capstone. The canvas says: deliverable, a one-page SOP; audience, new procurement staff; source, their rough notes; must not invent, approval thresholds. They use CRIT, answer five interview questions about exceptions, and mark two steps [TO CONFIRM] where the notes were silent. A colleague reads it cold and follows it without asking a question. That is a pass on all four points, and a prompt worth saving.</p>
+  </div>
+</section>
+
+<!-- 04.8 -->
+<section id="thirty-days">
+  <h2><span class="sec-num">04.8</span>Thirty days of practice</h2>
+  <p>The modules show what good looks like. The habit comes from using it on real work in the weeks that follow. Plan on about twenty minutes a week: one task from your own work each week, and a look back at the end.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 190" role="img" aria-label="Timeline: week 1 frameworks, week 2 interview and options, week 3 premortem and verification, week 4 library, day 30 review">
+      <path class="ln" d="M30 70 H690" stroke-width="3"/>
+      <g font-size="12.5">
+        <circle class="solid-accent" cx="60" cy="70" r="11"/><text x="60" y="44" text-anchor="middle" class="t-mono t-accent" font-size="12">WEEK 1</text>
+        <text x="60" y="104" text-anchor="middle" font-weight="600">Frameworks</text><text x="60" y="122" text-anchor="middle" class="t-muted" font-size="12">3 real tasks:</text><text x="60" y="138" text-anchor="middle" class="t-muted" font-size="12">one RTF, one CRIT</text>
+        <circle class="solid-violet" cx="210" cy="70" r="11"/><text x="210" y="44" text-anchor="middle" class="t-mono t-violet" font-size="12">WEEK 2</text>
+        <text x="210" y="104" text-anchor="middle" font-weight="600">Interview + options</text><text x="210" y="122" text-anchor="middle" class="t-muted" font-size="12">on a document or</text><text x="210" y="138" text-anchor="middle" class="t-muted" font-size="12">decision that matters</text>
+        <circle class="solid-rose" cx="360" cy="70" r="11"/><text x="360" y="44" text-anchor="middle" class="t-mono t-rose" font-size="12">WEEK 3</text>
+        <text x="360" y="104" text-anchor="middle" font-weight="600">Premortem + checks</text><text x="360" y="122" text-anchor="middle" class="t-muted" font-size="12">a real plan; log three</text><text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12">things you verified</text>
+        <circle class="solid-teal" cx="510" cy="70" r="11"/><text x="510" y="44" text-anchor="middle" class="t-mono t-teal" font-size="12">WEEK 4</text>
+        <text x="510" y="104" text-anchor="middle" font-weight="600">Grow the library</text><text x="510" y="122" text-anchor="middle" class="t-muted" font-size="12">two more prompts,</text><text x="510" y="138" text-anchor="middle" class="t-muted" font-size="12">each with "when to use"</text>
+        <circle class="solid-green" cx="660" cy="70" r="14"/><text x="660" y="44" text-anchor="middle" class="t-mono t-green" font-size="12">DAY 30</text>
+        <text x="660" y="104" text-anchor="middle" font-weight="600">Review</text><text x="660" y="122" text-anchor="middle" class="t-muted" font-size="12">one success and</text><text x="660" y="138" text-anchor="middle" class="t-muted" font-size="12">one failure</text>
+      </g>
+      <text x="360" y="178" text-anchor="middle" class="t-muted" font-size="12.5">About twenty minutes a week, on real work. The review is a short look back through your practice log.</text>
+    </svg>
+    <figcaption><b>Figure 4.12 · Four weeks and a review.</b> Each week practises one idea from the modules on your own work, so the skill sticks to the tasks you actually do.</figcaption>
+  </figure>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>When</th><th>Practice task</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Week 1</strong></td><td>Use a framework on three real tasks: at least one with RTF and one with CRIT. Keep the best prompt.</td><td>One prompt added to the library</td></tr>
+      <tr><td><strong>Week 2</strong></td><td>On one document or decision that matters, use the interview step and ask for options before a recommendation.</td><td>A two-line note: what the questions brought out that you had not written down</td></tr>
+      <tr><td><strong>Week 3</strong></td><td>Run a premortem on a real plan. Keep a short verification log: three things you checked and what you found.</td><td>The premortem output and the log</td></tr>
+      <tr><td><strong>Week 4</strong></td><td>Add two more prompts to the library, each with a line on when to use it.</td><td>Two prompts added</td></tr>
+      <tr><td><strong>Day 30</strong></td><td>Review: one success and one failure, and which prompts become standard. A team does this together; an individual does it with a colleague or manager.</td><td>An agreed library and, for a team, a short summary for the sponsor</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block takeaway"><div class="bh">What “done” looks like at Day 30</div>
+    <p>You can name two tasks you now do regularly with AI, and you have added at least five prompts to the library. For a team, the trainer sends the sponsor a one-page summary of what the team uses AI for and where it still needs support.</p>
+  </div>
+</section>
+
+<!-- 04.9 -->
+<section id="next-steps">
+  <h2><span class="sec-num">04.9</span>Next steps and certification</h2>
+  <p>This handbook is complete in itself and needs no exam. For those who want to go further, these are the natural next steps.</p>
+
+  <figure class="fig scene scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="A staircase of next steps: this handbook, Microsoft Learn paths, course MS-4005, then exam AB-730">
+      <defs><marker id="m4-f9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-accent"/></marker></defs>
+      <rect class="b-soft" x="16" y="160" width="160" height="60" rx="10"/>
+      <text x="30" y="184" class="t-head" font-size="15">This handbook</text>
+      <text x="30" y="204" class="t-muted" font-size="11.5">four modules and labs</text>
+      <g transform="translate(66,94)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="b-blue" x="190" y="122" width="160" height="98" rx="10"/>
+      <text x="204" y="146" class="t-head" font-size="14.5">Microsoft Learn</text>
+      <text x="204" y="164" class="t-head" font-size="14.5">learning paths</text>
+      <text x="204" y="186" class="t-muted" font-size="11.5">free, self-paced,</text>
+      <text x="204" y="202" class="t-muted" font-size="11.5">app by app</text>
+      <rect class="b-accent" x="364" y="84" width="160" height="136" rx="10"/>
+      <text x="378" y="108" class="t-head" font-size="14.5">Course MS-4005</text>
+      <text x="378" y="130" class="t-muted" font-size="11.5">instructor-led, for</text>
+      <text x="378" y="146" class="t-muted" font-size="11.5">teams with Copilot</text>
+      <text x="378" y="162" class="t-muted" font-size="11.5">licences</text>
+      <rect class="b-green" x="538" y="46" width="168" height="174" rx="10"/>
+      <text x="552" y="70" class="t-head" font-size="14.5">Exam AB-730</text>
+      <text x="552" y="92" class="t-muted" font-size="11.5">Microsoft Certified:</text>
+      <text x="552" y="108" class="t-muted" font-size="11.5">AI Business Professional</text>
+      <text x="552" y="130" class="t-muted" font-size="11.5">needs separate study</text>
+      <path d="M120 86 C 220 60, 380 40, 610 26" class="ln-accent" style="stroke-dasharray:6 5" marker-end="url(#m4-f9a)"/>
+      <text x="196" y="102" class="t-accent" font-size="12" font-weight="600">optional, in any order</text>
+    </svg>
+    <figcaption><b>Figure 4.13 · Where to go next.</b> Each step goes deeper than the one before it. None is required: the thirty days of practice on your own work matter more than any course.</figcaption>
+  </figure>
+  <div class="grid g2">
+    <div class="card t-blue"><h4>Microsoft Learn (free, self-paced)</h4>
+      <p><a href="https://learn.microsoft.com/en-us/training/paths/craft-effective-prompts-copilot-microsoft-365">Craft effective prompts for Microsoft 365 Copilot</a> goes deeper into Copilot in each app. <a href="https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat">Explore Microsoft 365 Copilot Chat</a> does the same for Copilot Chat. Work through the modules for the two or three apps you use most.</p></div>
+    <div class="card t-accent"><h4>Course MS-4005</h4>
+      <p><a href="https://learn.microsoft.com/en-us/training/courses/ms-4005">Craft effective prompts for Microsoft 365 Copilot</a>: Microsoft's instructor-led course on prompting in Copilot, suited to teams that hold Copilot licences and want to go further.</p></div>
+    <div class="card t-green"><h4>Certification: Exam AB-730</h4>
+      <p>Leads to the <strong>Microsoft Certified: AI Business Professional</strong> credential, aimed at business users of Copilot and generative AI. It covers a good deal more than this handbook and needs separate study.</p></div>
+    <div class="card t-amber"><h4>For team leaders</h4>
+      <p>Microsoft's short module <em>An executive's guide to crafting effective prompts in Microsoft 365 Copilot</em> is a useful follow-on for managers who want to use AI to test decisions.</p></div>
+  </div>
+  <p class="muted">Links and course codes change from time to time. See <a href="../references.html">References</a> and confirm each before relying on it.</p>
+</section>
+
+<!-- 04.10 -->
+<section id="from-the-trainer">
+  <h2>From the trainer</h2>
+  <div class="block voice"><div class="voice-head"><span class="avatar" aria-hidden="true">RR</span><div><b>From the trainer · Raushan Ranjan (MCT)</b><span>One entry from my own prompt library</span></div></div>
+    <p>My library is a plain document. Each entry has the same five parts, so a colleague can use it without asking me. Here is the one I use after every workshop. It is a template: the square brackets are filled from my notes each time.</p>
+    <div class="sample">
+      <span class="sample-label">Library entry</span>
+      <p><strong>Name:</strong> Workshop follow-up email<br>
+      <strong>Use it when:</strong> within a day of a workshop, to answer open questions and share resources<br>
+      <strong>Framework:</strong> CO-STAR<br>
+      <strong>Inputs needed:</strong> the list of questions people asked, the links I promised<br>
+      <strong>Check before sending:</strong> every link opens; no answer promises something I cannot deliver</p>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>Raushan’s template · CO-STAR</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre><b>Context:</b> I ran a prompt engineering workshop for [GROUP] on [DATE]. People asked these questions: [QUESTIONS]. I promised these resources: [LINKS].
+<b>Objective:</b> A follow-up that answers each question briefly and shares the resources.
+<b>Style:</b> Plain and practical.
+<b>Tone:</b> Warm and encouraging.
+<b>Audience:</b> Busy professionals who are new to AI assistants.
+<b>Response:</b> An email under 200 words: one line of thanks, the answers as short bullets, the links, and one suggested practice task for this week.</pre></div>
+    <p class="muted">Want to try it now? Fill the brackets with the workshop from the <a href="02-prompt-anatomy.html#from-the-trainer">Module 02 trainer example</a>: 24 finance and HR participants on 14 January. For the questions, try “Can I use Copilot Chat on my phone?” and “Where do I find the practice files again?”, and for the link, the handbook's prompt library.</p>
+  </div>
+</section>
+
+<section id="selfcheck">
+  <h2><span class="sec-num">04.10</span>Self-check</h2>
+  <div class="quiz">
+    <p class="q">You want minutes from yesterday's Teams meeting, with owners and dates. You have the Copilot licence. What is the best first move?</p>
+    <button class="quiz-option" data-correct="false" data-why="It works, but it is extra effort and risk: the licensed Copilot can already see the meeting.">Export the transcript and paste it into a public chatbot.</button>
+    <button class="quiz-option" data-correct="true" data-why="Copilot in Teams can see the meeting. Ask for decisions, actions and open questions, and tell it to write “not agreed” where no owner or date was set.">Ask Copilot in Teams for decisions, actions and open questions, with “not agreed” for gaps.</button>
+    <button class="quiz-option" data-correct="false" data-why="Without a source the assistant can only guess what was said.">Ask Copilot Chat to “write minutes for yesterday's logistics meeting”.</button>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </div>
+  <div class="selfcheck">
+    <details><summary>What are the six parts of a good prompt library entry?</summary><p>Name, when to use it, framework, inputs needed, the prompt with placeholders, and what to verify. Add an owner and a review date for a team library.</p></details>
+    <details><summary>Your capstone result is excellent, but you pasted a customer's personal data into an unapproved tool to get it. Is it complete?</summary><p>No. Safe use is mandatory. Meeting three of the four points is required, and safe use must be one of them.</p></details>
+    <details><summary>The check step finds an invented date. Should you fix the date in the output or fix the prompt?</summary><p>Both, but fixing the prompt matters more: add the source and a “write not stated” instruction, so the saved version does not make the same mistake next time.</p></details>
+    <details><summary>Which framework would you reach for to turn a variance table into commentary for a finance lead?</summary><p>Microsoft's four parts: the answer must come from the table and the owner notes, so naming the Source and setting Expectations (“cause to be confirmed” where the notes are silent) does most of the work.</p></details>
+    <details><summary>What should you be able to say at the Day 30 review?</summary><p>Two tasks you now do regularly with AI, and at least five prompts you have added to the library, with one success and one failure to learn from.</p></details>
+  </div>
+
+  <div class="block takeaway"><div class="bh">Mindset takeaway</div>
+    <p>The value is not in one clever answer. It is in a checked result you would put your name to, and a saved prompt that makes the next one faster.</p>
+  </div>
+
+  <div class="block next">
+    <div><strong>Now practise it.</strong> Lab 04 has one lab for each function, an Excel exercise and the capstone, with expected outputs.</div>
+    <a class="btn primary" href="../labs/lab-04.html">Open Lab 04 →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="03-techniques.html"><small>Previous</small>← Module 03 · Techniques, Patterns and Limitations</a>
+  <a class="next" href="../prompt-library.html"><small>Part III · Keep</small>Prompt library →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

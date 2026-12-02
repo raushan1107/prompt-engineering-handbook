@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="Module 03: zero-shot and few-shot prompting, step-by-step analysis, prompt chaining, templates, critique, premortems and how to verify AI output before use.">
+<meta name="author" content="Raushan Ranjan">
+<meta name="keywords" content="prompt engineering, prompt engineering handbook, prompt engineering for business, prompt engineering for non-technical professionals, ChatGPT prompts, Claude prompts, Microsoft 365 Copilot prompts, CRIT framework, CO-STAR framework, RTF prompt, AI at work, Raushan Ranjan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4b3fb5">
+<link rel="canonical" href="https://raushan1107.github.io/prompt-engineering-handbook/modules/03-techniques.html">
+<link rel="author" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="me" href="https://github.com/raushan1107">
+<link rel="me" href="https://www.linkedin.com/in/raushanranjan/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prompting at Work">
+<meta property="og:title" content="Prompting Techniques: Few-Shot, Chaining, Premortem, Verification · Prompting at Work">
+<meta property="og:description" content="Module 03: zero-shot and few-shot prompting, step-by-step analysis, prompt chaining, templates, critique, premortems and how to verify AI output before use.">
+<meta property="og:url" content="https://raushan1107.github.io/prompt-engineering-handbook/modules/03-techniques.html">
+<meta property="og:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prompting Techniques: Few-Shot, Chaining, Premortem, Verification · Prompting at Work">
+<meta name="twitter:description" content="Module 03: zero-shot and few-shot prompting, step-by-step analysis, prompt chaining, templates, critique, premortems and how to verify AI output before use.">
+<meta name="twitter:image" content="https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "name": "Prompting Techniques: Few-Shot, Chaining, Premortem, Verification",
+   "headline": "Prompting Techniques, Patterns and Limitations",
+   "description": "Module 03: zero-shot and few-shot prompting, step-by-step analysis, prompt chaining, templates, critique, premortems and how to verify AI output before use.",
+   "url": "https://raushan1107.github.io/prompt-engineering-handbook/modules/03-techniques.html",
+   "inLanguage": "en-GB",
+   "author": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan"
+   },
+   "isPartOf": {
+    "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
+   },
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
+   "learningResourceType": "Chapter",
+   "educationalLevel": "Beginner to intermediate",
+   "position": 3,
+   "teaches": [
+    "Zero-shot prompting",
+    "Few-shot prompting",
+    "Prompt chaining",
+    "Premortem with AI",
+    "Verifying AI output"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Prompting at Work",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Module 03 · Techniques",
+     "item": "https://raushan1107.github.io/prompt-engineering-handbook/modules/03-techniques.html"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#raushan-ranjan",
+   "name": "Raushan Ranjan",
+   "honorificSuffix": "MCT",
+   "jobTitle": "Microsoft Certified Trainer",
+   "url": "https://www.linkedin.com/in/raushanranjan/",
+   "sameAs": [
+    "https://github.com/raushan1107",
+    "https://www.linkedin.com/in/raushanranjan/"
+   ],
+   "knowsAbout": [
+    "Prompt engineering",
+    "Generative AI",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude",
+    "AI agents",
+    "Microsoft Azure",
+    "GitHub Copilot"
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Prompting Techniques: Few-Shot, Chaining, Premortem, Verification · Prompting at Work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-base=".." data-page="read">
+<div id="site-header"></div>
+<main id="main">
+<div class="page has-toc" data-toc-title="Module 03">
+<article class="content">
+
+<header class="chapter-head">
+  <div class="crumbs"><a href="../index.html">Handbook</a> / <a href="../index.html#read">Part I · Read</a> / Module 03</div>
+  <span class="eyebrow">Module 03</span>
+  <h1>Prompting Techniques, Patterns and Limitations</h1>
+  <p class="lead">A framework gets the brief right. A technique decides how the work is done: by example, step by step, in stages, or by having the assistant test your thinking. This module covers the techniques that matter most at work, the mistakes that undo them, and how to check what comes back.</p>
+  <div class="hero-meta">
+    <span class="chip accent">Techniques</span><span class="chip">Few-shot</span><span class="chip">Prompt chaining</span><span class="chip">Premortem</span><span class="chip">Verification</span>
+  </div>
+  <hr class="rule">
+</header>
+
+<nav class="toc-inline" data-auto></nav>
+
+<!-- 03.1 -->
+<section id="outcomes">
+  <h2><span class="sec-num">03.1</span>What this module gives you</h2>
+  <p>After Module 02 your prompts have the right ingredients. Many tasks still go wrong: the assistant applies your categories inconsistently, jumps to a conclusion without showing why, or tries to do a whole report in one go. The techniques here fix those problems. The second half of the module is about limits: the common mistakes, the invented facts, and the checks you run before anything leaves your hands.</p>
+  <div class="grid g2">
+    <div class="card"><h4>By the end you can</h4>
+      <ul>
+        <li>Pick a suitable technique: ask directly, give examples, or work step by step.</li>
+        <li>Break a large task into a chain of smaller prompts you can review.</li>
+        <li>Use the assistant to challenge a plan with a premortem and a critique.</li>
+        <li>Recognise invented facts and check output before using it.</li>
+      </ul>
+    </div>
+    <div class="card"><h4>Practise it in</h4>
+      <p><a href="../labs/lab-03.html">Workbook · Lab 03</a>: classify tickets with examples, find the cause of a process delay, run a premortem, build an SOP in stages and check a policy answer.</p>
+      <p class="muted">Keep one real plan of your own or your team's in mind. The premortem works best on something you actually care about.</p>
+    </div>
+  </div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 200" role="img" aria-label="You hand the assistant a brief; it can work using five techniques; you verify the result before it is used">
+      <defs><marker id="m3-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g transform="translate(14,70)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <text x="42" y="150" text-anchor="middle" class="t-muted" font-size="12">you</text>
+      <rect class="b-accent" x="82" y="84" width="120" height="32" rx="16"/>
+      <text x="142" y="105" text-anchor="middle" font-size="12.5" font-weight="600">The brief (02)</text>
+      <path class="ln" d="M206 100 H234" marker-end="url(#m3-a1)"/>
+      <g transform="translate(240,66)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <text x="272" y="150" text-anchor="middle" class="t-muted" font-size="12">assistant</text>
+      <path class="ln-dash" d="M306 98 L380 34 M306 98 L380 68 M306 98 L380 102 M306 98 L380 136 M306 98 L380 170"/>
+      <g font-size="13">
+        <rect class="b-surface" x="380" y="20" width="190" height="28" rx="8"/><text x="392" y="38" class="t-mono t-accent" font-size="11.5">03.3</text><text x="432" y="39">Show examples</text>
+        <rect class="b-surface" x="380" y="54" width="190" height="28" rx="8"/><text x="392" y="72" class="t-mono t-accent" font-size="11.5">03.4</text><text x="432" y="73">Work step by step</text>
+        <rect class="b-surface" x="380" y="88" width="190" height="28" rx="8"/><text x="392" y="106" class="t-mono t-accent" font-size="11.5">03.5</text><text x="432" y="107">Work in stages</text>
+        <rect class="b-surface" x="380" y="122" width="190" height="28" rx="8"/><text x="392" y="140" class="t-mono t-accent" font-size="11.5">03.6</text><text x="432" y="141">Template · critique</text>
+        <rect class="b-surface" x="380" y="156" width="190" height="28" rx="8"/><text x="392" y="174" class="t-mono t-accent" font-size="11.5">03.7</text><text x="432" y="175">Test the thinking</text>
+      </g>
+      <path class="ln" d="M576 100 H604" marker-end="url(#m3-a1)"/>
+      <g transform="translate(616,66)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g>
+      <circle class="solid-green" cx="668" cy="128" r="11"/>
+      <path d="M662 128l4 4 8-9" style="stroke:var(--surface);stroke-width:2.5;fill:none;stroke-linecap:round"/>
+      <text x="643" y="160" text-anchor="middle" class="t-muted" font-size="12">checked (03.10)</text>
+    </svg>
+    <figcaption><b>Figure 3.1 · The toolkit in this module.</b> The brief from Module 02 goes in. You then choose how the work is done (by example, step by step, in stages, from a template, or by challenging the plan), and you check the result before anyone relies on it.</figcaption>
+  </figure>
+</section>
+
+<!-- 03.2 -->
+<section id="frameworks-vs-techniques">
+  <h2><span class="sec-num">03.2</span>Frameworks and techniques: two different jobs</h2>
+  <p>It is easy to confuse the two. A <strong>framework</strong> (RTF, CO-STAR, Microsoft's four parts, CRIT) is a checklist for <em>what goes into the brief</em>. A <strong>technique</strong> is a way of <em>getting the work done</em>: showing examples, asking for the reasoning, splitting the job into stages. You use both together. A CRIT prompt can include examples; an RTF prompt can ask for step-by-step working.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="Frameworks shape the brief, techniques shape how the work is done, and together they produce a better answer">
+      <defs><marker id="f32a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-accent"/></marker></defs>
+      <rect class="b-accent" x="10" y="14" width="280" height="96" rx="12"/>
+      <text x="28" y="42" class="t-head t-accent" font-size="17">Framework: what goes in</text>
+      <text x="28" y="66" font-size="13.5">Context · Role · Task · Format</text>
+      <text x="28" y="86" class="t-muted" font-size="13">Audience · Source · Interview</text>
+      <text x="28" y="102" class="t-muted" font-size="12">Module 02</text>
+      <rect class="b-teal" x="10" y="122" width="280" height="96" rx="12"/>
+      <text x="28" y="150" class="t-head t-teal" font-size="17">Technique: how it is done</text>
+      <text x="28" y="174" font-size="13.5">Examples · Steps · Stages</text>
+      <text x="28" y="194" class="t-muted" font-size="13">Template · Critique · Premortem</text>
+      <text x="28" y="210" class="t-muted" font-size="12">This module</text>
+      <path class="ln-accent" d="M296 62 C360 62 360 110 410 112" marker-end="url(#f32a)"/>
+      <path class="ln-accent" d="M296 170 C360 170 360 122 410 120" marker-end="url(#f32a)"/>
+      <rect class="b-green" x="416" y="74" width="294" height="84" rx="12"/>
+      <text x="436" y="104" class="t-head t-green" font-size="17">A dependable result</text>
+      <text x="436" y="128" font-size="13.5">Right content, done the right way,</text>
+      <text x="436" y="147" font-size="13.5">in a form you can check.</text>
+    </svg>
+    <figcaption><b>Figure 3.2 · Two levers.</b> When an answer disappoints, ask first whether an ingredient was missing (a framework problem), then whether the work needed a different method (a technique problem).</figcaption>
+  </figure>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Technique</th><th>Reach for it when</th><th>Section</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Ask directly</strong> (zero-shot)</td><td>The task is common and the format is clear.</td><td>03.3</td></tr>
+      <tr><td><strong>Give examples</strong> (few-shot)</td><td>You need consistent labels, a house style or a particular level of detail.</td><td>03.3</td></tr>
+      <tr><td><strong>Step by step</strong></td><td>The task is analysis or reasoning and you need to see how it got there.</td><td>03.4</td></tr>
+      <tr><td><strong>Prompt chaining</strong></td><td>The output is long or has distinct stages: a report, a procedure, a process document.</td><td>03.5</td></tr>
+      <tr><td><strong>Template</strong></td><td>You will do the same task again next week.</td><td>03.6</td></tr>
+      <tr><td><strong>Critique</strong></td><td>You have a draft and want it improved, not replaced.</td><td>03.6</td></tr>
+      <tr><td><strong>Premortem, options, argue against, assumptions</strong></td><td>You are about to commit to a plan or a decision.</td><td>03.7</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 03.3 -->
+<section id="zero-few">
+  <h2><span class="sec-num">03.3</span>Ask directly, or show examples</h2>
+  <p>Most prompts are <strong>zero-shot</strong>: you describe the task and the assistant does it with no examples. That is fine for common tasks with an obvious shape, like “turn these notes into bullet points”. It breaks down when the right answer depends on <em>your</em> conventions: how your team labels tickets, what your house style sounds like, how much detail a summary should carry.</p>
+  <p><strong>Few-shot</strong> prompting fixes this by showing two to five worked examples before the real task. The assistant infers the rule from the examples, including rules you would struggle to write down.</p>
+
+  <div class="block def"><div class="bh">Definition</div>
+    <p><strong>Zero-shot</strong>: the task is described, with no examples. <strong>Few-shot</strong>: the task is described and a few input-and-answer pairs are included to show exactly what is wanted. (“Shot” simply means “example”.)</p>
+  </div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 232" role="img" aria-label="Left: with no examples the assistant guesses categories. Right: shown three labelled examples, it applies your rule.">
+      <defs><marker id="m3-b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="b-soft" x="6" y="6" width="350" height="220" rx="14"/>
+      <text x="22" y="32" class="t-head" font-size="15.5">Zero-shot: no examples</text>
+      <g transform="translate(20,46)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-bubble" x="84" y="52" width="160" height="30" rx="10"/>
+      <text x="96" y="72" font-size="12.5">“Sort these tickets.”</text>
+      <g transform="translate(268,44)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <g font-size="12.5">
+        <rect class="b-surface" x="20" y="120" width="156" height="26" rx="7"/><text x="30" y="138" class="t-rose">T-104 → Other?</text>
+        <rect class="b-surface" x="186" y="120" width="156" height="26" rx="7"/><text x="196" y="138" class="t-rose">T-106 → Account?</text>
+        <rect class="b-surface" x="20" y="154" width="156" height="26" rx="7"/><text x="30" y="172" class="t-rose">T-110 → Other?</text>
+        <rect class="b-surface" x="186" y="154" width="156" height="26" rx="7"/><text x="196" y="172" class="t-rose">T-107 → Other?</text>
+      </g>
+      <text x="22" y="208" class="t-muted" font-size="12.5">It has to guess your conventions.</text>
+
+      <rect class="b-soft" x="364" y="6" width="350" height="220" rx="14"/>
+      <text x="380" y="32" class="t-head" font-size="15.5">Few-shot: examples first</text>
+      <g transform="translate(378,46)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="b-amber" x="442" y="48" width="84" height="18" rx="5"/><text x="484" y="61" text-anchor="middle" class="t-amber" font-size="11" font-weight="700">Billing</text>
+      <rect class="b-blue" x="442" y="70" width="84" height="18" rx="5"/><text x="484" y="83" text-anchor="middle" class="t-blue" font-size="11" font-weight="700">Access</text>
+      <rect class="b-violet" x="442" y="92" width="84" height="18" rx="5"/><text x="484" y="105" text-anchor="middle" class="t-violet" font-size="11" font-weight="700">Hardware</text>
+      <path class="ln" d="M532 79 H622" marker-end="url(#m3-b1)"/>
+      <text x="577" y="72" text-anchor="middle" class="t-muted" font-size="11">+ one rule</text>
+      <g transform="translate(628,44)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <g font-size="12.5">
+        <rect class="b-surface" x="378" y="120" width="156" height="26" rx="7"/><text x="388" y="138" class="t-green">T-104 → Billing ✓</text>
+        <rect class="b-surface" x="544" y="120" width="156" height="26" rx="7"/><text x="554" y="138" class="t-green">T-106 → Billing ✓</text>
+        <rect class="b-surface" x="378" y="154" width="156" height="26" rx="7"/><text x="388" y="172" class="t-green">T-110 → Billing ✓</text>
+        <rect class="b-surface" x="544" y="154" width="156" height="26" rx="7"/><text x="554" y="172" class="t-amber">Flags doubt: T-107</text>
+      </g>
+      <text x="380" y="208" class="t-muted" font-size="12.5">It applies the rule your examples show.</text>
+    </svg>
+    <figcaption><b>Figure 3.3 · Guessing versus following your rule.</b> The same tickets, the same assistant. Without examples it invents its own categories and changes its mind between runs. With three labelled examples and one rule for the awkward case, it follows your convention and tells you where it is unsure.</figcaption>
+  </figure>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 260" role="img" aria-label="Three classified example tickets teach a rule that the model applies to a new ticket">
+      <defs><marker id="f33a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <text x="10" y="20" class="t-mono t-muted" font-size="12">YOUR EXAMPLES</text>
+      <rect class="b-surface" x="10" y="30" width="260" height="56" rx="10"/>
+      <text x="24" y="53" font-size="13">“Charged twice for January”</text>
+      <rect class="b-amber" x="24" y="61" width="66" height="18" rx="5"/><text x="57" y="74" text-anchor="middle" class="t-amber" font-size="11.5" font-weight="700">Billing</text>
+      <rect class="b-surface" x="10" y="96" width="260" height="56" rx="10"/>
+      <text x="24" y="119" font-size="13">“Reset link says it has expired”</text>
+      <rect class="b-blue" x="24" y="127" width="66" height="18" rx="5"/><text x="57" y="140" text-anchor="middle" class="t-blue" font-size="11.5" font-weight="700">Access</text>
+      <rect class="b-surface" x="10" y="162" width="260" height="56" rx="10"/>
+      <text x="24" y="185" font-size="13">“Display flashes with the dock”</text>
+      <rect class="b-violet" x="24" y="193" width="76" height="18" rx="5"/><text x="62" y="206" text-anchor="middle" class="t-violet" font-size="11.5" font-weight="700">Hardware</text>
+      <path class="ln" d="M276 124 H306" marker-end="url(#f33a)"/>
+      <rect class="b-accent" x="312" y="74" width="196" height="100" rx="12"/>
+      <text x="410" y="104" text-anchor="middle" class="t-head t-accent" font-size="15.5">The rule it infers</text>
+      <text x="410" y="128" text-anchor="middle" font-size="12">money and invoices → Billing</text>
+      <text x="410" y="146" text-anchor="middle" font-size="12">sign-in and users → Access</text>
+      <text x="410" y="164" text-anchor="middle" font-size="12">physical devices → Hardware</text>
+      <path class="ln" d="M512 124 H540" marker-end="url(#f33a)"/>
+      <text x="546" y="20" class="t-mono t-muted" font-size="12">NEW TICKET</text>
+      <rect class="b-surface" x="546" y="80" width="168" height="88" rx="10"/>
+      <text x="560" y="104" font-size="13">“Three keys stopped</text>
+      <text x="560" y="122" font-size="13">working after the</text>
+      <text x="560" y="140" font-size="13">laptop update”</text>
+      <rect class="b-violet" x="560" y="146" width="76" height="16" rx="5"/><text x="598" y="158" text-anchor="middle" class="t-violet" font-size="11" font-weight="700">Hardware</text>
+      <text x="10" y="246" class="t-muted" font-size="13">Edge cases need their own example or rule: is “change the company name on invoices” Billing or Other?</text>
+    </svg>
+    <figcaption><b>Figure 3.4 · Examples teach the rule.</b> You never wrote “physical devices go to Hardware”. The examples showed it. Choose examples that cover each category and at least one awkward case.</figcaption>
+  </figure>
+
+  <p>Try it: the prompt below carries three labelled examples and one rule; the sample material underneath holds the seven tickets still to classify. <strong>Copy prompt + sample</strong> copies both, ready to paste.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Few-shot · ticket classification</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-tickets">Copy prompt + sample</button></span></div>
+<pre><b>Task:</b> Classify each ticket below as Billing, Access, Hardware or Other, and give a one-line reason.
+Here are three examples of how I want it done:
+
+T-101 | Charged twice | Billing | Payment taken twice for one invoice.
+T-102 | Cannot sign in | Access | Password reset link not working.
+T-103 | Screen flickers | Hardware | Physical display fault with the dock.
+
+Rule for edge cases: anything about what appears on an invoice is Billing.
+<b>Format:</b> a table with ticket, category and reason.
+Now classify the tickets that follow.</pre></div>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>customer-tickets.csv (T-104 to T-110)</span><span class="doc-tag">Sample material</span>
+      <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/customer-tickets.csv" download>Download</a></div>
+<pre id="m3-tickets" data-doc-label="TICKETS:">ticket_id,subject,description
+T-104,Change company name,"Please update the legal company name shown on future invoices."
+T-105,Export missing,"I cannot find yesterday's CSV export in the reports page."
+T-106,Refund status,"Support approved a refund last week. When will it reach my account?"
+T-107,Keyboard keys,"Three keys stopped working after the laptop update."
+T-108,New user access,"Please add Priya to our workspace with viewer access."
+T-109,Dark mode,"Do you plan to add dark mode?"
+T-110,Tax amount,"Why is the tax on this invoice different from last month?"</pre>
+  </div>
+  <p class="muted">Expected: T-104, T-106 and T-110 Billing (the invoice rule settles T-104); T-105 and T-109 Other; T-107 Hardware; T-108 Access. The full walkthrough is <a href="../labs/lab-03.html#ex-3-1">Exercise 3.1</a>.</p>
+
+  <div class="block tip"><div class="bh">Choosing good examples</div>
+    <ul>
+      <li><strong>Two to five</strong> is enough. More examples cost space in the context window and rarely help.</li>
+      <li><strong>Cover every category</strong>, otherwise the assistant under-uses the one it never saw.</li>
+      <li><strong>Include a hard case</strong>, and state the rule that settles it.</li>
+      <li><strong>Vary the examples.</strong> If all three are short, every answer will be short.</li>
+      <li>For style, paste one or two past pieces you liked and say “match this”.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 03.4 -->
+<section id="step-by-step">
+  <h2><span class="sec-num">03.4</span>Step by step: making the reasoning visible</h2>
+  <p>When the task is analysis (why is a process slow, what does this data suggest, which option is better) a direct question tends to get a confident conclusion with nothing underneath it. Asking the assistant to work <strong>step by step</strong> does two things. It usually improves the answer, because each step builds on the last. More importantly, it gives you something to <em>check</em>: the method, the evidence and the assumptions are on the page.</p>
+
+  <div class="compare">
+    <div class="weak"><h4>Asks for a conclusion</h4>
+      <blockquote>Why are our supplier requests taking so long?</blockquote>
+      <ul><li>Returns plausible general causes (“lack of automation”, “communication gaps”)</li><li>No link to your data</li><li>Nothing to verify</li></ul>
+    </div>
+    <div class="strong"><h4>Asks for visible working</h4>
+      <blockquote>Work through this step by step. First calculate the time spent in each stage for each case. Then say which stage takes longest. Then list possible causes, the evidence that would confirm or rule out each, and which three to check first.</blockquote>
+      <ul><li>Each stage is calculated and can be checked</li><li>Causes are framed as hypotheses</li><li>You know what to check next</li></ul>
+    </div>
+  </div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 222" role="img" aria-label="The assistant fills in a four-step worksheet; you tick off each step after checking it">
+      <g transform="translate(14,76)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <text x="46" y="162" text-anchor="middle" class="t-muted" font-size="12">shows</text>
+      <rect class="ill-paper" x="100" y="10" width="440" height="202" rx="8"/>
+      <text x="120" y="36" class="t-head" font-size="15.5">Visible working</text>
+      <g font-size="13.5">
+        <circle class="solid-accent" cx="132" cy="64" r="11"/><text x="132" y="69" text-anchor="middle" class="t-on" font-size="12">1</text><text x="152" y="69">Hours per stage for each case (table)</text>
+        <circle class="solid-accent" cx="132" cy="104" r="11"/><text x="132" y="109" text-anchor="middle" class="t-on" font-size="12">2</text><text x="152" y="109">Largest stage overall: approval</text>
+        <circle class="solid-accent" cx="132" cy="144" r="11"/><text x="132" y="149" text-anchor="middle" class="t-on" font-size="12">3</text><text x="152" y="149">Cautions: weekend gap, only 8 cases</text>
+        <circle class="solid-accent" cx="132" cy="184" r="11"/><text x="132" y="189" text-anchor="middle" class="t-on" font-size="12">4</text><text x="152" y="189">Causes as hypotheses, with evidence</text>
+      </g>
+      <g>
+        <rect class="b-surface" x="500" y="53" width="22" height="22" rx="5"/><path d="M505 64l4 4 8-9" style="stroke:var(--green);stroke-width:2.5;fill:none;stroke-linecap:round"/>
+        <rect class="b-surface" x="500" y="93" width="22" height="22" rx="5"/><path d="M505 104l4 4 8-9" style="stroke:var(--green);stroke-width:2.5;fill:none;stroke-linecap:round"/>
+        <rect class="b-surface" x="500" y="133" width="22" height="22" rx="5"/><path d="M505 144l4 4 8-9" style="stroke:var(--green);stroke-width:2.5;fill:none;stroke-linecap:round"/>
+        <rect class="b-amber" x="500" y="173" width="22" height="22" rx="5"/>
+      </g>
+      <path class="ln-dash" d="M596 110 H530"/>
+      <g transform="translate(602,74)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <text x="630" y="158" text-anchor="middle" class="t-muted" font-size="12.5">you check</text>
+      <text x="630" y="175" text-anchor="middle" class="t-muted" font-size="12.5">each step</text>
+    </svg>
+    <figcaption><b>Figure 3.5 · A worksheet you can check.</b> Asking for the working turns one confident sentence into four steps, each of which you can tick off or challenge. The last box stays open until the evidence is in: a hypothesis is not yet a finding.</figcaption>
+  </figure>
+
+  <h3>What to ask for</h3>
+  <div class="grid g2">
+    <div class="card t-accent"><h4>The method</h4><p>“Show your calculation for each case.” “Explain how you grouped these.”</p></div>
+    <div class="card t-teal"><h4>The evidence</h4><p>“For each finding, quote the row or line it comes from.”</p></div>
+    <div class="card t-amber"><h4>The assumptions</h4><p>“List anything you assumed that is not in the data.”</p></div>
+    <div class="card t-violet"><h4>Fact versus hypothesis</h4><p>“Separate what the data shows from what might explain it.”</p></div>
+  </div>
+
+  <div class="block trap"><div class="bh">Common trap</div>
+    <p>Visible working is not proof. The assistant can show a neat calculation with a wrong number in it. Step-by-step output is <em>easier</em> to check, not already checked. Recalculate anything that matters, ideally in Excel.</p>
+  </div>
+</section>
+
+<!-- 03.5 -->
+<section id="chaining">
+  <h2><span class="sec-num">03.5</span>Prompt chaining: working in stages</h2>
+  <p>Asking for “analyse the data, decide what it means, write the report and make the slides” in one prompt produces something long, shallow and hard to review. If the analysis was wrong, everything built on it is wrong too, and you will not see where. <strong>Prompt chaining</strong> splits the job into a sequence of smaller prompts, each with an output you review before the next one starts.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 210" role="img" aria-label="Four stages: extract, analyse, decide, communicate, with a review gate after each">
+      <defs><marker id="f35a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <rect class="b-teal" x="6" y="30" width="138" height="78" rx="12"/>
+      <text x="75" y="60" text-anchor="middle" class="t-head" font-size="16.5">1 · Extract</text>
+      <text x="75" y="82" text-anchor="middle" class="t-muted" font-size="12">facts and gaps</text>
+      <text x="75" y="98" text-anchor="middle" class="t-muted" font-size="12">from the source</text>
+      <rect class="b-blue" x="194" y="30" width="138" height="78" rx="12"/>
+      <text x="263" y="60" text-anchor="middle" class="t-head" font-size="16.5">2 · Analyse</text>
+      <text x="263" y="82" text-anchor="middle" class="t-muted" font-size="12">patterns; fact vs</text>
+      <text x="263" y="98" text-anchor="middle" class="t-muted" font-size="12">hypothesis</text>
+      <rect class="b-amber" x="382" y="30" width="138" height="78" rx="12"/>
+      <text x="451" y="60" text-anchor="middle" class="t-head" font-size="16.5">3 · Decide</text>
+      <text x="451" y="82" text-anchor="middle" class="t-muted" font-size="12">options against</text>
+      <text x="451" y="98" text-anchor="middle" class="t-muted" font-size="12">criteria</text>
+      <rect class="b-green" x="570" y="30" width="144" height="78" rx="12"/>
+      <text x="642" y="60" text-anchor="middle" class="t-head" font-size="16.5">4 · Communicate</text>
+      <text x="642" y="82" text-anchor="middle" class="t-muted" font-size="12">draft for the</text>
+      <text x="642" y="98" text-anchor="middle" class="t-muted" font-size="12">audience</text>
+      <path class="ln" d="M144 69 H190" marker-end="url(#f35a)"/>
+      <path class="ln" d="M332 69 H378" marker-end="url(#f35a)"/>
+      <path class="ln" d="M520 69 H566" marker-end="url(#f35a)"/>
+      <g>
+        <rect class="solid-accent" x="155" y="122" width="28" height="28" rx="4" transform="rotate(45 169 136)"/>
+        <rect class="solid-accent" x="343" y="122" width="28" height="28" rx="4" transform="rotate(45 357 136)"/>
+        <rect class="solid-accent" x="531" y="122" width="28" height="28" rx="4" transform="rotate(45 545 136)"/>
+        <text x="169" y="141" text-anchor="middle" class="t-on" font-size="12">✓</text>
+        <text x="357" y="141" text-anchor="middle" class="t-on" font-size="12">✓</text>
+        <text x="545" y="141" text-anchor="middle" class="t-on" font-size="12">✓</text>
+      </g>
+      <path class="ln-dash" d="M169 76 V118"/><path class="ln-dash" d="M357 76 V118"/><path class="ln-dash" d="M545 76 V118"/>
+      <text x="360" y="182" text-anchor="middle" font-size="13.5">At every gate: “Stop and wait for my review before continuing.”</text>
+      <text x="360" y="202" text-anchor="middle" class="t-muted" font-size="12.5">You correct stage 1 before stage 2 builds on it.</text>
+    </svg>
+    <figcaption><b>Figure 3.6 · A chain with review gates.</b> Each stage's output becomes the next stage's input, after you have checked it. Errors are caught where they start, not after they have spread through a whole report.</figcaption>
+  </figure>
+
+  <h3>The simplest chain: outline first</h3>
+  <p>For any long document (a procedure, a report, a training guide) agree the outline before any section is written. Then build one section at a time.</p>
+  <ol class="steps">
+    <li><strong>Outline.</strong> “Propose an outline with section headings and one line on what each covers. Do not write the sections yet. List any information you are missing.”</li>
+    <li><strong>Fix the outline.</strong> Add, remove and reorder. Answer the missing-information questions.</li>
+    <li><strong>Build.</strong> “Write section 2 only, using the agreed outline and the notes.”</li>
+    <li><strong>Assemble and check.</strong> Ask for the full document, then run the verification checklist (03.10).</li>
+  </ol>
+
+  <div class="block plain"><div class="bh">In plain words</div>
+    <p>Do not ask a new colleague for a finished report on day one. Ask for the facts, then their view, then their recommendation, then the write-up, and look at each before they move on. Prompt chaining is that, with an assistant.</p>
+  </div>
+</section>
+
+<!-- 03.6 -->
+<section id="template-critique">
+  <h2><span class="sec-num">03.6</span>Two reusable patterns: template and critique</h2>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 252" role="img" aria-label="Left: a template is a prompt with blanks to fill each time. Right: a critique marks the weak points of a draft before anything is rewritten.">
+      <text x="10" y="18" class="t-mono t-accent" font-size="11.5">TEMPLATE</text>
+      <rect class="ill-paper" x="10" y="28" width="340" height="196" rx="8"/>
+      <g font-size="13">
+        <text x="26" y="62">Goal: status report for</text>
+        <rect class="b-amber" x="196" y="47" width="110" height="22" rx="5"/><text x="251" y="62" text-anchor="middle" class="t-mono t-amber" font-size="11.5">TEAM</text>
+        <text x="26" y="100">Context: it goes to</text>
+        <rect class="b-amber" x="172" y="85" width="120" height="22" rx="5"/><text x="232" y="100" text-anchor="middle" class="t-mono t-amber" font-size="11.5">AUDIENCE</text>
+        <text x="26" y="138">Source: this week's updates</text>
+        <text x="26" y="176">Expectations: 3 highlights, risks,</text>
+        <text x="26" y="200">next week's plan, under 250 words</text>
+      </g>
+      <text x="180" y="244" text-anchor="middle" class="t-muted" font-size="12.5">Fill the brackets; reuse it every week</text>
+
+      <text x="380" y="18" class="t-mono t-rose" font-size="11.5">CRITIQUE</text>
+      <rect class="ill-paper" x="380" y="28" width="250" height="196" rx="8"/>
+      <path class="ill-line" d="M396 60h200M396 84h170M396 108h210M396 132h150M396 156h200M396 180h120M396 204h180"/>
+      <ellipse cx="450" cy="60" rx="54" ry="12" style="fill:none;stroke:var(--rose);stroke-width:2"/>
+      <path d="M396 140h150" style="stroke:var(--rose);stroke-width:2;fill:none"/>
+      <path d="M396 186 l40 -12 l40 12 l40 -12" style="stroke:var(--rose);stroke-width:2;fill:none"/>
+      <circle class="solid-rose" cx="614" cy="60" r="9"/><text x="614" y="64" text-anchor="middle" class="t-on" font-size="11">1</text>
+      <circle class="solid-rose" cx="614" cy="134" r="9"/><text x="614" y="138" text-anchor="middle" class="t-on" font-size="11">2</text>
+      <circle class="solid-rose" cx="614" cy="180" r="9"/><text x="614" y="184" text-anchor="middle" class="t-on" font-size="11">3</text>
+      <text x="636" y="64" class="t-rose" font-size="12">vague</text>
+      <text x="636" y="138" class="t-rose" font-size="12">no date</text>
+      <text x="636" y="184" class="t-rose" font-size="12">no ask</text>
+      <text x="505" y="244" text-anchor="middle" class="t-muted" font-size="12.5">Critique first, then fix what you agree with</text>
+    </svg>
+    <figcaption><b>Figure 3.7 · Two reusable patterns.</b> A template is a prompt that worked, with the parts that change each time turned into blanks. A critique is a red pen: the assistant marks what is weak and why, and you decide what to change.</figcaption>
+  </figure>
+
+  <h3>The template pattern</h3>
+  <p>When a prompt works, keep it. Replace the details that change each time with <code>[PLACEHOLDERS]</code> in square brackets, and add a line saying when to use it. Next week you fill in the brackets instead of starting from a blank box. This is how a personal prompt library starts (Module 04).</p>
+  <div class="prompt"><div class="prompt-bar"><span>Template · weekly status report (fill the brackets before use)</span><span class="pb-actions"><button class="copy-btn" type="button">Copy template</button></span></div>
+<pre><b>Goal:</b> write this week's status report for <span class="ph">[TEAM OR PROJECT]</span>.
+<b>Context:</b> it goes to <span class="ph">[AUDIENCE]</span>, who read it on a phone.
+<b>Source:</b> this week's updates and last week's report, which follow this prompt.
+<b>Expectations:</b> the same format as last week: three highlights, risks and issues with owner, next week's plan; under 250 words.
+Flag any figure that differs from last week by more than 10 per cent.</pre></div>
+
+  <h4>The same template, filled in</h4>
+  <p>Here the brackets are filled for the ticketing-platform project you will meet in Lab 03, and the two source documents sit underneath. <strong>Copy prompt + sample</strong> copies the prompt with both documents attached.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Worked example · weekly status report</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-updates,m3-lastweek">Copy prompt + sample</button></span></div>
+<pre><b>Goal:</b> write this week's status report for the move to the new ticketing platform.
+<b>Context:</b> it goes to the head of customer support, who reads it on a phone.
+<b>Source:</b> this week's updates and last week's report, which follow this prompt.
+<b>Expectations:</b> the same format as last week: three highlights, risks and issues with owner, next week's plan; under 250 words.
+Flag any figure that differs from last week by more than 10 per cent.
+Use only the updates. If an owner or date is missing, write "not stated".</pre></div>
+  <div class="grid g2">
+    <div class="doc" style="margin:0">
+      <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>this-week-updates.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-updates" data-doc-label="THIS WEEK'S UPDATES:">TICKETING PLATFORM MOVE · UPDATES THIS WEEK (fictional)
+- Workflows built: 14 of 22.
+- Vendor still has not supplied the data-migration mapping. Chased again; vendor says "next week".
+- Trial migration of 500 sample tickets planned for 8 April, only if the mapping arrives.
+- Two workflow owners on leave 1 to 7 April. Deputy named for one of them; not for the other.
+- Training bookings: 96 of 120 agents booked.
+- Legal review of the data-processing agreement: still no finish date.</pre>
+    </div>
+    <div class="doc" style="margin:0">
+      <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>last-week-report.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-lastweek" data-doc-label="LAST WEEK'S REPORT:">STATUS REPORT · LAST WEEK (fictional)
+Highlights
+- Workflows built: 9 of 22.
+- Contract signed on 14 March.
+- Training invitations sent; 80 of 120 agents booked.
+Risks and issues
+- Migration mapping late. Owner: vendor manager.
+- Legal review date unknown. Owner: project lead.
+Next week
+- Build six more workflows; chase the mapping; book training rooms.</pre>
+    </div>
+  </div>
+  <details class="reveal expected"><summary>What a good answer does</summary><div class="rv">
+    <ul>
+      <li>Keeps last week's three headings, and stays under 250 words.</li>
+      <li>Flags the two figures that moved by more than 10 per cent: workflows built 9 → 14 (up 56%) and agents booked 80 → 96 (up 20%).</li>
+      <li>Lists the missing mapping, the uncovered leave and the open legal review as risks, with owners where last week named one and “not stated” where nobody is named (the second deputy).</li>
+      <li>Does not invent a mapping date, a legal finish date or a go-live change.</li>
+    </ul>
+  </div></details>
+
+  <h3>The critique pattern</h3>
+  <p>When you already have a draft, do not ask for a rewrite straight away. A rewrite replaces your judgement with the assistant's and loses what was good. Ask for a <strong>critique first</strong>, decide which points you agree with, then ask for changes to those points only.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Critique before rewrite</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-draft">Copy prompt + sample</button></span></div>
+<pre>Review the draft that follows as a busy operations director who has two minutes to read it.
+Do not rewrite it yet.
+List the five most important improvements, most important first.
+For each: what is wrong, why it matters to this reader, and a suggested fix.
+Then stop and wait for me to choose which ones to apply.</pre></div>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>draft-email.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-draft" data-doc-label="DRAFT:">Subject: Supplier setup
+
+Hi,
+
+As you know there have been a number of issues with supplier setup recently and people have been unhappy about how long things are taking. We have looked at this in some detail and there are lots of reasons, including documents, approvals, systems and also some people being away. We think a new portal might help a lot and could potentially be looked at in the next quarter or so if budget allows. It would be good to discuss this at some point.
+
+Let me know your thoughts.
+
+Thanks</pre>
+  </div>
+  <details class="reveal expected"><summary>What a good critique points out</summary><div class="rv">
+    <ul>
+      <li><strong>No clear ask.</strong> The director cannot tell what you want from them: a decision, a budget, a meeting?</li>
+      <li><strong>No facts.</strong> “A number of issues” and “how long things are taking” give no figures against the five-working-day target.</li>
+      <li><strong>Causes are a list, not a finding.</strong> Which reason matters most, and how do you know?</li>
+      <li><strong>Only one option, and it is the expensive one.</strong> Cheaper fixes (a complete-at-submission form, an owner for chasing documents) are not mentioned.</li>
+      <li><strong>Vague timing.</strong> “Next quarter or so”, “at some point”. Give a date and a next step.</li>
+    </ul>
+  </div></details>
+</section>
+
+<!-- 03.7 -->
+<section id="thinking">
+  <h2><span class="sec-num">03.7</span>Testing your own thinking</h2>
+  <p>The most valuable use of an assistant is often not producing text but <strong>challenging a plan</strong> before you commit to it. Four habits do most of the work.</p>
+
+  <h3 id="premortem">The premortem</h3>
+  <p>A post-mortem asks why something failed, after it has failed. A <strong>premortem</strong> asks the same question <em>before</em> you start. The method comes from the psychologist Gary Klein (“Performing a Project Premortem”, <em>Harvard Business Review</em>, September 2007). Imagining that failure has <em>already happened</em> makes people far more willing to name risks than asking “what could go wrong?”. Here, the assistant plays the part of the project team.</p>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 230" role="img" aria-label="Timeline from today to go-live to six months later when the plan has failed; reasons are traced back and prevented today">
+      <defs>
+        <marker id="f37a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker>
+        <marker id="f37b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-accent"/></marker>
+      </defs>
+      <path class="ln" d="M40 70 H680" marker-end="url(#f37a)"/>
+      <circle class="solid-accent" cx="60" cy="70" r="9"/>
+      <text x="60" y="44" text-anchor="middle" class="t-head" font-size="15">Today</text>
+      <text x="60" y="98" text-anchor="middle" class="t-muted" font-size="12">plan agreed</text>
+      <circle class="solid-blue" cx="330" cy="70" r="9"/>
+      <text x="330" y="44" text-anchor="middle" class="t-head" font-size="15">Go-live</text>
+      <circle class="solid-rose" cx="640" cy="70" r="11"/>
+      <text x="640" y="44" text-anchor="middle" class="t-head t-rose" font-size="15">It has failed</text>
+      <text x="640" y="98" text-anchor="middle" class="t-muted" font-size="12">imagined future</text>
+      <rect class="b-rose" x="430" y="120" width="280" height="96" rx="12"/>
+      <text x="446" y="144" class="t-rose" font-size="13.5" font-weight="600">2 · Why did it fail? (most likely first)</text>
+      <text x="446" y="166" font-size="12.5">· data mapping arrived late</text>
+      <text x="446" y="185" font-size="12.5">· not everyone was trained</text>
+      <text x="446" y="204" font-size="12.5">· no way to roll back</text>
+      <rect class="b-green" x="10" y="120" width="300" height="96" rx="12"/>
+      <text x="26" y="144" class="t-green" font-size="13.5" font-weight="600">3 · What can we do now to prevent each?</text>
+      <text x="26" y="166" font-size="12.5">· set a mapping deadline in the contract</text>
+      <text x="26" y="185" font-size="12.5">· add a fifth training session</text>
+      <text x="26" y="204" font-size="12.5">· write and test a rollback plan</text>
+      <path class="ln-accent" d="M424 168 H318" marker-end="url(#f37b)"/>
+      <text x="640" y="20" text-anchor="middle" class="t-mono t-muted" font-size="11.5">1 · JUMP AHEAD</text>
+    </svg>
+    <figcaption><b>Figure 3.8 · Looking back from a failure that has not happened yet.</b> Jump forward, explain the failure, then bring each reason back to today as a preventive action.</figcaption>
+  </figure>
+
+  <div class="prompt"><div class="prompt-bar"><span>Premortem</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-plan">Copy prompt + sample</button></span></div>
+<pre><b>Context:</b> The plan that follows moves our support team to a new ticketing platform by 1 June.
+<b>Role:</b> Act as a programme manager who has seen projects like this fail.
+<b>Task:</b> Assume it is six months from now and the plan has failed.
+List the most likely reasons, most likely first.
+For each, say which part of the plan it comes from and what we could do now to prevent it.
+Include only risks the plan itself gives grounds for.</pre></div>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>project-plan.txt</span><span class="doc-tag">Sample material</span>
+      <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/project-plan.txt" download>Download</a></div>
+<pre id="m3-plan" data-doc-label="PLAN:">PROJECT: Move support team to a new ticketing platform (fictional)
+Target date: 1 June
+
+Plan:
+1. Finalise contract by 15 March.
+2. Configure workflows from 16 March to 10 April.
+3. Migrate 40,000 open and closed tickets on 12 April.
+4. Train 120 agents in four sessions between 20 and 24 May.
+5. Freeze changes from 25 May.
+6. Go live for all regions on 1 June.
+
+Known facts:
+- Two workflow owners are on leave for the first week of April.
+- The vendor has not yet supplied the data-migration mapping.
+- The training environment can hold 25 learners at a time.
+- There is no stated rollback plan.
+- Support operates 24x7 in three time zones.
+- Legal review of the data-processing agreement has started but has no committed finish date.</pre>
+  </div>
+  <p class="muted">The expected answer, with every risk traced to a line of this plan, is in <a href="../labs/lab-03.html#ex-3-3">Exercise 3.3</a>.</p>
+
+  <h3>Options before a recommendation</h3>
+  <p>When you have only one idea, you tend to judge it against nothing. Ask for alternatives first, with trade-offs, and only then for a recommendation.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Options with trade-offs</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-sop">Copy prompt + sample</button></span></div>
+<pre>The notes that follow describe how we set up a new supplier today. The target is five working days once documents are complete, and requesters say it takes longer.
+Give me three ways to make it faster without weakening the finance and compliance checks, with the effort, benefit and risk of each.
+Then say which you would pick and why.
+Do not invent current cycle times or volumes.</pre></div>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>sop-rough-notes.txt</span><span class="doc-tag">Sample material</span>
+      <button class="doc-copy" type="button">Copy text</button><a class="doc-dl" href="../practice-files/sop-rough-notes.txt" download>Download</a></div>
+<pre id="m3-sop" data-doc-label="CURRENT PROCESS:">PROCESS: New supplier setup (fictional rough notes)
+
+Requester sends legal name, country, tax ID, bank letter and business reason.
+Procurement checks existing supplier list first.
+If duplicate, stop and tell requester.
+Finance validates tax ID and bank document.
+Compliance check needed for high-risk countries or expected annual spend over 50,000.
+Department head approves spend. CFO also approves if expected spend over 100,000.
+Procurement creates supplier in ERP, then sends supplier number to requester.
+Normal target: five working days after complete documents.
+Missing detail: Who owns chasing incomplete documents?
+Missing detail: What counts as acceptable bank evidence?
+Exception: Urgent supplier required for service restoration.
+Systems: RequestHub and ERP.</pre>
+  </div>
+
+  <h3>Make it argue against you</h3>
+  <p>Assistants tend to agree with whoever is asking. Turn that round by giving it a sceptical role and asking what that person would push back on. Swap the role for whoever will actually judge your work: a customer, an auditor, a regional manager.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Argue against</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-proposal">Copy prompt + sample</button></span></div>
+<pre>Review the proposal that follows as a sceptical finance head who is responsible for supplier payment controls.
+What would they push back on first? Be specific and do not soften it.</pre></div>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>portal-proposal.txt</span><span class="doc-tag">Sample material</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-proposal" data-doc-label="PROPOSAL:">PROPOSAL: Supplier self-service portal (fictional)
+
+What: move new-supplier setup to a self-service portal. Suppliers enter their own details and upload their bank evidence.
+Why: requesters say setup takes too long.
+Expected benefit: setup time falls from about two weeks to two days.
+Cost: to be confirmed.
+Start: next quarter.</pre>
+  </div>
+  <details class="reveal expected"><summary>What the sceptic should push back on</summary><div class="rv">
+    <ul>
+      <li>“About two weeks to two days”: where do these figures come from? Nothing has been measured.</li>
+      <li>Cost “to be confirmed”: no finance head approves a proposal without a cost.</li>
+      <li>Suppliers uploading their own bank evidence is a known fraud route. Who verifies it, and how?</li>
+      <li>Does the portal keep the compliance check and the 50,000 and 100,000 approval thresholds?</li>
+      <li>Were cheaper fixes for incomplete documents considered first?</li>
+    </ul>
+  </div></details>
+
+  <h3>Ask for the assumptions</h3>
+  <p>A confident answer rests on things it has assumed. Make them visible. This one is a <strong>follow-up</strong>: send it in the same chat, straight after any answer you are about to rely on, for example the options answer above. It needs no extra material.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Surface assumptions · follow-up in the same chat</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre>List the assumptions you made in that answer, and mark the ones I should verify.</pre></div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 240" role="img" aria-label="Three thinking tools: options as three forked paths, a sceptic challenging your proposal, and an iceberg of hidden assumptions under the answer">
+      <rect class="b-soft" x="6" y="6" width="228" height="228" rx="14"/>
+      <text x="20" y="32" class="t-head" font-size="15.5">Options first</text>
+      <circle class="solid-accent" cx="36" cy="130" r="8"/>
+      <path class="ln" d="M44 130 C90 130 90 70 130 70 M44 130 H130 M44 130 C90 130 90 190 130 190"/>
+      <rect class="b-green" x="132" y="56" width="92" height="28" rx="8"/><text x="142" y="75" font-size="12.5">A · cheap</text>
+      <rect class="b-surface" x="132" y="116" width="92" height="28" rx="8"/><text x="142" y="135" font-size="12.5">B · medium</text>
+      <rect class="b-surface" x="132" y="176" width="92" height="28" rx="8"/><text x="142" y="195" font-size="12.5">C · costly</text>
+      <text x="132" y="50" class="t-green" font-size="11.5" font-weight="600">★ start here</text>
+      <text x="120" y="224" text-anchor="middle" class="t-muted" font-size="11.5">effort · benefit · risk for each</text>
+
+      <rect class="b-soft" x="246" y="6" width="228" height="228" rx="14"/>
+      <text x="260" y="32" class="t-head" font-size="15.5">Argue against you</text>
+      <rect class="ill-bubble" x="300" y="46" width="166" height="44" rx="10"/>
+      <text x="312" y="65" font-size="12">“Where is the cost?</text>
+      <text x="312" y="81" font-size="12">Who checks the bank?”</text>
+      <g transform="translate(260,120)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <g transform="translate(326,120) scale(.85)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g>
+      <g transform="translate(400,120)"><circle class="b-rose" stroke-width="2" cx="28" cy="16" r="12"/><path class="b-rose" stroke-width="2" d="M6 60q0-24 22-24t22 24z"/></g>
+      <text x="288" y="204" text-anchor="middle" class="t-muted" font-size="11.5">you</text>
+      <text x="428" y="204" text-anchor="middle" class="t-rose" font-size="11.5">the sceptic</text>
+
+      <rect class="b-soft" x="486" y="6" width="228" height="228" rx="14"/>
+      <text x="500" y="32" class="t-head" font-size="15.5">Ask for assumptions</text>
+      <rect class="b-blue" x="488" y="110" width="224" height="122" rx="12" opacity=".7"/>
+      <path class="b-surface" d="M570 110 L600 72 L640 110 Z"/>
+      <path class="b-surface" d="M548 110 L522 168 L562 220 L662 220 L690 160 L664 110 Z"/>
+      <text x="606" y="64" text-anchor="middle" font-size="12" font-weight="600">the answer</text>
+      <text x="606" y="148" text-anchor="middle" class="t-muted" font-size="12">assumptions:</text>
+      <text x="606" y="168" text-anchor="middle" font-size="12">volumes, budget,</text>
+      <text x="606" y="186" text-anchor="middle" font-size="12">owners, dates</text>
+    </svg>
+    <figcaption><b>Figure 3.9 · Three more ways to test your thinking.</b> Ask for options before a recommendation, so your favourite is judged against something. Give the assistant a sceptic's role, so it stops agreeing with you. Ask for the assumptions, because most of what an answer rests on sits below the waterline.</figcaption>
+  </figure>
+
+  <div class="block imagine"><div class="bh">Imagine this</div>
+    <p>You are about to propose moving supplier setup to a new portal. Before the meeting, you ask the assistant for three options, then ask a “sceptical finance head” to attack your favourite. It points out that you have not costed the portal licence. Better to hear it from the assistant on Tuesday than from the finance head on Thursday.</p>
+  </div>
+</section>
+
+<!-- 03.8 -->
+<section id="mistakes">
+  <h2><span class="sec-num">03.8</span>Common prompting mistakes</h2>
+  <p>Nearly every disappointing answer comes from one of a short list of mistakes. Most of them are a missing ingredient (Module 02) or a technique that was not used (this module).</p>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 222" role="img" aria-label="Before: a vague request produces long, generic pages. After: a structured brief produces one page on target.">
+      <defs><marker id="m3-f1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <text x="10" y="20" class="t-mono t-rose" font-size="11.5">BEFORE</text>
+      <g transform="translate(14,30)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-bubble" x="80" y="40" width="212" height="34" rx="10"/>
+      <text x="92" y="62" font-size="12.5">“Write a report on delays.”</text>
+      <path class="ln" d="M296 57 H326" marker-end="url(#m3-f1)"/>
+      <g transform="translate(332,26)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <path class="ln" d="M400 57 H430" marker-end="url(#m3-f1)"/>
+      <rect class="ill-paper" x="440" y="24" width="50" height="60" rx="4"/>
+      <rect class="ill-paper" x="448" y="30" width="50" height="60" rx="4"/>
+      <rect class="ill-paper" x="456" y="36" width="50" height="60" rx="4"/>
+      <path class="ill-line" d="M464 52h34M464 62h30M464 72h34M464 82h24"/>
+      <text x="524" y="52" class="t-rose" font-size="12.5">Long, generic, and half</text>
+      <text x="524" y="70" class="t-rose" font-size="12.5">the request ignored</text>
+
+      <path class="ln-dash" d="M10 110 H710"/>
+
+      <text x="10" y="134" class="t-mono t-green" font-size="11.5">AFTER</text>
+      <g transform="translate(14,142)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="ill-bubble" x="80" y="148" width="212" height="44" rx="10"/>
+      <text x="92" y="166" font-size="12">Goal · audience · source</text>
+      <text x="92" y="183" font-size="12">format · definition of done</text>
+      <path class="ln" d="M296 170 H326" marker-end="url(#m3-f1)"/>
+      <g transform="translate(332,138)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <path class="ln" d="M400 170 H430" marker-end="url(#m3-f1)"/>
+      <g transform="translate(448,138)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g>
+      <circle class="solid-green" cx="500" cy="202" r="10"/>
+      <path d="M495 202l3.5 3.5 7-8" style="stroke:var(--surface);stroke-width:2.5;fill:none;stroke-linecap:round"/>
+      <text x="524" y="166" class="t-green" font-size="12.5">One page, on target,</text>
+      <text x="524" y="184" class="t-green" font-size="12.5">and easy to check</text>
+    </svg>
+    <figcaption><b>Figure 3.10 · Same assistant, different brief.</b> Most mistakes in the table below are visible in the top row: no goal, no audience, no source, no shape, no idea of when it is finished. Fix the brief, not the output.</figcaption>
+  </figure>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Mistake</th><th>What you see</th><th>The fix</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Vague ask</strong></td><td>A generic answer that could apply to anyone.</td><td>Add context, audience and purpose. If a new colleague could not start from it, it is not enough.</td></tr>
+      <tr><td><strong>Too much in one prompt</strong></td><td>Long, shallow output; parts of the request ignored.</td><td>One task per prompt. Chain the stages (03.5).</td></tr>
+      <tr><td><strong>No format</strong></td><td>Paragraphs when you needed a table; three pages when you needed five lines.</td><td>Say the shape: length, structure, sections, table columns.</td></tr>
+      <tr><td><strong>No source</strong></td><td>Facts that sound right but are not yours.</td><td>Paste, upload or name the source. Say “use only this”.</td></tr>
+      <tr><td><strong>No way out</strong></td><td>Gaps filled with guesses.</td><td>“If the document does not say, write ‘not stated’. Do not guess.”</td></tr>
+      <tr><td><strong>No definition of done</strong></td><td>Close but not usable, again and again.</td><td>“It is finished when it fits on one page, names an owner for every action and uses no jargon.”</td></tr>
+      <tr><td><strong>Patching instead of re-briefing</strong></td><td>Ten follow-ups, each fixing one word.</td><td>Fix the brief and run it again, or ask for a summary and start a fresh chat.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 03.9 -->
+<section id="invented">
+  <h2><span class="sec-num">03.9</span>Recognising invented facts, numbers and sources</h2>
+  <p>Module 01 explained why invention happens: the model predicts likely text, and where a fact is missing, a likely-sounding one fills the gap. In practice, inventions cluster in a few predictable places. Learn where they hide and you will catch most of them.</p>
+
+  <div class="grid g3">
+    <div class="card t-rose"><h4>Invented facts</h4><p>A date that was “maybe”, an owner nobody agreed, an approval that was only requested. Watch for anything that turns <em>uncertain</em> into <em>settled</em>.</p></div>
+    <div class="card t-amber"><h4>Made-up numbers</h4><p>Totals, percentages and averages that were never in the data, or were calculated wrongly. Plausible round numbers (“about 30%”) deserve the most suspicion.</p></div>
+    <div class="card t-violet"><h4>Made-up sources</h4><p>A report, policy clause, article or link that looks real and does not exist, or exists but does not say what is claimed. <strong>The assistant can invent a source as easily as a fact.</strong></p></div>
+  </div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 222" role="img" aria-label="A magnifying glass over an AI draft; four highlighted phrases are an invented date, a number not in the data, a source never given, and an owner and date not agreed">
+      <rect class="ill-paper" x="20" y="16" width="390" height="190" rx="8"/>
+      <text x="36" y="40" class="t-mono t-muted" font-size="11.5">AI DRAFT</text>
+      <g font-size="13">
+        <text x="36" y="73">Next review:</text>
+        <text x="36" y="109">Approval time fell by</text>
+        <text x="36" y="145">As set out in</text>
+        <text x="36" y="181">Kabir fixes logins by</text>
+        <rect class="b-rose" x="190" y="56" width="124" height="24" rx="5"/><text x="200" y="73" class="t-rose" font-weight="600">13 February.</text>
+        <rect class="b-rose" x="190" y="92" width="124" height="24" rx="5"/><text x="200" y="109" class="t-rose" font-weight="600">about 30%.</text>
+        <rect class="b-rose" x="190" y="128" width="124" height="24" rx="5"/><text x="200" y="145" class="t-rose" font-weight="600">policy HR-7.2</text>
+        <rect class="b-rose" x="190" y="164" width="124" height="24" rx="5"/><text x="200" y="181" class="t-rose" font-weight="600">Friday.</text>
+      </g>
+      <circle cx="252" cy="68" r="34" class="b-accent" style="fill-opacity:.18;stroke-width:3"/>
+      <path class="ill-line-accent" style="stroke-width:7" d="M276 44 L302 20"/>
+      <path class="ln-dash" d="M410 69 H440 M410 105 H440 M410 141 H440 M410 177 H440"/>
+      <g font-size="12.5">
+        <rect class="b-rose" x="440" y="54" width="270" height="30" rx="8"/><text x="454" y="74">Uncertain made certain (date)</text>
+        <rect class="b-rose" x="440" y="90" width="270" height="30" rx="8"/><text x="454" y="110">A number not in the data</text>
+        <rect class="b-rose" x="440" y="126" width="270" height="30" rx="8"/><text x="454" y="146">A source you never gave</text>
+        <rect class="b-rose" x="440" y="162" width="270" height="30" rx="8"/><text x="454" y="182">An owner and date not agreed</text>
+      </g>
+    </svg>
+    <figcaption><b>Figure 3.11 · Where inventions hide.</b> Read an AI draft with a magnifier on four things: dates, numbers, references and commitments. These are the places a likely-sounding detail most often replaces a missing one.</figcaption>
+  </figure>
+
+  <div class="block def"><div class="bh">Warning signs</div>
+    <ul>
+      <li>Details more specific than anything you supplied: a time, a percentage, a name.</li>
+      <li>Words like “confirmed”, “agreed” or “approved” where your source said “asked” or “expects”.</li>
+      <li>A reference you did not provide, with a precise title or clause number.</li>
+      <li>Causes stated as facts (“due to…”) where the source only had a theory.</li>
+      <li>Promises in a draft to a customer or vendor that you never authorised.</li>
+    </ul>
+  </div>
+
+  <div class="block trap"><div class="bh">Never use the assistant as the only checker of its own work</div>
+    <p>Asking “are you sure?” often gets a confident yes, or an apology followed by a new, different invention. Use the assistant to <em>list claims to check</em>, then go back to the original email, document, spreadsheet or system yourself.</p>
+  </div>
+</section>
+
+<!-- 03.10 -->
+<section id="verification">
+  <h2><span class="sec-num">03.10</span>The verification checklist</h2>
+  <p>Run this before any AI output leaves your hands. It takes a few minutes on a normal email and is the difference between a useful draft and an embarrassing correction.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Check</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Numbers</strong></td><td>Recalculate them, or trace each one to its source.</td></tr>
+      <tr><td><strong>Names, dates and amounts</strong></td><td>Compare them with the original email, document or system.</td></tr>
+      <tr><td><strong>Quotes and policy statements</strong></td><td>Find them in the source document, in those words.</td></tr>
+      <tr><td><strong>Sources</strong></td><td>Open each one. Confirm it exists and says what is claimed.</td></tr>
+      <tr><td><strong>Commitments</strong></td><td>Make sure nothing is promised that you cannot deliver.</td></tr>
+      <tr><td><strong>Tone</strong></td><td>Read it as the recipient would.</td></tr>
+      <tr><td><strong>The last question</strong></td><td><strong>Would I put my name to this as it stands?</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 200" role="img" aria-label="The AI draft passes through a gate of six checks and your final question before it is sent">
+      <defs><marker id="m3-h1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g transform="translate(8,64)"><path class="ln-accent" d="M32 2v10"/><circle class="solid-accent" cx="32" cy="3" r="3.5"/><rect class="ill-agent" x="4" y="12" width="56" height="40" rx="12"/><circle class="solid-accent" cx="22" cy="31" r="4.5"/><circle class="solid-accent" cx="42" cy="31" r="4.5"/><path class="ill-line-accent" d="M24 42q8 6 16 0"/><rect class="ill-agent" x="18" y="54" width="28" height="8" rx="4"/></g>
+      <g transform="translate(86,64)"><path class="ill-paper" d="M0 0h40l14 14v52H0z"/><path class="ill-paper" d="M40 0v14h14"/><path class="ill-line" d="M9 24h34M9 34h28M9 44h34M9 54h20"/></g>
+      <text x="113" y="150" text-anchor="middle" class="t-muted" font-size="12">draft</text>
+      <path class="ln" d="M146 98 H194" marker-end="url(#m3-h1)"/>
+      <rect class="b-accent" x="200" y="12" width="240" height="176" rx="12"/>
+      <text x="320" y="38" text-anchor="middle" class="t-head" font-size="15.5">Your checks</text>
+      <g font-size="12">
+        <circle class="b-surface" cx="226" cy="62" r="7"/><text x="240" y="66">Numbers</text>
+        <circle class="b-surface" cx="226" cy="96" r="7"/><text x="240" y="100">Names, dates</text>
+        <circle class="b-surface" cx="226" cy="130" r="7"/><text x="240" y="134">Quotes, policy</text>
+        <circle class="b-surface" cx="338" cy="62" r="7"/><text x="352" y="66">Sources</text>
+        <circle class="b-surface" cx="338" cy="96" r="7"/><text x="352" y="100">Commitments</text>
+        <circle class="b-surface" cx="338" cy="130" r="7"/><text x="352" y="134">Tone</text>
+      </g>
+      <text x="320" y="170" text-anchor="middle" class="t-muted" font-size="12">fix anything that fails</text>
+      <path class="ln" d="M444 98 H468" marker-end="url(#m3-h1)"/>
+      <g transform="translate(474,68)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+      <rect class="b-green" x="538" y="74" width="128" height="48" rx="12"/>
+      <text x="602" y="94" text-anchor="middle" font-size="12.5" font-weight="600">Would I put my</text>
+      <text x="602" y="111" text-anchor="middle" font-size="12.5" font-weight="600">name to this?</text>
+      <path class="ln" d="M668 98 H682" marker-end="url(#m3-h1)"/>
+      <rect class="ill-paper" x="686" y="88" width="28" height="20" rx="2"/>
+      <path class="ill-paper" style="fill:none" d="M686 88 l14 11 l14 -11"/>
+      <text x="700" y="128" text-anchor="middle" class="t-muted" font-size="11">send</text>
+    </svg>
+    <figcaption><b>Figure 3.12 · A gate before “send”.</b> The draft does not go out until it has passed six checks against the original source and one question to yourself. The assistant can help find what to check; it cannot pass the gate for you.</figcaption>
+  </figure>
+
+  <p>An audit prompt helps you find what to check. It does not replace the check. Try it on the sample below: a set of minutes with five planted errors, and the meeting notes they were written from.</p>
+  <div class="prompt"><div class="prompt-bar"><span>Source audit</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m3-audit-draft,m3-audit-source">Copy prompt + sample</button></span></div>
+<pre>Audit the draft that follows against the source that follows it.
+Return a table: claim | exact supporting words from the source | supported / partly supported / not supported | correction.
+Check every number, name, date, quote, action, owner and commitment.
+Do not treat your earlier answer as a source.</pre></div>
+  <div class="grid g2">
+    <div class="doc" style="margin:0">
+      <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>draft-minutes.txt</span><span class="doc-tag">Sample · draft</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-audit-draft" data-doc-label="DRAFT:">PROJECT ORBIT · MINUTES, 6 FEBRUARY (AI draft, fictional)
+Decisions
+- Pilot extended by one week. Wider launch approved for March.
+Actions
+- Meera: send revised user list by 7 Feb.
+- Kabir: fix the login issue by 10 Feb.
+- Fatima: ask the vendor for a smaller training package by 8 Feb.
+Budget
+- Finance approved 6,000 for training.
+Other
+- Privacy review is complete.
+- Next review: 13 February.</pre>
+    </div>
+    <div class="doc" style="margin:0">
+      <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>meeting-notes.txt</span><span class="doc-tag">Sample · source</span><button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m3-audit-source" data-doc-label="SOURCE:">PROJECT ORBIT — WEEKLY NOTES (fictional)
+Date: 6 February
+People: Meera, Kabir, Fatima, John
+
+- pilot has 23 users, target was 25
+- two users cannot sign in; Kabir thinks old guest accounts may conflict
+- Finance approved up to 4,000 for training, not the 6,000 vendor quote
+- decision: pilot continues one more week, no wider launch yet
+- Meera to send revised user list by 7 Feb
+- Kabir to resolve login issue, date not agreed
+- Fatima to ask vendor for smaller training package by 8 Feb
+- John said privacy review is "almost done" but gave no date
+- open: do we need works council review? Fatima will find out
+- next review: maybe 13 Feb, check calendars</pre>
+    </div>
+  </div>
+  <details class="reveal expected"><summary>The five errors the audit should find</summary><div class="rv">
+    <div class="table-wrap"><table>
+      <thead><tr><th>Draft says</th><th>Source says</th></tr></thead>
+      <tbody>
+        <tr><td>Wider launch approved for March</td><td>“no wider launch yet”</td></tr>
+        <tr><td>Kabir: fix the login issue by 10 Feb</td><td>“date not agreed”</td></tr>
+        <tr><td>Finance approved 6,000</td><td>“up to 4,000 … not the 6,000 vendor quote”</td></tr>
+        <tr><td>Privacy review is complete</td><td>“almost done” but no date</td></tr>
+        <tr><td>Next review: 13 February</td><td>“maybe 13 Feb, check calendars”</td></tr>
+      </tbody>
+    </table></div>
+    <p>Also missing from the draft: the open question on works council review. Check the audit's table against the notes yourself; an assistant can miss a row or mark a wrong claim as supported.</p>
+  </div></details>
+  <p class="muted">A printable version is on the <a href="../checklists/safety-card.html">Safe use and verification card</a>.</p>
+</section>
+
+<!-- 03.11 -->
+<section id="working-practices">
+  <h2><span class="sec-num">03.11</span>Working practices</h2>
+  <p>Frameworks get the first answer right more often. These habits are what separate people who get steady value from AI assistants from people who gave up after a few poor answers. Each one is a sentence or two you can add to any prompt.</p>
+
+  <figure class="fig">
+    <svg viewBox="0 0 720 290" role="img" aria-label="Twelve working practices grouped into briefing, method, testing your thinking, and checking and habits">
+      <g font-size="12.5">
+        <rect class="b-surface" x="6" y="6" width="171" height="70" rx="10"/><circle class="b-amber" cx="32" cy="41" r="15"/><text x="32" y="45" text-anchor="middle" class="t-mono t-amber" font-size="11.5">01</text><text x="56" y="46">Run a premortem</text>
+        <rect class="b-surface" x="185" y="6" width="171" height="70" rx="10"/><circle class="b-accent" cx="211" cy="41" r="15"/><text x="211" y="45" text-anchor="middle" class="t-mono t-accent" font-size="11.5">02</text><text x="235" y="37">Let it</text><text x="235" y="54">interview you</text>
+        <rect class="b-surface" x="364" y="6" width="171" height="70" rx="10"/><circle class="b-amber" cx="390" cy="41" r="15"/><text x="390" y="45" text-anchor="middle" class="t-mono t-amber" font-size="11.5">03</text><text x="414" y="37">Options before a</text><text x="414" y="54">recommendation</text>
+        <rect class="b-surface" x="543" y="6" width="171" height="70" rx="10"/><circle class="b-amber" cx="569" cy="41" r="15"/><text x="569" y="45" text-anchor="middle" class="t-mono t-amber" font-size="11.5">04</text><text x="593" y="37">Make it argue</text><text x="593" y="54">against you</text>
+
+        <rect class="b-surface" x="6" y="86" width="171" height="70" rx="10"/><circle class="b-amber" cx="32" cy="121" r="15"/><text x="32" y="125" text-anchor="middle" class="t-mono t-amber" font-size="11.5">05</text><text x="56" y="117">Ask for the</text><text x="56" y="134">assumptions</text>
+        <rect class="b-surface" x="185" y="86" width="171" height="70" rx="10"/><circle class="b-accent" cx="211" cy="121" r="15"/><text x="211" y="125" text-anchor="middle" class="t-mono t-accent" font-size="11.5">06</text><text x="235" y="117">Give it a</text><text x="235" y="134">way out</text>
+        <rect class="b-surface" x="364" y="86" width="171" height="70" rx="10"/><circle class="b-teal" cx="390" cy="121" r="15"/><text x="390" y="125" text-anchor="middle" class="t-mono t-teal" font-size="11.5">07</text><text x="414" y="117">Show what good</text><text x="414" y="134">looks like</text>
+        <rect class="b-surface" x="543" y="86" width="171" height="70" rx="10"/><circle class="b-teal" cx="569" cy="121" r="15"/><text x="569" y="125" text-anchor="middle" class="t-mono t-teal" font-size="11.5">08</text><text x="593" y="126">Work in stages</text>
+
+        <rect class="b-surface" x="6" y="166" width="171" height="70" rx="10"/><circle class="b-accent" cx="32" cy="201" r="15"/><text x="32" y="205" text-anchor="middle" class="t-mono t-accent" font-size="11.5">09</text><text x="56" y="197">Say what done</text><text x="56" y="214">looks like</text>
+        <rect class="b-surface" x="185" y="166" width="171" height="70" rx="10"/><circle class="b-green" cx="211" cy="201" r="15"/><text x="211" y="205" text-anchor="middle" class="t-mono t-green" font-size="11.5">10</text><text x="235" y="197">Check before</text><text x="235" y="214">you rely on it</text>
+        <rect class="b-surface" x="364" y="166" width="171" height="70" rx="10"/><circle class="b-green" cx="390" cy="201" r="15"/><text x="390" y="205" text-anchor="middle" class="t-mono t-green" font-size="11.5">11</text><text x="414" y="197">Start fresh</text><text x="414" y="214">when it drifts</text>
+        <rect class="b-surface" x="543" y="166" width="171" height="70" rx="10"/><circle class="b-green" cx="569" cy="201" r="15"/><text x="569" y="205" text-anchor="middle" class="t-mono t-green" font-size="11.5">12</text><text x="593" y="206">Save what works</text>
+      </g>
+      <g font-size="12.5">
+        <circle class="solid-accent" cx="18" cy="268" r="6"/><text x="30" y="272">Briefing</text>
+        <circle class="solid-teal" cx="128" cy="268" r="6"/><text x="140" y="272">Method</text>
+        <circle class="solid-amber" cx="228" cy="268" r="6"/><text x="240" y="272">Testing your thinking</text>
+        <circle class="solid-green" cx="420" cy="268" r="6"/><text x="432" y="272">Checking and habits</text>
+      </g>
+    </svg>
+    <figcaption><b>Figure 3.13 · Twelve habits at a glance.</b> The colours group the practices by what they do. The table below gives the exact words to use for each one.</figcaption>
+  </figure>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Practice</th><th>Use it when</th><th>How to ask</th><th>Covered in</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Run a premortem on bigger plans</strong></td><td>Before committing to a rollout, a process change, a vendor switch or a hiring plan</td><td>“Assume this plan has failed six months from now. List the most likely reasons, most likely first, and what we could do now to prevent each.”</td><td>03.7</td></tr>
+      <tr><td><strong>Let it interview you</strong></td><td>The work matters and the detail is mostly in your head</td><td>“Ask me up to five questions, one at a time, before you start.”</td><td>Module 02</td></tr>
+      <tr><td><strong>Options before a recommendation</strong></td><td>You are about to decide and have only one idea</td><td>“Give me three ways to do this with the trade-offs of each, then say which you would pick and why.”</td><td>03.7</td></tr>
+      <tr><td><strong>Make it argue against you</strong></td><td>You are already convinced and want the weak points found</td><td>“Review this as a sceptical finance head. What would they push back on first?”</td><td>03.7</td></tr>
+      <tr><td><strong>Ask for the assumptions</strong></td><td>The answer looks confident and you cannot see what it rests on</td><td>“List the assumptions you made, and mark the ones I should verify.”</td><td>03.7</td></tr>
+      <tr><td><strong>Give it a way out</strong></td><td>The answer depends on facts that may not be in what you supplied</td><td>“If the document does not say, write ‘not stated’. Do not guess.”</td><td>Module 02</td></tr>
+      <tr><td><strong>Show what good looks like</strong></td><td>You want a particular style, structure or level of detail</td><td>Paste one or two past examples and say “match this”.</td><td>03.3</td></tr>
+      <tr><td><strong>Work in stages</strong></td><td>The output is long: a report, a procedure, a process document</td><td>Agree the outline first, then build one section at a time.</td><td>03.5</td></tr>
+      <tr><td><strong>Say what done looks like</strong></td><td>You keep getting something close but not usable</td><td>“The result is finished when it fits on one page, names an owner for every action and uses no jargon.”</td><td>Module 02</td></tr>
+      <tr><td><strong>Check before you rely on it</strong></td><td>Anything with numbers, names, dates, quotes or policy statements</td><td>Ask for the source, then open it yourself. The assistant can invent a source as easily as a fact.</td><td>03.10</td></tr>
+      <tr><td><strong>Start fresh when it drifts</strong></td><td>The chat has gone long and the answers are getting worse</td><td>Ask for a short summary, then begin a new chat with it.</td><td>Module 01</td></tr>
+      <tr><td><strong>Save what works</strong></td><td>A prompt gave a result you would use again</td><td>Add it to the library with one line on when to use it.</td><td>Module 04</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 03.12 -->
+<section id="from-the-trainer">
+  <h2>From the trainer</h2>
+  <div class="block voice"><div class="voice-head"><span class="avatar" aria-hidden="true">RR</span><div><b>From the trainer · Raushan Ranjan (MCT)</b><span>A premortem on my own workshop plan</span></div></div>
+    <p>I run a premortem on every new workshop design. It takes a couple of minutes and has saved me more than once. The plan is pasted inside the prompt, so you can run it as it stands:</p>
+    <div class="prompt"><div class="prompt-bar"><span>Raushan’s prompt · premortem</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre><b>Context:</b> Here is my plan for a hands-on prompt engineering workshop for 24 people from finance and HR:
+- Everyone uses Microsoft 365 Copilot Chat on their own laptop.
+- Exercises use fictional practice files I will share by email the day before.
+- Each person works on two of their own real tasks in the second half.
+- Remote attendees join by Teams and work alone.
+- I am the only trainer in the room.
+<b>Role:</b> Act as a programme manager who has seen many training events go wrong.
+<b>Task:</b> Assume the workshop has finished and it went badly. List the six most likely reasons, most likely first. For each, say what I could do now to prevent it. Use only the plan above and say where you are assuming.</pre></div>
+    <details class="reveal expected"><summary>What a good answer points out</summary><div class="rv">
+      <ul>
+        <li>People cannot sign in to Copilot Chat on the day. <em>Prevent:</em> ask for a test prompt before the day.</li>
+        <li>The emailed files are not opened, or are blocked. <em>Prevent:</em> also put them on a shared link.</li>
+        <li>People bring tasks that contain confidential data. <em>Prevent:</em> send the safe-use rules with the invitation.</li>
+        <li>Remote attendees fall behind with no help. <em>Prevent:</em> a pairing buddy or a check-in point.</li>
+        <li>One trainer cannot see 24 screens. <em>Prevent:</em> pairs, or a second helper.</li>
+        <li>Mixed experience levels. <em>Prevent:</em> a stretch task for confident users (marked as an assumption).</li>
+      </ul>
+      <p>Notice that every risk traces to a line of the plan. That is the test of a useful premortem.</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="selfcheck">
+  <h2><span class="sec-num">03.12</span>Self-check</h2>
+  <div class="quiz">
+    <p class="q">Your team labels customer emails into five categories, and the assistant keeps putting refund questions in the wrong one. What do you try first?</p>
+    <button class="quiz-option" data-correct="false" data-why="A role sets point of view and tone. It does not teach your team's categories.">Give it a stronger role, such as “senior support lead”.</button>
+    <button class="quiz-option" data-correct="true" data-why="Examples teach the rule, including the edge case. Add a refund example and a one-line rule.">Add a few labelled examples, including a refund email, and state the rule for that case.</button>
+    <button class="quiz-option" data-correct="false" data-why="Step-by-step helps analysis. A labelling convention is better taught by example.">Ask it to think step by step.</button>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </div>
+  <div class="selfcheck">
+    <details><summary>What is the difference between a framework and a technique?</summary><p>A framework decides what goes into the brief (context, role, task, format and so on). A technique decides how the work is done: by example, step by step, in stages, or by critique.</p></details>
+    <details><summary>Why is “stop and wait for my review” useful in a chain?</summary><p>It catches an error at the stage where it starts. Without it, a wrong extraction feeds a wrong analysis and a wrong recommendation, and you only see the final result.</p></details>
+    <details><summary>Why does a premortem imagine that the plan has already failed?</summary><p>People name risks more freely when explaining a failure that has “happened” than when asked what might go wrong. The assistant then works backwards from the failure to causes and preventive actions.</p></details>
+    <details><summary>The assistant gives a reference to a policy clause you never supplied. What do you do?</summary><p>Treat it as unverified. Open the policy yourself and find the clause in those words. Assistants can invent sources as easily as facts.</p></details>
+    <details><summary>What is the last question on the verification checklist?</summary><p>Would I put my name to this as it stands?</p></details>
+  </div>
+
+  <div class="block takeaway"><div class="bh">Mindset takeaway</div>
+    <p>Show it what good looks like, make it show its working, build big things in stages, let it challenge you, and check every fact yourself before anything goes out.</p>
+  </div>
+
+  <div class="block next">
+    <div><strong>Now practise it.</strong> Lab 03 has six exercises: tickets, a process delay, a premortem, options, a staged SOP and a policy answer to verify.</div>
+    <a class="btn primary" href="../labs/lab-03.html">Open Lab 03 →</a>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="02-prompt-anatomy.html"><small>Previous</small>← Module 02 · Anatomy of an Effective Prompt</a>
+  <a class="next" href="04-ai-in-action.html"><small>Next</small>Module 04 · AI in Action →</a>
+</nav>
+
+</article>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

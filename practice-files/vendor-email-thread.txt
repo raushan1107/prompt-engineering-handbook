@@ -1,0 +1,33 @@
+SUBJECT: Laptop delivery for January onboarding (fictional)
+
+From: Nisha, Workplace Operations
+To: Arjun, Northstar Devices
+Date: 08 January, 09:12
+
+Hi Arjun,
+Please confirm delivery of 18 laptops by 12 January. Our onboarding starts on 15 January. The approved quote is Q-1048. Six devices need 32 GB RAM; the rest need 16 GB. Please label each box with the asset tag from the attached list.
+
+From: Arjun, Northstar Devices
+To: Nisha, Workplace Operations
+Date: 09 January, 16:40
+
+Hi Nisha,
+We can deliver 12 devices on 12 January. The remaining six 32 GB devices are held at the distributor. I expect an update tomorrow. I cannot yet confirm their delivery date.
+
+From: Nisha
+To: Arjun
+Date: 10 January, 10:05
+
+Twelve devices will not cover the onboarding group. Could you provide six temporary loan devices and replace them later? Please reply by 3 p.m. today because the IT build team needs two working days.
+
+From: Arjun
+To: Nisha
+Date: 10 January, 15:48
+
+I have asked our service manager about loan devices. No answer yet. The 12 standard devices are still on track for Friday. I will call you when I know more.
+
+From: Nisha
+To: Arjun
+Date: 11 January, 11:20
+
+We did not receive the promised call. Please confirm today: (1) exact arrival time for the 12 devices, (2) whether six loan devices are available, and (3) your named owner for this escalation.

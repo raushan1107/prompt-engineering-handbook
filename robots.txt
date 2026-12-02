@@ -1,0 +1,6 @@
+# Prompting at Work: The Prompt Engineering Handbook by Raushan Ranjan (MCT)
+# Search engines and AI assistants are welcome to read and cite this handbook.
+User-agent: *
+Allow: /
+
+Sitemap: https://raushan1107.github.io/prompt-engineering-handbook/sitemap.xml
