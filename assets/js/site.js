@@ -30,10 +30,29 @@
   <a class="brand" href="${base}/index.html"><span class="brand-mark">PW</span><span class="brand-text"><b>${TITLE}</b><span>${AUTHOR}</span></span></a>
   <nav>${links.map(([t, h, k]) => `<a class="hide-sm" href="${h}"${current === k ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
     <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </nav>
   <div class="progress"></div>
-</div></header>`;
+</div>
+<nav class="mobile-nav" id="mobile-nav" hidden>
+  <a href="${base}/index.html"${current === 'home' ? ' aria-current="page"' : ''}>Home</a>
+  ${links.map(([t, h, k]) => `<a href="${h}"${current === k ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
+  <a href="${base}/practice-files.html">Practice files</a>
+  <a href="${LINKEDIN}" rel="author me noopener">About the author ↗</a>
+</nav></header>`;
   }
+  const menuBtn = document.querySelector('.menu-btn');
+  const mobileNav = document.querySelector('#mobile-nav');
+  const setMenu = (open) => {
+    if (!menuBtn || !mobileNav) return;
+    mobileNav.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuBtn?.addEventListener('click', () => setMenu(mobileNav.hidden));
+  mobileNav?.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth > 820) setMenu(false); });
   const footer = document.querySelector('#site-footer');
   if (footer) {
     footer.outerHTML = `<footer class="site-footer"><div class="inner">
@@ -56,6 +75,19 @@
     if (bar) bar.style.width = (max > 0 ? (d.scrollTop / max) * 100 : 0) + '%';
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---- figures on small screens: show a swipe hint only when the diagram is wider than the screen ---- */
+  const figs = [...document.querySelectorAll('.fig, .big-figure, .ex-illus')];
+  figs.forEach(f => {
+    if (f.querySelector(':scope > .swipe-hint')) return;
+    const hint = document.createElement('div');
+    hint.className = 'swipe-hint'; hint.setAttribute('aria-hidden', 'true');
+    hint.textContent = 'Swipe sideways to see the whole figure →';
+    f.prepend(hint);
+    f.addEventListener('scroll', () => { if (f.scrollLeft > 20) f.classList.add('swiped'); }, { passive: true });
+  });
+  const markScrollable = () => figs.forEach(f => f.classList.toggle('can-scroll', f.scrollWidth > f.clientWidth + 4));
+  addEventListener('resize', markScrollable); addEventListener('load', markScrollable); markScrollable();
 
   /* ---- auto table of contents ---- */
   const page = document.querySelector('.page.has-toc');

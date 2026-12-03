@@ -50,7 +50,7 @@
     "@id": "https://raushan1107.github.io/prompt-engineering-handbook/#book"
    },
    "datePublished": "2026-12-02",
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-03",
    "image": "https://raushan1107.github.io/prompt-engineering-handbook/assets/img/og-card.png",
    "learningResourceType": "Chapter",
    "educationalLevel": "Beginner to intermediate",
@@ -125,7 +125,7 @@
   <h1>Anatomy of an Effective Prompt</h1>
   <p class="lead">A good prompt is not a magic phrase. It is a work brief: what a capable new colleague would need before starting. This module takes that brief apart into six ingredients, then shows four frameworks that package those ingredients for different kinds of work, and when each is worth the effort.</p>
   <div class="hero-meta">
-    <span class="chip accent">Six ingredients</span><span class="chip">RTF</span><span class="chip">CO-STAR</span><span class="chip">Microsoft's four parts</span><span class="chip">CRIT</span><span class="chip">Iteration</span>
+    <span class="chip accent">Six ingredients</span><span class="chip">RTF</span><span class="chip">CO-STAR</span><span class="chip">Microsoft's four parts</span><span class="chip">CRIT</span><span class="chip">Iteration</span><a class="chip" href="#demo">Trainer demo →</a>
   </div>
   <hr class="rule">
 </header>
@@ -1124,6 +1124,411 @@ Return: a five-line summary, then a table of action | owner | due date | exact s
 </section>
 
 <!-- 02.13 -->
+<!-- 02.13 -->
+<section id="demo">
+  <h2><span class="sec-num">02.13</span>Trainer demo: one situation, every style</h2>
+  <p>This section is a run sheet for a live demonstration, not an exercise. Every prompt runs on its own: copy it, paste it into ChatGPT, Microsoft 365 Copilot Chat, Claude or Gemini, and the room watches the answer appear. While it writes, explain what the style or framework means and where it fits. Then open the sample output and make the point.</p>
+  <p>All seven demos use one fictional situation: a head office moving from assigned desks to desk booking. Keeping the facts fixed means the only thing that changes between demos is the prompt, so the room can see what each style and framework does.</p>
+
+  <figure class="fig scene">
+    <svg viewBox="0 0 720 150" role="img" aria-label="How to run each demo: copy the prompt, paste it into a new chat, explain while it writes, then compare with the sample and ask the room what changed">
+      <defs><marker id="m2-dm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <g font-size="12.5">
+        <rect class="b-accent" x="4" y="14" width="160" height="96" rx="12"/>
+        <text x="20" y="38" class="t-mono t-accent" font-size="11">1 · COPY</text>
+        <rect class="ill-paper" x="20" y="50" width="70" height="44" rx="6"/><path class="ill-line" d="M28 62h52M28 72h40M28 82h48"/>
+        <rect class="b-surface" x="100" y="62" width="52" height="22" rx="6"/><text x="126" y="77" text-anchor="middle" font-size="10.5">Copy</text>
+
+        <rect class="b-teal" x="190" y="14" width="160" height="96" rx="12"/>
+        <text x="206" y="38" class="t-mono t-teal" font-size="11">2 · NEW CHAT, PASTE</text>
+        <rect class="ill-bubble" x="206" y="52" width="128" height="40" rx="10"/><path class="ill-line" d="M218 66h100M218 78h70"/>
+
+        <rect class="b-violet" x="376" y="14" width="160" height="96" rx="12"/>
+        <text x="392" y="38" class="t-mono t-violet" font-size="11">3 · EXPLAIN</text>
+        <g transform="translate(392,48) scale(.7)"><circle class="ill-skin" cx="28" cy="16" r="12"/><path class="ill-skin" d="M6 60q0-24 22-24t22 24z"/></g>
+        <text x="440" y="68" font-size="11.5">what it means,</text><text x="440" y="86" font-size="11.5">where it fits</text>
+
+        <rect class="b-green" x="562" y="14" width="154" height="96" rx="12"/>
+        <text x="578" y="38" class="t-mono t-green" font-size="11">4 · COMPARE</text>
+        <text x="578" y="66" font-size="11.5">open the sample,</text><text x="578" y="84" font-size="11.5">ask: what changed,</text><text x="578" y="102" font-size="11.5">and which line did it?</text>
+      </g>
+      <path class="ln" d="M164 62 H186" marker-end="url(#m2-dm-a)"/>
+      <path class="ln" d="M350 62 H372" marker-end="url(#m2-dm-a)"/>
+      <path class="ln" d="M536 62 H558" marker-end="url(#m2-dm-a)"/>
+      <text x="360" y="138" text-anchor="middle" class="t-muted" font-size="12.5">Start a new chat for every demo, so earlier answers do not leak into the next one.</text>
+    </svg>
+    <figcaption><b>Figure 2.17 · Four moves per demo.</b> Copy, paste into a fresh chat, explain while it writes, then compare. The question that lands the lesson is always the same: “What changed in the answer, and which line of the prompt caused it?”</figcaption>
+  </figure>
+
+  <figure class="fig scroll">
+    <svg viewBox="0 0 720 300" role="img" aria-label="The demo run sheet. Part A: the same request asked three ways, generic, detailed and constrained, giving more control each time. Part B: the same facts used with four frameworks, each producing a different deliverable.">
+      <defs><marker id="m2-dm-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-fill"/></marker></defs>
+      <text x="4" y="20" class="t-mono t-muted" font-size="11.5">PART A · ONE REQUEST, THREE STYLES</text>
+      <g font-size="12.5">
+        <rect class="b-rose" x="4" y="32" width="216" height="104" rx="12"/>
+        <text x="20" y="56" class="t-mono t-rose" font-size="11">D1 · GENERIC</text>
+        <text x="20" y="80" font-weight="600">One line, no facts</text>
+        <text x="20" y="100" class="t-muted" font-size="11.5">the assistant fills every gap</text>
+        <text x="20" y="122" class="t-rose" font-size="11.5">invented date, features, hype</text>
+
+        <rect class="b-teal" x="252" y="32" width="216" height="104" rx="12"/>
+        <text x="268" y="56" class="t-mono t-teal" font-size="11">D2 · DETAILED</text>
+        <text x="268" y="80" font-weight="600">+ facts, reader, purpose</text>
+        <text x="268" y="100" class="t-muted" font-size="11.5">your situation, not an average one</text>
+        <text x="268" y="122" class="t-teal" font-size="11.5">accurate, but its own length</text>
+
+        <rect class="b-amber" x="500" y="32" width="216" height="104" rx="12"/>
+        <text x="516" y="56" class="t-mono t-amber" font-size="11">D3 · CONSTRAINED</text>
+        <text x="516" y="80" font-weight="600">+ hard limits</text>
+        <text x="516" y="100" class="t-muted" font-size="11.5">words, shape, must and must-not</text>
+        <text x="516" y="122" class="t-amber" font-size="11.5">every rule can be checked</text>
+      </g>
+      <path class="ln" d="M220 84 H248" marker-end="url(#m2-dm-b)"/>
+      <path class="ln" d="M468 84 H496" marker-end="url(#m2-dm-b)"/>
+
+      <text x="4" y="172" class="t-mono t-muted" font-size="11.5">PART B · SAME FACTS, FOUR FRAMEWORKS, FOUR JOBS</text>
+      <g font-size="12.5">
+        <rect class="b-amber" x="4" y="184" width="168" height="98" rx="12"/>
+        <text x="18" y="208" class="t-mono t-amber" font-size="11">D4 · RTF</text>
+        <text x="18" y="232" font-weight="600">Intranet FAQ</text>
+        <text x="18" y="252" class="t-muted" font-size="11.5">quick, routine,</text>
+        <text x="18" y="268" class="t-muted" font-size="11.5">three lines</text>
+
+        <rect class="b-teal" x="186" y="184" width="168" height="98" rx="12"/>
+        <text x="200" y="208" class="t-mono t-teal" font-size="11">D5 · CO-STAR</text>
+        <text x="200" y="232" font-weight="600">Email to managers</text>
+        <text x="200" y="252" class="t-muted" font-size="11.5">then move one slider:</text>
+        <text x="200" y="268" class="t-muted" font-size="11.5">new reader, new piece</text>
+
+        <rect class="b-blue" x="368" y="184" width="168" height="98" rx="12"/>
+        <text x="382" y="208" class="t-mono t-blue" font-size="11">D6 · MICROSOFT</text>
+        <text x="382" y="232" font-weight="600">Answers from sources</text>
+        <text x="382" y="252" class="t-muted" font-size="11.5">and “not covered” where</text>
+        <text x="382" y="268" class="t-muted" font-size="11.5">the source is silent</text>
+
+        <rect class="b-accent" x="550" y="184" width="166" height="98" rx="12"/>
+        <text x="564" y="208" class="t-mono t-accent" font-size="11">D7 · CRIT</text>
+        <text x="564" y="232" font-weight="600">Decision note to COO</text>
+        <text x="564" y="252" class="t-muted" font-size="11.5">it asks you questions</text>
+        <text x="564" y="268" class="t-muted" font-size="11.5">before it writes</text>
+      </g>
+    </svg>
+    <figcaption><b>Figure 2.18 · The run sheet.</b> Part A climbs a ladder of control on one request. Part B keeps the facts fixed and shows that each framework suits a different kind of job. Run all seven demos in about 25 minutes, or pick one from each part.</figcaption>
+  </figure>
+
+  <div class="block trainer"><div class="bh">Before you start</div>
+    <ul>
+      <li>Open the assistant your learners will use. Every prompt works in ChatGPT, Copilot Chat, Claude and Gemini; the Copilot note in D6 is the only tool-specific line.</li>
+      <li>Use a <strong>new chat for each demo</strong>, except where a card says “follow-up in the same chat”.</li>
+      <li>Your answer will differ from the sample, and that is part of the lesson. Compare the <em>shape</em> and the <em>accuracy</em>, not the wording.</li>
+      <li>Everything here is fictional. The email address uses the reserved <code>example.test</code> domain.</li>
+    </ul>
+  </div>
+
+  <p>Five of the demos use this fact sheet. Their <strong>Copy prompt + fact sheet</strong> button copies the prompt with the fact sheet underneath, so one paste is enough.</p>
+  <div class="doc">
+    <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>desk-booking-fact-sheet.txt</span><span class="doc-tag">Demo material</span>
+      <button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m2-demo-facts" data-doc-label="FACT SHEET:">DESK BOOKING CHANGE · FACT SHEET (fictional)
+Where: head office, floors 4 and 5 (240 desks, 310 staff)
+
+Change: From Monday 3 March, desks are no longer assigned. Staff book a desk in the DeskSpot app.
+Why: On an average day only 55% of desks are used. The lease on floor 6 ends on 31 March.
+
+Booking rules:
+- Bookings open 14 days ahead.
+- Book by 16:00 on the working day before to be sure of a desk. Same-day booking is allowed if a desk is free.
+- Check in on the app by 10:30, or the desk is released to others.
+
+What does not change:
+- Teams agree their own three office days a week.
+- Each team keeps its own zone on the floor.
+- Accessibility desks stay assigned to the people who need them.
+
+Lockers: everyone gets a personal locker. Collect keys from reception, 24 to 28 February.
+Training: 20-minute walk-throughs on Teams, 25 and 27 February at 12:30.
+Help: facilities-help@example.test
+Not decided yet: whether car parking will also move to booking. Decision due 14 March.</pre>
+  </div>
+
+  <h3 id="demo-styles">Part A · One request, three styles</h3>
+  <p>The same goal three times: tell staff about the change. Only the prompt changes.</p>
+
+  <!-- D1 -->
+  <div class="demo d-rose" id="demo-generic">
+    <div class="demo-head"><span class="dn">D1</span><h3>Generic prompt</h3><span class="fw tone-rose">Style</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p>A one-line request with no facts, no reader and no limits. The assistant fills every gap with the most typical content it has seen, so you get an average email about an average company.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Brainstorming openers and ideas</li><li>A first rough shape you will rewrite</li><li>Low-stakes questions where any sensible answer will do</li><li>Never for anything you will send as it is</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D1 · Generic</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre>Write an email to staff about our new desk booking system.</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ · invented content highlighted</span>
+        <p><strong>Subject: <mark>Introducing Our New Desk Booking System!</mark></strong></p>
+        <p>Dear Team,</p>
+        <p>We are <mark>excited</mark> to announce the launch of our new desk booking system, designed to make your office experience more flexible and <mark>seamless</mark>!</p>
+        <p>Starting <mark>next month</mark>, you will be able to reserve a workspace in advance through our <mark>easy-to-use online portal</mark>. Whether you need a quiet spot for focused work or a <mark>collaborative area</mark> for team projects, the new system has you covered.</p>
+        <p><strong>Key features:</strong></p>
+        <ul><li><mark>Real-time availability</mark> of desks and meeting rooms</li><li><mark>Book up to two weeks in advance</mark></li><li><mark>Mobile app</mark> for booking on the go</li></ul>
+        <p><mark>Training sessions will be held next week.</mark> Please reach out to <mark>[Facilities Team]</mark> with any questions.</p>
+        <p>Best regards,<br><mark>[Your Name]</mark></p>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Ask the room: “Which of these facts came from us?” None of them. The date, the features and the training are guesses, and “book two weeks ahead” is right only by luck. Nothing is badly written. It is generic because the prompt was generic.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <!-- D2 -->
+  <div class="demo d-teal" id="demo-detailed">
+    <div class="demo-head"><span class="dn">D2</span><h3>Detailed prompt</h3><span class="fw tone-teal">Style</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p>The same request, plus the facts, the reader and what the email must achieve. The assistant now writes about <em>your</em> situation, because you have handed it the details it was guessing in D1.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Any message someone will actually read</li><li>Announcements, replies, summaries, briefs</li><li>When accuracy matters more than speed</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D2 · Detailed</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts">Copy prompt + fact sheet</button></span></div>
+<pre>Write an email to staff about our new desk booking system.
+It goes to 310 head-office staff. Many have had the same desk for years and are worried about losing it, and about no longer sitting with their team.
+The email should explain what changes on 3 March, what stays the same, and what they need to do before then.
+Use the fact sheet below. Do not add any fact that is not in it.</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ · about 230 words</span>
+        <p><strong>Subject: Desk booking from 3 March: what changes and what stays the same</strong></p>
+        <p>Hello everyone,</p>
+        <p>From Monday 3 March, desks on floors 4 and 5 will no longer be assigned. Instead, you will book a desk in the DeskSpot app. We know many of you have sat at the same desk for years, so we want to be clear about what this means for you.</p>
+        <p><strong>Why we are making the change</strong><br>On an average day only 55% of our desks are used, and the lease on floor 6 ends on 31 March.</p>
+        <p><strong>What changes</strong></p>
+        <ul><li>You book a desk in DeskSpot, up to 14 days ahead.</li><li>Book by 16:00 on the working day before to be sure of a desk. You can book on the day if a desk is free.</li><li>Check in on the app by 10:30, or your desk is released to others.</li></ul>
+        <p><strong>What stays the same</strong></p>
+        <ul><li>Your team agrees its own three office days a week.</li><li>Your team keeps its own zone, so you will still sit together.</li><li>Accessibility desks stay assigned to the people who need them.</li></ul>
+        <p><strong>What to do before 3 March</strong></p>
+        <ul><li>Collect your locker key from reception between 24 and 28 February.</li><li>Join a 20-minute walk-through on Teams on 25 or 27 February at 12:30.</li></ul>
+        <p>Questions? Email facilities-help@example.test.</p>
+        <p>Thank you,<br>Facilities team</p>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Every fact is now ours, and the worry about sitting with the team is answered because we named it. But notice what we did <em>not</em> decide: the length, the layout and the headings are the assistant's choice. If this has to fit a Teams post or a phone screen, we have not said so yet. That is D3.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <!-- D3 -->
+  <div class="demo d-amber" id="demo-constrained">
+    <div class="demo-head"><span class="dn">D3</span><h3>Constrained prompt</h3><span class="fw tone-amber">Style</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p>The detailed prompt plus hard limits: length, structure, what must be included, what must be left out and words to avoid. Constraints turn “make it good” into rules you can check. You can count the words.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Output with a fixed home: Teams post, intranet tile, slide, SMS</li><li>Approved or regulated wording</li><li>Anything with something it must <em>not</em> say (here, parking)</li><li>A format you will reuse every week</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D3 · Constrained</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts">Copy prompt + fact sheet</button></span></div>
+<pre>Write an email to staff about our new desk booking system.
+It goes to 310 head-office staff. Many have had the same desk for years and are worried about losing it, and about no longer sitting with their team.
+Use the fact sheet below. Do not add any fact that is not in it.
+
+<b>Constraints:</b>
+- Under 150 words.
+- Start with a three-line summary in bold.
+- Then no more than four bullets: what changes, what stays, what to do, where to get help.
+- Include the 10:30 check-in rule and both training dates.
+- Do not mention car parking; it has not been decided.
+- Plain English. No exclamation marks. Do not use "exciting", "seamless" or "journey".
+- End with one action and a date.</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ · about 120 words</span>
+        <p><strong>From Monday 3 March, desks on floors 4 and 5 are booked, not assigned.<br>You still sit with your team, on your team's three office days.<br>Book in the DeskSpot app by 16:00 on the working day before.</strong></p>
+        <ul>
+          <li><strong>What changes:</strong> book a desk in DeskSpot up to 14 days ahead. Check in on the app by 10:30, or the desk is released.</li>
+          <li><strong>What stays:</strong> your team zone, your team's office days and assigned accessibility desks.</li>
+          <li><strong>What to do:</strong> collect your locker key from reception (24 to 28 February) and join a 20-minute walk-through on Teams on 25 or 27 February at 12:30.</li>
+          <li><strong>Help:</strong> facilities-help@example.test</li>
+        </ul>
+        <p>Please collect your locker key and book your first desk by Friday 28 February.</p>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Check it live against the constraints: count the words, look for an exclamation mark, search for “parking”. Each constraint is a test the answer passes or fails. Then warn the room: add only constraints you will actually check. Ten conflicting rules get you a worse answer, not a better one.</p>
+      </div>
+    </div></details>
+    <div class="prompt"><div class="prompt-bar"><span>D3 · Follow-up in the same chat</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre>Keep the same facts and rules. Now give me a Teams post under 40 words for the day before go-live.</pre></div>
+    <p class="muted">The follow-up shows a constraint doing all the work: same facts, new shape, no retyping. A typical answer: “Desk booking starts tomorrow, Monday 3 March. Book your desk in DeskSpot by 16:00 today and check in by 10:30 when you arrive. Questions: facilities-help@example.test.”</p>
+  </div>
+
+  <h3 id="demo-frameworks">Part B · Same facts, four frameworks</h3>
+  <p>Each framework now gets the job it suits best. Remind the room of the rule from <a href="#choose">02.4</a>: quick, RTF; writing for a reader, CO-STAR; answer lives in your files, Microsoft's four parts; it matters, CRIT.</p>
+
+  <!-- D4 -->
+  <div class="demo d-amber" id="demo-rtf">
+    <div class="demo-head"><span class="dn">D4</span><h3>RTF: an intranet FAQ in three lines</h3><span class="fw tone-amber">RTF</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p><strong>Role</strong>: who should answer. <strong>Task</strong>: one job, one verb. <strong>Format</strong>: the shape of the result. It is the lightest framework, and the one people will use most.</p></div>
+      <div><h4>Where it fits</h4><ul><li>An FAQ or table from a list of facts</li><li>Minutes from notes</li><li>An Excel formula, a tidied paragraph, a checklist</li><li>Any routine request you can brief in thirty seconds</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D4 · RTF</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts">Copy prompt + fact sheet</button></span></div>
+<pre><b>Role:</b> Act as a facilities coordinator who answers staff questions every day.
+<b>Task:</b> Turn the fact sheet below into an FAQ for the intranet. Use only the fact sheet.
+<b>Format:</b> A table with two columns, Question and Answer. Six rows, with questions written the way staff would ask them. Answers under 25 words. Where the fact sheet does not give an answer, write "Not decided yet" or "Not stated".</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ</span>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Question</th><th>Answer</th></tr></thead>
+          <tbody>
+            <tr><td>Do I keep my own desk?</td><td>No. From 3 March, desks on floors 4 and 5 are booked in the DeskSpot app. Accessibility desks stay assigned.</td></tr>
+            <tr><td>How far ahead can I book?</td><td>Up to 14 days. Book by 16:00 on the working day before to be sure of a desk.</td></tr>
+            <tr><td>What happens if I arrive late?</td><td>Check in on the app by 10:30, or the desk is released to others.</td></tr>
+            <tr><td>Will I still sit with my team?</td><td>Yes. Each team keeps its own zone on the floor.</td></tr>
+            <tr><td>Where do I keep my things?</td><td>In a personal locker. Collect your key from reception, 24 to 28 February.</td></tr>
+            <tr><td>Is car parking changing too?</td><td>Not decided yet. A decision is due on 14 March.</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Three lines produced something ready to paste. The role made the questions sound like staff; the format made it a table. But the <em>accuracy</em> came from the fact sheet, not the role. Look at the parking row: given a way out, the assistant says “not decided” instead of guessing.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <!-- D5 -->
+  <div class="demo d-teal" id="demo-costar">
+    <div class="demo-head"><span class="dn">D5</span><h3>CO-STAR: the same news for a different reader</h3><span class="fw tone-teal">CO-STAR</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p><strong>Context</strong> and <strong>Objective</strong> fix <em>what</em> is said. <strong>Style</strong>, <strong>Tone</strong>, <strong>Audience</strong> and <strong>Response</strong> decide <em>how it lands</em>. It splits “format” into the four things that make writing work for a particular reader.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Announcements and change messages</li><li>Replies to difficult or upset people</li><li>Customer emails, job adverts, campaign copy</li><li>Any time the reader's reaction matters</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D5 · CO-STAR</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts">Copy prompt + fact sheet</button></span></div>
+<pre><b>Context:</b> From 3 March, head-office desks are booked in the DeskSpot app instead of assigned. The facts are in the fact sheet below. Staff are anxious about losing their desk and their team.
+<b>Objective:</b> Get team managers to (1) agree their team's three office days and send them to facilities-help@example.test by 21 February, and (2) talk to their team before 3 March.
+<b>Style:</b> A practical briefing in short paragraphs.
+<b>Tone:</b> Calm and confident. Supportive of managers, not corporate.
+<b>Audience:</b> 28 team managers who will field their team's questions and may share the same worries.
+<b>Response:</b> An email under 200 words: a three-line summary, the two things we need from managers, then three questions their team is likely to ask, each with a short answer from the fact sheet.</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ · about 190 words</span>
+        <p><strong>Subject: Desk booking from 3 March: two things we need from you</strong></p>
+        <p><strong>In short:</strong> desks on floors 4 and 5 move to booking in DeskSpot from 3 March. Teams keep their zones and choose their own three office days. We need your team's office days by 21 February.</p>
+        <p>Hi all,</p>
+        <p>Your teams will come to you first with questions, and some of you may share the same worries. Here is what we need from you, and what you can tell them.</p>
+        <p><strong>What we need from you</strong></p>
+        <ol><li>Agree your team's three office days and send them to facilities-help@example.test by 21 February.</li><li>Talk to your team before 3 March, ideally in your next team meeting.</li></ol>
+        <p><strong>What your team is likely to ask</strong></p>
+        <ul>
+          <li><em>“Will I lose my desk?”</em> Desks are booked, not assigned, but your team keeps its zone, so you still sit together.</li>
+          <li><em>“What if I arrive late?”</em> Check in on the app by 10:30, or the desk is released.</li>
+          <li><em>“Where do my things go?”</em> Everyone gets a personal locker. Keys from reception, 24 to 28 February.</li>
+        </ul>
+        <p>Thank you for helping your teams through this.<br>Facilities team</p>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Same facts as D2, different email, because the audience and objective changed. Managers get a job to do and answers to give, not a staff announcement. Now run the follow-up below and move one slider.</p>
+      </div>
+    </div></details>
+    <div class="prompt"><div class="prompt-bar"><span>D5 · Follow-up in the same chat · move the sliders</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button></span></div>
+<pre>Keep the same facts. Change only three parts:
+<b>Audience:</b> staff who have not yet booked a desk for Monday 3 March.
+<b>Tone:</b> a friendly nudge.
+<b>Response:</b> a Teams post under 40 words.</pre></div>
+    <p class="muted">A typical answer: “Not booked your desk for Monday 3 March yet? Open DeskSpot and book by 16:00 this Friday, 28 February. On the day, check in by 10:30 to keep it. Questions: facilities-help@example.test.” The facts did not move; the reader, the tone and the length did, and the piece changed completely.</p>
+  </div>
+
+  <!-- D6 -->
+  <div class="demo d-blue" id="demo-microsoft">
+    <div class="demo-head"><span class="dn">D6</span><h3>Microsoft's four parts: answers from your sources</h3><span class="fw tone-blue">Microsoft's four parts</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p><strong>Goal</strong>, <strong>Context</strong>, <strong>Source</strong>, <strong>Expectations</strong>. Source is the part that matters: it names the exact material the answer must come from. In Microsoft 365 Copilot that can be your own files, mail or meetings, referenced with <code>/</code>; elsewhere it is what you paste or attach.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Answering questions from a policy or fact sheet</li><li>Summaries of an email thread, meeting or file</li><li>Status reports from this week's updates</li><li>Anything where a made-up answer would be worse than “we don't know”</li></ul></div>
+    </div>
+    <p>This demo uses a second short document: the questions staff asked at a town hall. The copy button takes the prompt, the fact sheet and the questions together.</p>
+    <div class="doc">
+      <div class="doc-bar"><span class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>town-hall-questions.txt</span><span class="doc-tag">Demo material</span>
+        <button class="doc-copy" type="button">Copy text</button></div>
+<pre id="m2-demo-questions" data-doc-label="STAFF QUESTIONS:">STAFF QUESTIONS FROM THURSDAY'S TOWN HALL (fictional)
+1. Ana (Finance): "I drop my children at school and get in at 10:45. Will my desk be gone?"
+2. Dev (Claims): "I have a specialist chair and a second monitor. Do I lose them?"
+3. Several people: "Will we still sit with our team?"
+4. Lena (Sales): "Can I book desks for my whole team at once?"
+5. Several people: "Is parking changing too?"</pre>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D6 · Microsoft's four parts</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts,m2-demo-questions">Copy prompt + both documents</button></span></div>
+<pre><b>Goal:</b> Draft answers to the five staff questions from Thursday's town hall.
+<b>Context:</b> I am the facilities lead. The answers go on the intranet on Monday, so they must be accurate.
+<b>Source:</b> Only the fact sheet and the staff questions below. (In Microsoft 365 Copilot you can reference the two files with / instead of pasting them.)
+<b>Expectations:</b> A table with question, answer (one or two sentences) and the line of the fact sheet the answer relies on. If the fact sheet does not answer a question, write "Not covered by the fact sheet" and say who should decide. Do not use outside knowledge.</pre></div>
+    <details class="reveal expected"><summary>Sample output and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Sample output · yours will differ</span>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Question</th><th>Answer</th><th>Fact sheet line</th></tr></thead>
+          <tbody>
+            <tr><td>1. Ana: arriving at 10:45</td><td>Desks not checked in by 10:30 are released, so a desk booked for you could go before you arrive. The fact sheet does not say whether you can check in remotely or later. <strong>Partly covered</strong>: facilities to confirm.</td><td>“Check in on the app by 10:30, or the desk is released to others.”</td></tr>
+            <tr><td>2. Dev: chair and second monitor</td><td>If they are for an accessibility need, your desk stays assigned to you. Equipment such as a second monitor is not mentioned. <strong>Partly covered</strong>: facilities to confirm with Dev.</td><td>“Accessibility desks stay assigned to the people who need them.”</td></tr>
+            <tr><td>3. Sitting with the team</td><td>Yes. Each team keeps its own zone on the floor.</td><td>“Each team keeps its own zone on the floor.”</td></tr>
+            <tr><td>4. Lena: booking for the whole team</td><td><strong>Not covered by the fact sheet.</strong> Facilities, as owner of DeskSpot, to decide.</td><td>None</td></tr>
+            <tr><td>5. Parking</td><td>Not decided yet. A decision is due on 14 March.</td><td>“Not decided yet: whether car parking will also move to booking.”</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>Three of the five answers admit a gap, and that is the framework working. Ask the room: “Without a named source, what would it have said to Ana?” Most likely an invented grace period or a “remote check-in” feature. The source column lets anyone check each answer in seconds.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <!-- D7 -->
+  <div class="demo" id="demo-crit">
+    <div class="demo-head"><span class="dn">D7</span><h3>CRIT: it asks before it writes</h3><span class="fw tone-accent">CRIT</span></div>
+    <div class="demo-why">
+      <div><h4>What it means</h4><p><strong>Context</strong>, <strong>Role</strong>, <strong>Interview</strong>, <strong>Task</strong>. The interview makes the assistant ask you questions, one at a time, before it writes. What you know but did not think to type reaches the page.</p></div>
+      <div><h4>Where it fits</h4><ul><li>Anything going to a senior person, customer or vendor</li><li>Decision notes, proposals, business cases</li><li>Escalations and sensitive messages</li><li>Whenever a wrong assumption would be expensive</li></ul></div>
+    </div>
+    <div class="prompt"><div class="prompt-bar"><span>D7 · CRIT</span><span class="pb-actions"><button class="copy-btn" type="button">Copy prompt</button><button class="copy-btn" type="button" data-with-doc="m2-demo-facts">Copy prompt + fact sheet</button></span></div>
+<pre><b>Context:</b> Our head office moves to desk booking on 3 March (fact sheet below). Car parking has not been decided. We have 60 spaces for 310 staff. The COO must decide by 14 March whether parking moves to booking too.
+<b>Role:</b> Act as a workplace strategy lead who has run hybrid-office changes before.
+<b>Interview:</b> Before you write anything, ask me up to three questions, one at a time. Wait for my answer each time.
+<b>Task:</b> Then write a one-page decision note for the COO: the decision needed, two or three options with pros, cons and risks, your recommendation, and what we would need to tell staff.</pre></div>
+    <p>The assistant will reply with a question, not a note. Answer from this bank. Paste the answer that fits each question, or, if you are short of time, paste all three at once after the first question.</p>
+    <div class="prompt"><div class="prompt-bar"><span>D7 · Your answers · paste when asked</span><span class="pb-actions"><button class="copy-btn" type="button">Copy answers</button></span></div>
+<pre>1. Today 52 spaces go to long-serving staff from a waiting list, and 8 are held for blue-badge holders. About 90 people are on the waiting list.
+2. On an average day about 40 of the 60 spaces are used, because people with a space now come in three days a week.
+3. The COO cares most about fairness and about avoiding a backlash from long-serving staff. There is no budget for more spaces.</pre></div>
+    <details class="reveal expected"><summary>Sample interview, sample note and the point to make</summary><div class="rv">
+      <div class="sample"><span class="sample-label">Typical first question</span>
+        <p class="ai-q">“Before I draft the note: how are the 60 spaces allocated today, and are any held for accessibility or business need?”</p>
+      </div>
+      <div class="sample"><span class="sample-label">Sample note after the three answers · yours will differ</span>
+        <p><strong>Decision note: car parking from 3 March</strong></p>
+        <p><strong>Decision needed by 14 March:</strong> should the 60 head-office parking spaces move to booking, like desks?</p>
+        <p><strong>Situation:</strong> 52 spaces are allocated to long-serving staff from a waiting list of about 90; 8 are held for blue-badge holders. About 40 of the 60 are used on an average day. There is no budget for more spaces.</p>
+        <p><strong>Options</strong></p>
+        <ul>
+          <li><strong>A. Keep the current allocation.</strong> Pro: no change for long-serving staff. Con: about 20 spaces stand empty each day while 90 people wait. Risk: complaints of unfairness, and it looks inconsistent with desk booking.</li>
+          <li><strong>B. Move the 52 general spaces to booking; keep the 8 blue-badge spaces assigned.</strong> Pro: fairest, and every space is used. Con: long-serving staff lose a guaranteed space. Risk: the backlash the COO most wants to avoid.</li>
+          <li><strong>C. Phase it.</strong> Current holders keep their space on their team's office days; on other days it is released for booking. Review after three months. Pro: fills empty spaces without taking anything away on day one. Con: more complex rules. Risk: may be seen as a first step to losing the space.</li>
+        </ul>
+        <p><strong>Recommendation:</strong> Option C, with a fixed review date. It uses the empty spaces now, keeps the blue-badge spaces untouched, and gives the COO evidence before any harder decision.</p>
+        <p><strong>What we would need to tell staff:</strong> that blue-badge spaces do not change; how released spaces are booked; and the review date.</p>
+      </div>
+      <div class="block takeaway"><div class="bh">Point to make</div>
+        <p>The value is in the questions. It asked about accessibility first: a fact a one-shot note would have missed or invented. Every number in the note (52, 8, 90, 40 of 60) came from your answers. To show this live, answer the first question in three words, then run it again with the full answers, and let the room compare the two notes.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <h3>The whole demo on one table</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Demo</th><th>Style or framework</th><th>Reach for it when</th><th>What the room should notice</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#demo-generic">D1</a></td><td>Generic</td><td>Ideas and first shapes only</td><td>Every fact is invented</td></tr>
+      <tr><td><a href="#demo-detailed">D2</a></td><td>Detailed</td><td>Anything someone will read</td><td>Facts are right; length and shape are still the assistant's</td></tr>
+      <tr><td><a href="#demo-constrained">D3</a></td><td>Constrained</td><td>Fixed formats, must and must-not</td><td>Each rule can be checked</td></tr>
+      <tr><td><a href="#demo-rtf">D4</a></td><td><span class="fw tone-amber">RTF</span></td><td>Quick and routine</td><td>Three lines, paste-ready; “not decided” instead of a guess</td></tr>
+      <tr><td><a href="#demo-costar">D5</a></td><td><span class="fw tone-teal">CO-STAR</span></td><td>Writing for a reader</td><td>Move one slider and the piece changes</td></tr>
+      <tr><td><a href="#demo-microsoft">D6</a></td><td><span class="fw tone-blue">Microsoft's four parts</span></td><td>The answer lives in your files</td><td>Gaps are admitted and every answer is traceable</td></tr>
+      <tr><td><a href="#demo-crit">D7</a></td><td><span class="fw tone-accent">CRIT</span></td><td>It matters</td><td>Its questions bring out what you know</td></tr>
+    </tbody>
+  </table></div>
+  <div class="block tip"><div class="bh">If you have only ten minutes</div>
+    <p>Run D1, D3 and D7. Generic against constrained shows what detail and limits buy; CRIT shows the step people skip. Then send learners to <a href="../labs/lab-02.html">Lab 02</a> to do it themselves on different material.</p>
+  </div>
+</section>
+
 <section id="from-the-trainer">
   <h2>From the trainer</h2>
   <div class="block voice"><div class="voice-head"><span class="avatar" aria-hidden="true">RR</span><div><b>From the trainer · Raushan Ranjan (MCT)</b><span>A CRIT brief I use for my own workshop joining instructions</span></div></div>
@@ -1146,7 +1551,7 @@ Return: a five-line summary, then a table of action | owner | due date | exact s
 </section>
 
 <section id="selfcheck">
-  <h2><span class="sec-num">02.13</span>Self-check</h2>
+  <h2><span class="sec-num">02.14</span>Self-check</h2>
   <div class="quiz">
     <p class="q">You need to announce a new expense-claim process to 60 staff who are worried it will slow their reimbursements. Which framework?</p>
     <button class="quiz-option" data-correct="false" data-why="RTF has no place for audience and tone, which are the whole challenge here.">RTF</button>
