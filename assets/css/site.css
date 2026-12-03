@@ -606,7 +606,7 @@ details[open] > summary > .tn-plus::before { content: "−"; }
 }
 
 /* =========================================================
-   Trainer demo cards (Module 02.13, Module 03.12)
+   Demonstration cards (Module 02.13, Module 03.12)
    ========================================================= */
 .demo { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius-sm); background: var(--surface); padding: 16px 18px 8px; margin: 22px 0; scroll-margin-top: 80px; }
 .demo.d-rose { border-left-color: var(--rose); } .demo.d-teal { border-left-color: var(--teal); } .demo.d-amber { border-left-color: var(--amber); }
